@@ -1,0 +1,73 @@
+﻿weighting,socioeconomic_measure,threshold,adjustment,food_group,estimate,ci_lower,ci_upper,bootstrap_se,normal_ci_lower,normal_ci_upper,direction
+Unweighted,Equivalized income,Daily,Age and sex,"Sweets (candy, chocolate)",-21.1,-24.6,-17.8,1.8,-24.5,-17.7,Lower SES lower
+Unweighted,Equivalized income,Daily,Age and sex,"Salty snacks (chips, crackers)",-7.8,-10.7,-4.9,1.6,-10.8,-4.7,Lower SES lower
+Unweighted,Equivalized income,Daily,Age and sex,Sugar-sweetened beverages,-1.3,-3.9,1.5,1.4,-4,1.4,Interval includes 0
+Unweighted,Equivalized income,Daily,Mutual adjustment,"Sweets (candy, chocolate)",-18.1,-22.2,-13.9,2.1,-22.3,-13.9,Lower SES lower
+Unweighted,Equivalized income,Daily,Mutual adjustment,"Salty snacks (chips, crackers)",-9.7,-13.1,-6,1.8,-13.3,-6.1,Lower SES lower
+Unweighted,Equivalized income,Daily,Mutual adjustment,Sugar-sweetened beverages,-4.3,-7.2,-1.1,1.6,-7.3,-1.2,Lower SES lower
+Unweighted,Equivalized income,Weekly,Age and sex,"Sweets (candy, chocolate)",-20.3,-24.3,-16.8,2,-24.2,-16.4,Lower SES lower
+Unweighted,Equivalized income,Weekly,Age and sex,"Salty snacks (chips, crackers)",-8,-11.9,-4.3,2,-12,-4.1,Lower SES lower
+Unweighted,Equivalized income,Weekly,Age and sex,Sugar-sweetened beverages,4.8,1.2,8.5,1.9,1,8.5,Lower SES higher
+Unweighted,Equivalized income,Weekly,Mutual adjustment,"Sweets (candy, chocolate)",-17.9,-22.4,-13.8,2.2,-22.2,-13.6,Lower SES lower
+Unweighted,Equivalized income,Weekly,Mutual adjustment,"Salty snacks (chips, crackers)",-11,-15.4,-6.6,2.3,-15.5,-6.5,Lower SES lower
+Unweighted,Equivalized income,Weekly,Mutual adjustment,Sugar-sweetened beverages,-1.1,-5.1,2.8,2.1,-5.3,3.1,Interval includes 0
+Unweighted,Raw income,Daily,Age and sex,"Sweets (candy, chocolate)",-19.9,-23.6,-16.5,1.9,-23.6,-16.2,Lower SES lower
+Unweighted,Raw income,Daily,Age and sex,"Salty snacks (chips, crackers)",-7.1,-10.4,-4,1.6,-10.3,-4,Lower SES lower
+Unweighted,Raw income,Daily,Age and sex,Sugar-sweetened beverages,-1.1,-3.8,1.6,1.4,-3.9,1.7,Interval includes 0
+Unweighted,Raw income,Daily,Mutual adjustment,"Sweets (candy, chocolate)",-16.5,-20.6,-12.5,2.2,-20.8,-12.3,Lower SES lower
+Unweighted,Raw income,Daily,Mutual adjustment,"Salty snacks (chips, crackers)",-8.6,-12.1,-4.8,1.8,-12.2,-5,Lower SES lower
+Unweighted,Raw income,Daily,Mutual adjustment,Sugar-sweetened beverages,-3.9,-6.7,-0.7,1.6,-7,-0.8,Lower SES lower
+Unweighted,Raw income,Weekly,Age and sex,"Sweets (candy, chocolate)",-20.5,-24.6,-16.7,2.1,-24.6,-16.4,Lower SES lower
+Unweighted,Raw income,Weekly,Age and sex,"Salty snacks (chips, crackers)",-8.8,-13,-4.6,2.2,-13.1,-4.6,Lower SES lower
+Unweighted,Raw income,Weekly,Age and sex,Sugar-sweetened beverages,2.6,-1.3,6.9,2.1,-1.4,6.6,Interval includes 0
+Unweighted,Raw income,Weekly,Mutual adjustment,"Sweets (candy, chocolate)",-17.9,-22.1,-13.6,2.2,-22.2,-13.6,Lower SES lower
+Unweighted,Raw income,Weekly,Mutual adjustment,"Salty snacks (chips, crackers)",-11.2,-15.6,-6.5,2.3,-15.8,-6.7,Lower SES lower
+Unweighted,Raw income,Weekly,Mutual adjustment,Sugar-sweetened beverages,-2.9,-7.4,1.4,2.2,-7.3,1.4,Interval includes 0
+Unweighted,Maternal education,Daily,Age and sex,"Sweets (candy, chocolate)",-9.8,-12.1,-7.5,1.1,-12,-7.5,Lower SES lower
+Unweighted,Maternal education,Daily,Age and sex,"Salty snacks (chips, crackers)",-0.6,-2.3,1.2,1,-2.4,1.3,Interval includes 0
+Unweighted,Maternal education,Daily,Age and sex,Sugar-sweetened beverages,3.1,1.5,4.6,0.8,1.6,4.6,Lower SES higher
+Unweighted,Maternal education,Daily,Mutual adjustment,"Sweets (candy, chocolate)",-3.2,-5.8,-0.7,1.3,-5.7,-0.6,Lower SES lower
+Unweighted,Maternal education,Daily,Mutual adjustment,"Salty snacks (chips, crackers)",2.7,0.5,4.7,1.1,0.6,4.8,Lower SES higher
+Unweighted,Maternal education,Daily,Mutual adjustment,Sugar-sweetened beverages,4.3,2.6,5.9,0.9,2.7,6,Lower SES higher
+Unweighted,Maternal education,Weekly,Age and sex,"Sweets (candy, chocolate)",-7.3,-9.4,-5.1,1.1,-9.4,-5.2,Lower SES lower
+Unweighted,Maternal education,Weekly,Age and sex,"Salty snacks (chips, crackers)",1.4,-1,3.8,1.2,-0.9,3.8,Interval includes 0
+Unweighted,Maternal education,Weekly,Age and sex,Sugar-sweetened beverages,8.6,6.4,10.7,1.1,6.5,10.8,Lower SES higher
+Unweighted,Maternal education,Weekly,Mutual adjustment,"Sweets (candy, chocolate)",-1,-3.2,1.6,1.2,-3.4,1.4,Interval includes 0
+Unweighted,Maternal education,Weekly,Mutual adjustment,"Salty snacks (chips, crackers)",4.6,1.6,7.1,1.4,1.9,7.3,Lower SES higher
+Unweighted,Maternal education,Weekly,Mutual adjustment,Sugar-sweetened beverages,8.6,6.1,11,1.3,6.1,11,Lower SES higher
+Weighted,Equivalized income,Daily,Age and sex,"Sweets (candy, chocolate)",-20.2,-23.9,-16.6,1.9,-23.8,-16.6,Lower SES lower
+Weighted,Equivalized income,Daily,Age and sex,"Salty snacks (chips, crackers)",-7.6,-10.9,-4.8,1.6,-10.9,-4.4,Lower SES lower
+Weighted,Equivalized income,Daily,Age and sex,Sugar-sweetened beverages,-1.3,-4.1,1.5,1.5,-4.2,1.6,Interval includes 0
+Weighted,Equivalized income,Daily,Mutual adjustment,"Sweets (candy, chocolate)",-17.1,-21.7,-12.8,2.3,-21.6,-12.7,Lower SES lower
+Weighted,Equivalized income,Daily,Mutual adjustment,"Salty snacks (chips, crackers)",-9.9,-13.8,-6.3,2,-13.8,-6.1,Lower SES lower
+Weighted,Equivalized income,Daily,Mutual adjustment,Sugar-sweetened beverages,-4.5,-7.6,-1,1.7,-7.9,-1.1,Lower SES lower
+Weighted,Equivalized income,Weekly,Age and sex,"Sweets (candy, chocolate)",-18.8,-22.9,-15,2,-22.7,-14.9,Lower SES lower
+Weighted,Equivalized income,Weekly,Age and sex,"Salty snacks (chips, crackers)",-7.3,-11.3,-3.4,2.1,-11.4,-3.3,Lower SES lower
+Weighted,Equivalized income,Weekly,Age and sex,Sugar-sweetened beverages,4.8,1.1,8.4,2,1,8.7,Lower SES higher
+Weighted,Equivalized income,Weekly,Mutual adjustment,"Sweets (candy, chocolate)",-17,-21.4,-12.7,2.3,-21.4,-12.5,Lower SES lower
+Weighted,Equivalized income,Weekly,Mutual adjustment,"Salty snacks (chips, crackers)",-11.2,-15.8,-6.4,2.4,-15.8,-6.5,Lower SES lower
+Weighted,Equivalized income,Weekly,Mutual adjustment,Sugar-sweetened beverages,-1.3,-5.7,2.7,2.3,-5.7,3.1,Interval includes 0
+Weighted,Raw income,Daily,Age and sex,"Sweets (candy, chocolate)",-20.2,-24.5,-16.7,2,-24.1,-16.3,Lower SES lower
+Weighted,Raw income,Daily,Age and sex,"Salty snacks (chips, crackers)",-7.9,-11.3,-4.5,1.8,-11.3,-4.5,Lower SES lower
+Weighted,Raw income,Daily,Age and sex,Sugar-sweetened beverages,-1.5,-4.3,1.5,1.6,-4.5,1.6,Interval includes 0
+Weighted,Raw income,Daily,Mutual adjustment,"Sweets (candy, chocolate)",-16.8,-21.3,-12.7,2.3,-21.4,-12.2,Lower SES lower
+Weighted,Raw income,Daily,Mutual adjustment,"Salty snacks (chips, crackers)",-9.5,-13.4,-5.5,2,-13.5,-5.5,Lower SES lower
+Weighted,Raw income,Daily,Mutual adjustment,Sugar-sweetened beverages,-4.2,-7.2,-0.7,1.7,-7.5,-0.8,Lower SES lower
+Weighted,Raw income,Weekly,Age and sex,"Sweets (candy, chocolate)",-20.8,-25,-16.8,2.2,-25,-16.6,Lower SES lower
+Weighted,Raw income,Weekly,Age and sex,"Salty snacks (chips, crackers)",-9.5,-13.9,-5.4,2.3,-14,-5.1,Lower SES lower
+Weighted,Raw income,Weekly,Age and sex,Sugar-sweetened beverages,1.7,-2.5,5.7,2.2,-2.6,5.9,Interval includes 0
+Weighted,Raw income,Weekly,Mutual adjustment,"Sweets (candy, chocolate)",-18.7,-23.7,-14.3,2.3,-23.3,-14.2,Lower SES lower
+Weighted,Raw income,Weekly,Mutual adjustment,"Salty snacks (chips, crackers)",-12.6,-17.4,-7.7,2.5,-17.5,-7.7,Lower SES lower
+Weighted,Raw income,Weekly,Mutual adjustment,Sugar-sweetened beverages,-3.9,-8.5,0.6,2.4,-8.6,0.8,Interval includes 0
+Weighted,Maternal education,Daily,Age and sex,"Sweets (candy, chocolate)",-9.5,-11.8,-7.3,1.2,-11.8,-7.2,Lower SES lower
+Weighted,Maternal education,Daily,Age and sex,"Salty snacks (chips, crackers)",-0.1,-2.1,1.7,1,-2.1,1.8,Interval includes 0
+Weighted,Maternal education,Daily,Age and sex,Sugar-sweetened beverages,3.4,1.8,5,0.8,1.8,5,Lower SES higher
+Weighted,Maternal education,Daily,Mutual adjustment,"Sweets (candy, chocolate)",-2.9,-5.7,-0.5,1.3,-5.5,-0.4,Lower SES lower
+Weighted,Maternal education,Daily,Mutual adjustment,"Salty snacks (chips, crackers)",3.4,1.1,5.5,1.1,1.3,5.5,Lower SES higher
+Weighted,Maternal education,Daily,Mutual adjustment,Sugar-sweetened beverages,4.9,3,6.5,0.9,3.1,6.6,Lower SES higher
+Weighted,Maternal education,Weekly,Age and sex,"Sweets (candy, chocolate)",-6.7,-8.8,-4.7,1.1,-8.8,-4.6,Lower SES lower
+Weighted,Maternal education,Weekly,Age and sex,"Salty snacks (chips, crackers)",2.3,-0.1,4.5,1.2,-0.1,4.7,Interval includes 0
+Weighted,Maternal education,Weekly,Age and sex,Sugar-sweetened beverages,9.2,6.8,11.3,1.2,7,11.5,Lower SES higher
+Weighted,Maternal education,Weekly,Mutual adjustment,"Sweets (candy, chocolate)",-0.5,-2.9,2,1.3,-3,2,Interval includes 0
+Weighted,Maternal education,Weekly,Mutual adjustment,"Salty snacks (chips, crackers)",5.7,3,8.5,1.4,2.9,8.6,Lower SES higher
+Weighted,Maternal education,Weekly,Mutual adjustment,Sugar-sweetened beverages,9.4,6.8,11.9,1.3,6.9,12,Lower SES higher

@@ -1,0 +1,13 @@
+﻿food_group,scenario,lambda,estimate,ci_lower,ci_upper,bootstrap_se,normal_ci_lower,normal_ci_upper
+"Meat, poultry or fish",Benchmark floor,1,154806,41284,276404,59442,38301,271311
+"Meat, poultry or fish",Benchmark floor,0.5,70490,19400,117609,24851,21782,119197
+"Meat, poultry or fish",Benchmark floor,0.25,33662,9454,54396,11418,11282,56042
+"Meat, poultry or fish",Benchmark floor (updated method),1,156525,38243,284251,62570,33890,279159
+"Meat, poultry or fish",Benchmark floor (updated method),0.5,71292,17084,121025,26510,19334,123250
+"Meat, poultry or fish",Benchmark floor (updated method),0.25,34048,8158,56211,12270,9999,58097
+Sugar-sweetened beverages,Benchmark floor,1,149392,-3952,308433,80237,-7869,306652
+Sugar-sweetened beverages,Benchmark floor,0.5,71819,-2456,141078,37345,-1377,145014
+Sugar-sweetened beverages,Benchmark floor,0.25,35205,-1289,67544,18024,-122,70532
+Sugar-sweetened beverages,Benchmark floor (updated method),1,178675,16676,345750,84984,12110,345240
+Sugar-sweetened beverages,Benchmark floor (updated method),0.5,85650,7267,158132,39286,8651,162649
+Sugar-sweetened beverages,Benchmark floor (updated method),0.25,41923,3219,75773,18892,4896,78950

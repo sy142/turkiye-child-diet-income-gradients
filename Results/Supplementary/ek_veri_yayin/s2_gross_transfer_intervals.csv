@@ -1,0 +1,9 @@
+﻿benchmark,measure,sample_households,estimate,ci_lower,ci_upper,bootstrap_se,normal_ci_lower,normal_ci_upper
+Affordability benchmark (T52),"Annual transfer, billion TL",1941,82.904,77.823,88.168,2.671,77.668,88.14
+Affordability benchmark (T52),"Households, million",1941,3.22,3.088,3.351,0.069,3.085,3.355
+Affordability benchmark (T52),"Children, million",1941,8.644,8.254,9.031,0.203,8.247,9.041
+Affordability benchmark (T52),TL per child,1941,9590.897,9213.214,9987.357,201.973,9195.038,9986.756
+Benchmark (updated method) (Tg),"Annual transfer, billion TL",1982,95.693,90.097,101.428,2.926,89.959,101.428
+Benchmark (updated method) (Tg),"Households, million",1982,3.29,3.155,3.422,0.07,3.153,3.426
+Benchmark (updated method) (Tg),"Children, million",1982,8.791,8.393,9.186,0.204,8.391,9.191
+Benchmark (updated method) (Tg),TL per child,1982,10885.251,10494.609,11296.23,207.468,10478.622,11291.881
