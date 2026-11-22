@@ -1,0 +1,230 @@
+{
+  "besin": {
+    "et": "Meat, poultry or fish",
+    "sut": "Dairy (cheese, yogurt)",
+    "meyve": "Fruit",
+    "sebze": "Vegetables",
+    "baklagil": "Legumes (beans, chickpeas, lentils)",
+    "tahil": "Grain staples (bread, pasta)",
+    "tatli": "Sweets (candy, chocolate)",
+    "atistirmalik": "Salty snacks (chips, crackers)",
+    "icecek": "Sugar-sweetened beverages"
+  },
+  "besin_kisa": {
+    "et": "Meat, poultry or fish",
+    "sut": "Dairy",
+    "meyve": "Fruit",
+    "sebze": "Vegetables",
+    "baklagil": "Legumes",
+    "tahil": "Grain staples",
+    "tatli": "Sweets",
+    "atistirmalik": "Salty snacks",
+    "icecek": "Sugar-sweetened beverages"
+  },
+  "besin_cok_kisa": {
+    "et": "Meat, poultry or fish",
+    "sut": "Dairy",
+    "meyve": "Fruit",
+    "sebze": "Vegetables",
+    "baklagil": "Legumes",
+    "tahil": "Grain staples",
+    "tatli": "Sweets",
+    "atistirmalik": "Salty snacks",
+    "icecek": "SSBs"
+  },
+  "sinif": {
+    "hayvansal": "Animal-source foods",
+    "bitkisel": "Nutrient-dense plant foods",
+    "tahil": "Grain staples",
+    "keyfi": "Discretionary foods"
+  },
+  "egitim2": {
+    "dusuk": "Lower-secondary or less",
+    "yuksek": "Upper-secondary or higher"
+  },
+  "egitim2_baslik": "Maternal education",
+  "egitim3": {
+    "1": "Lower-secondary or less",
+    "2": "Upper-secondary",
+    "3": "Tertiary"
+  },
+  "egitim3_kisa": {
+    "1": "≤Lower sec.",
+    "2": "Upper sec.",
+    "3": "Tertiary"
+  },
+  "egitim5": {
+    "0": "No completed schooling",
+    "1": "Primary",
+    "2": "Lower-secondary",
+    "3": "Upper-secondary",
+    "4": "Tertiary"
+  },
+  "egitim_kaynak": {
+    "anne": "Biological mother in household",
+    "bakim": "Primary caregiver",
+    "eksik": "Missing"
+  },
+  "cinsiyet": {
+    "1": "Boys",
+    "2": "Girls"
+  },
+  "cinsiyet_kisa": {
+    "1": "B",
+    "2": "G"
+  },
+  "yas_katman": {
+    "1": "6–23 months",
+    "2": "2–4 years",
+    "3": "5–9 years",
+    "4": "10–13 years",
+    "5": "14–17 years"
+  },
+  "gelir_q5": {
+    "1": "Q1 (lowest)",
+    "2": "Q2",
+    "3": "Q3",
+    "4": "Q4",
+    "5": "Q5 (highest)"
+  },
+  "eksen": {
+    "gelir_sira": "Equivalized household income percentile",
+    "gelir_sira_kisa": "Income percentile",
+    "gunluk": "Daily consumption (%)",
+    "gunluk_std": "Standardized daily consumption (%)",
+    "pd": "P90 − P10 difference (percentage points)",
+    "pr": "P90/P10 ratio",
+    "sira_siklik": "Bootstrap rank frequency (steepest)",
+    "yas": "Age (years)",
+    "skor_besin": "Expected nutrient-dense score (0–5)",
+    "skor_keyfi": "Expected discretionary score (0–3)",
+    "erreygers": "Erreygers-corrected concentration index (E)",
+    "katki": "Accounting contribution to E",
+    "e_katki": "E and accounting contributions",
+    "varyans": "Share of latent variance (%)",
+    "auc": "Weighted AUC",
+    "secilen": "Share of children selected (%)",
+    "ulasilan": "Share reached (%)",
+    "degisim": "Change in daily consumption (percentage points)",
+    "skor_degisim": "Change in expected score",
+    "olcut_payi": "Children in households below the benchmark (%)",
+    "baklagil_haftalik": "Legumes several times a week or more (%)",
+    "sapma": "Stratum minus national (percentage points)",
+    "nufus_payi": "Population share (%)",
+    "pd_iki_satir": "P90 − P10 difference\n(percentage points)",
+    "pr_iki_satir": "P90/P10\nratio (log)",
+    "sira_siklik_kisa": "Steepest",
+    "tabaka_payi_kisa": "Strata (%)",
+    "nufus_payi_kisa": "Pop. (%)",
+    "uzlastirma": "Lower minus higher socioeconomic position (percentage points)",
+    "kalibrasyon_x": "Predicted, by income decile (%)",
+    "kalibrasyon_y": "Observed, weighted (%)",
+    "temsil_x": "Direct weighted estimate (%)",
+    "temsil_y": "Model-based estimate (%)"
+  },
+  "skor_kisa": {
+    "skor_besin": "Nutrient-dense",
+    "skor_keyfi": "Discretionary"
+  },
+  "ayristirma": {
+    "gelir": "Income",
+    "egitim": "Maternal education",
+    "yas_cins_komp": "Age, sex and household composition",
+    "artik": "Residual"
+  },
+  "varyans_bilesen": {
+    "toplamsal": "Between strata, additive",
+    "toplamsal_degil": "Between strata, non-additive",
+    "hane": "Between households",
+    "bolunmemis": "Between strata, not split (†)",
+    "hane_ici": "Within households"
+  },
+  "hedefleme": {
+    "kosegen": "Random selection",
+    "gelir": "Income rule",
+    "tabaka": "Stratum rule",
+    "olcut": "Affordability benchmark",
+    "olcut_g": "Benchmark (updated method)",
+    "yardim": "Current assistance",
+    "alt40": "Bottom 40% selected"
+  },
+  "seyrek": {
+    "seyrek_et": "Meat, poultry or fish less than several times a week",
+    "seyrek_baklagil": "Legumes less than several times a week",
+    "seyrek_meyve": "Fruit not daily",
+    "seyrek_sebze": "Vegetables not daily",
+    "seyrek_sut": "Dairy not daily"
+  },
+  "senaryo": {
+    "olcut_taban": "Benchmark floor",
+    "olcut_taban_g": "Benchmark floor (updated method)",
+    "ondalik_kayip": "One-decile income loss",
+    "alt40_taban": "Bottom-40% floor"
+  },
+  "lambda": {
+    "1": "λ = 1",
+    "0.5": "λ = 0.5",
+    "0.25": "λ = 0.25"
+  },
+  "olcum_senaryo": {
+    "i": "Exact",
+    "ii": "Rounded to 1,000",
+    "iii": "Log error SD 0.2",
+    "iv": "Log error SD 0.4",
+    "v": "Rounded + SD 0.4"
+  },
+  "s1_olcut": {
+    "gercek_en_dik_kalir": "Steepest group\nremains steepest",
+    "pd_goreli_yanlilik": "Relative bias\nof P90 − P10",
+    "h3_yanlis": "H3 rejection\n(baseline)",
+    "h3_guc": "H3 power",
+    "e_goreli_yanlilik": "Relative bias\nof E",
+    "vpc_zayiflama": "Stratum-share\nattenuation"
+  },
+  "h5": {
+    "seyrek": "Meat, poultry or fish less than several times a week",
+    "sik": "Meat, poultry or fish several times a week or more"
+  },
+  "lejant": {
+    "olcut_seridi": "Children in households below the benchmark",
+    "ham": "Observed decile",
+    "bant": "95% bootstrap CI",
+    "e_aralik": "E (95% bootstrap CI)",
+    "auc_tabaka": "Weighted AUC, age + strata",
+    "auc_yas": "Weighted AUC, age only",
+    "gunluk_ana": "Daily (main analysis)",
+    "haftalik": "Several times a week or more",
+    "agirlikli": "Weighted",
+    "agirliksiz": "Unweighted"
+  },
+  "tablo": {
+    "n_notu": "n is unweighted; percentages are weighted with the child sampling weight.",
+    "bootstrap": "95% bootstrap confidence interval",
+    "credible": "95% credible interval",
+    "olcut_adi": "Healthy-diet affordability benchmark applied to reported household income",
+    "keyfi_yon": "For discretionary foods, a positive E indicates that daily consumption is concentrated among higher-income children."
+  },
+  "duyarlilik_kisa": {
+    "00": "Main analysis",
+    "01": "1. Weekly threshold",
+    "03": "3. Log2 income",
+    "04": "4. Square-root scale",
+    "05": "5. Income difficulty",
+    "07_df3": "7. Spline 3 df",
+    "07_df5": "7. Spline 5 df",
+    "08": "8. Without children aged 6–23 months",
+    "09": "9. Extended covariates",
+    "11": "11. Rank recomputed",
+    "15": "15. Only children with at least\none daily response",
+    "16": "16. Adjusted for the number of daily\nresponses in the other eight groups"
+  },
+  "uzlastirma_secim": {
+    "es_gelir_sira": "Equivalized income",
+    "ham_gelir": "Raw income",
+    "anne_egitimi": "Maternal education",
+    "gun": "Daily",
+    "hafta": "Weekly",
+    "yas_cinsiyet": "Age and sex",
+    "karsilikli": "Mutual adjustment"
+  }
+}
