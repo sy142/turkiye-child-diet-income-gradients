@@ -1,0 +1,154 @@
+DIRECT ROLE IN THE ANALYSIS
+
+[survey 4.5]
+Lumley T (2026). "survey: analysis of complex survey samples." R
+package version 4.5.
+Lumley T (2004). "Analysis of Complex Survey Samples." _Journal of
+Statistical Software_, *9*(1), 1-19. R package verson 2.2.
+Lumley T (2010). _Complex Surveys: A Guide to Analysis Using R: A Guide
+to Analysis Using R_. John Wiley and Sons.
+
+[splines 4.6.1]
+R Core Team (2026). _R: A Language and Environment for Statistical
+Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+[brms 2.23.0]
+Bürkner P (2017). "brms: An R Package for Bayesian Multilevel Models
+Using Stan." _Journal of Statistical Software_, *80*(1), 1-28.
+doi:10.18637/jss.v080.i01 <https://doi.org/10.18637/jss.v080.i01>.
+Bürkner P (2018). "Advanced Bayesian Multilevel Modeling with the R
+Package brms." _The R Journal_, *10*(1), 395-411.
+doi:10.32614/RJ-2018-017 <https://doi.org/10.32614/RJ-2018-017>.
+Bürkner P (2021). "Bayesian Item Response Modeling in R with brms and
+Stan." _Journal of Statistical Software_, *100*(5), 1-54.
+doi:10.18637/jss.v100.i05 <https://doi.org/10.18637/jss.v100.i05>.
+
+[cmdstanr 0.9.0]
+Gabry J, Češnovar R, Johnson A, Bronder S (2025). _cmdstanr: R
+Interface to 'CmdStan'_. R package version 0.9.0,
+<https://mc-stan.org/cmdstanr/>.
+
+[posterior 1.7.0]
+Bürkner P, Gabry J, Kay M, Vehtari A (2026). "posterior: Tools for
+Working with Posterior Distributions." R package version 1.7.0,
+<https://mc-stan.org/posterior/>.
+Vehtari A, Gelman A, Simpson D, Carpenter B, Bürkner P (2021).
+"Rank-normalization, folding, and localization: An improved Rhat for
+assessing convergence of MCMC (with discussion)." _Bayesian Analysis_,
+*16*(2), 667-718.
+Margossian C, Hoffman M, Sountsov P, Riou-Durand L, Vehtari A, Gelman A
+(2024). "Nested Rhat: Assessing the convergence of Markov chain Monte
+Carlo when running many short chains." _Bayesian Analysis_.
+doi:10.1214/24-BA1453 <https://doi.org/10.1214/24-BA1453>.
+Lambert B, Vehtari A (2022). "Rstar: A robust MCMC convergence
+diagnostic with uncertainty using decision tree classifiers." _Bayesian
+Analysis_, *17*(2), 353-379. doi:10.1214/20-BA1252
+<https://doi.org/10.1214/20-BA1252>.
+Vehtari A, Simpson D, Gelman A, Yao Y, Gabry J (2024). "Pareto smoothed
+importance sampling." _Journal of Machine Learning Research_, *25*(72),
+1-58.
+
+[lme4 2.0.6]
+Bates D, Mächler M, Bolker B, Walker S (2015). "Fitting Linear
+Mixed-Effects Models Using lme4." _Journal of Statistical Software_,
+*67*(1), 1-48. doi:10.18637/jss.v067.i01
+<https://doi.org/10.18637/jss.v067.i01>.
+
+[WeightedROC 2026.8.27]
+Hocking TD (2026). _WeightedROC: Fast, Weighted ROC Curves_.
+doi:10.32614/CRAN.package.WeightedROC
+<https://doi.org/10.32614/CRAN.package.WeightedROC>. R package version
+2026.8.27, <https://CRAN.R-project.org/package=WeightedROC>.
+
+[MASS 7.3.66]
+Ripley BD, Venables WN (2002). _Modern Applied Statistics with S_,
+Fourth edition. Springer, New York. ISBN 0-387-95457-0,
+<https://www.stats.ox.ac.uk/pub/MASS4/>.
+
+[CmdStan 2.40.0]
+Stan Development Team. CmdStan: the command-line interface to Stan. https://mc-stan.org
+
+AUXILIARY PACKAGES (role)
+
+[data.table 1.18.4] Data handling
+Barrett T, Dowle M, Srinivasan A, Gorecki J, Chirico M, Hocking T,
+Schwendinger B, Krylov I (2026). _data.table: Extension of
+`data.frame`_. doi:10.32614/CRAN.package.data.table
+<https://doi.org/10.32614/CRAN.package.data.table>. R package version
+1.18.4, <https://CRAN.R-project.org/package=data.table>.
+
+[readr 2.2.0] Reading CSV files
+Wickham H, Hester J, Bryan J (2026). _readr: Read Rectangular Text
+Data_. doi:10.32614/CRAN.package.readr
+<https://doi.org/10.32614/CRAN.package.readr>. R package version 2.2.0,
+<https://CRAN.R-project.org/package=readr>.
+
+[arrow 25.0.0] Parquet output
+Richardson N, Cook I, Crane N, Dunnington D, François R, Keane J, Mecum
+B, Moldovan-Grünfeld D, Ooms J, Wujciak-Jens J, Apache Arrow (2026).
+_arrow: Integration to 'Apache' 'Arrow'_.
+doi:10.32614/CRAN.package.arrow
+<https://doi.org/10.32614/CRAN.package.arrow>. R package version
+25.0.0, <https://CRAN.R-project.org/package=arrow>.
+
+[jsonlite 2.0.0] Labels and numbers file
+Ooms J (2014). "The jsonlite Package: A Practical and Consistent
+Mapping Between JSON Data and R Objects." _arXiv:1403.2805 [stat.CO]_.
+<https://arxiv.org/abs/1403.2805>.
+
+[future 1.70.0] Parallel processing
+Bengtsson H (2021). "A Unifying Framework for Parallel and Distributed
+Processing in R using Futures." _The R Journal_, *13*(2), 208-227.
+doi:10.32614/RJ-2021-048 <https://doi.org/10.32614/RJ-2021-048>.
+<https://doi.org/10.32614/RJ-2021-048>.
+
+[future.apply 1.20.2] Parallel processing
+Bengtsson H (2021). "A Unifying Framework for Parallel and Distributed
+Processing in R using Futures." _The R Journal_, *13*(2), 208-227.
+doi:10.32614/RJ-2021-048 <https://doi.org/10.32614/RJ-2021-048>.
+<https://doi.org/10.32614/RJ-2021-048>.
+
+[flextable 0.10.0] Word tables
+Gohel D, Skintzos P (2026). _flextable: Functions for Tabular
+Reporting_. doi:10.32614/CRAN.package.flextable
+<https://doi.org/10.32614/CRAN.package.flextable>. R package version
+0.10.0, <https://CRAN.R-project.org/package=flextable>.
+
+[officer 0.7.6] Word tables
+Gohel D, Moog S, Heckmann M (2026). _officer: Manipulation of Microsoft
+Word and PowerPoint Documents_. doi:10.32614/CRAN.package.officer
+<https://doi.org/10.32614/CRAN.package.officer>. R package version
+0.7.6, <https://CRAN.R-project.org/package=officer>.
+
+[openxlsx 4.2.8.1] Excel tables
+Schauberger P, Walker A (2025). _openxlsx: Read, Write and Edit xlsx
+Files_. doi:10.32614/CRAN.package.openxlsx
+<https://doi.org/10.32614/CRAN.package.openxlsx>. R package version
+4.2.8.1, <https://CRAN.R-project.org/package=openxlsx>.
+
+[readxl 1.5.0] Reading the Excel record layouts
+Wickham H, Bryan J (2026). _readxl: Read Excel Files_.
+doi:10.32614/CRAN.package.readxl
+<https://doi.org/10.32614/CRAN.package.readxl>. R package version
+1.5.0, <https://CRAN.R-project.org/package=readxl>.
+
+[renv 1.2.3] Package lockfile
+Ushey K, Wickham H (2026). _renv: Project Environments_.
+doi:10.32614/CRAN.package.renv
+<https://doi.org/10.32614/CRAN.package.renv>. R package version 1.2.3,
+<https://CRAN.R-project.org/package=renv>.
+
+[R]
+R Core Team (2026). _R: A Language and Environment for Statistical
+Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+PYTHON LIBRARIES (figures)
+
+Hunter JD. Matplotlib: A 2D graphics environment. Computing in Science & Engineering 2007;9:90-95.
+Harris CR, et al. Array programming with NumPy. Nature 2020;585:357-362.
+The pandas development team. pandas-dev/pandas: Pandas. Zenodo. https://doi.org/10.5281/zenodo.3509134
+Clark A, et al. Pillow (PIL Fork). https://python-pillow.org

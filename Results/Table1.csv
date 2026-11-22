@@ -1,0 +1,55 @@
+Characteristic,Equivalized household income quintile Q1 (lowest),Equivalized household income quintile Q2,Equivalized household income quintile Q3,Equivalized household income quintile Q4,Equivalized household income quintile Q5 (highest),Total
+"Children, n","2,584","2,880","2,953","2,888","3,042","14,347"
+"Age group, n (%)","","","","","",""
+6–23 months,149 (5.8),163 (6.0),236 (8.2),170 (6.2),249 (8.5),967 (6.9)
+2–4 years,337 (13.2),401 (14.5),543 (18.0),435 (15.3),610 (20.6),"2,326 (16.3)"
+5–9 years,759 (28.2),902 (31.1),997 (33.1),868 (29.0),945 (29.7),"4,471 (30.2)"
+10–13 years,601 (23.2),719 (25.2),599 (20.5),716 (25.1),665 (22.1),"3,300 (23.2)"
+14–17 years,738 (29.6),695 (23.3),578 (20.2),699 (24.3),573 (19.1),"3,283 (23.3)"
+"Girls, n (%)","1,258 (48.9)","1,401 (49.3)","1,449 (49.5)","1,390 (48.6)","1,447 (47.7)","6,945 (48.8)"
+"Maternal (or primary caregiver) education, n (%)","","","","","",""
+No completed schooling,"1,146 (43.7)",816 (28.3),379 (13.2),194 (7.3),140 (4.6),"2,675 (19.3)"
+Primary,923 (36.1),"1,099 (38.4)","1,052 (35.9)",864 (30.5),339 (12.1),"4,277 (30.6)"
+Lower-secondary,329 (12.9),538 (18.9),671 (22.7),591 (20.3),254 (8.7),"2,383 (16.7)"
+Upper-secondary,149 (5.6),353 (12.0),637 (21.0),814 (27.9),674 (22.6),"2,627 (17.8)"
+Tertiary,37 (1.6),74 (2.5),214 (7.2),425 (14.0),"1,635 (52.1)","2,385 (15.5)"
+"Education reported for the primary caregiver, n (%)",58 (2.1),42 (1.4),55 (1.9),70 (3.0),61 (3.0),286 (2.3)
+"Mother (or primary caregiver) employed, n (%)",166 (6.6),284 (9.7),372 (12.5),848 (29.9),"1,835 (59.6)","3,505 (23.8)"
+"Household members, mean (SD)","","","","","",""
+Aged 0–5 years,0.9 (1.0),0.8 (0.8),0.7 (0.8),0.6 (0.7),0.6 (0.7),0.7 (0.8)
+Aged 6–13 years,1.7 (1.2),1.5 (1.0),1.1 (0.8),1.0 (0.9),0.9 (0.8),1.2 (1.0)
+Aged 14–17 years,0.9 (0.9),0.6 (0.7),0.4 (0.7),0.4 (0.6),0.3 (0.5),0.5 (0.7)
+Aged 18–64 years,2.9 (1.5),2.4 (0.9),2.4 (0.9),2.4 (0.9),2.2 (0.8),2.5 (1.0)
+Aged 65 years or older,0.2 (0.5),0.1 (0.3),0.1 (0.4),0.1 (0.4),0.1 (0.3),0.1 (0.4)
+Household size,6.7 (2.3),5.4 (1.2),4.7 (1.4),4.5 (1.3),4.0 (1.2),5.1 (1.8)
+"Difficulty meeting basic needs with household income, n (%)","","","","","",""
+Very easy or easy,18 (1.0),54 (2.0),93 (3.3),267 (9.7),891 (29.1),"1,323 (9.1)"
+Moderate,333 (13.7),582 (20.7),879 (30.2),"1,257 (43.5)","1,517 (49.3)","4,568 (31.5)"
+Difficult,"1,070 (42.1)","1,327 (45.7)","1,311 (44.3)",993 (34.0),502 (16.9),"5,203 (36.6)"
+Very difficult,"1,163 (43.2)",917 (31.6),670 (22.2),371 (12.8),132 (4.7),"3,253 (22.8)"
+"Assistance received in the past 12 months, n (%)","","","","","",""
+Social assistance for families (household level),812 (28.6),633 (21.3),476 (15.4),169 (5.6),86 (3.0),"2,176 (14.7)"
+Housing or food assistance (household level),305 (11.1),289 (10.1),183 (5.9),45 (1.4),5 (0.2),827 (5.7)
+Social and economic support for the child (SED; child level),165 (5.9),97 (3.2),100 (2.9),42 (1.3),14 (0.5),418 (2.8)
+Any of the above (household or child level),990 (35.5),805 (27.0),623 (20.1),226 (7.4),101 (3.6),"2,745 (18.7)"
+"Living in a household with reported income below the healthy-diet affordability benchmark [a], n (%)","2,583 (99.9)","2,447 (86.5)",264 (9.4),0 (0.0),0 (0.0),"5,294 (39.1)"
+"Grocery store or market within walking distance, n (%)","2,086 (79.5)","2,511 (87.7)","2,732 (92.5)","2,715 (93.5)","2,931 (96.2)","12,975 (89.9)"
+"Housing and neighborhood problems (0–7), mean (SD)",2.2 (1.8),1.7 (1.6),1.3 (1.4),1.0 (1.2),0.8 (1.0),1.4 (1.5)
+"Caregiver-reported daily consumption, n (%)","","","","","",""
+"Meat, poultry or fish",163 (6.5),270 (9.2),293 (10.9),389 (13.5),719 (23.2),"1,834 (12.7)"
+"Dairy (cheese, yogurt)","1,200 (47.5)","1,508 (51.9)","1,758 (60.7)","1,801 (62.4)","2,024 (66.4)","8,291 (57.8)"
+Fruit,753 (30.5),"1,156 (40.0)","1,569 (53.7)","1,753 (60.5)","2,069 (67.8)","7,300 (50.6)"
+Vegetables,653 (26.1),773 (27.2),949 (33.1),"1,056 (36.9)","1,297 (41.9)","4,728 (33.1)"
+"Legumes (beans, chickpeas, lentils)",230 (9.1),323 (11.6),260 (9.5),322 (11.7),405 (12.8),"1,540 (10.9)"
+"Grain staples (bread, pasta)","1,398 (55.1)","1,812 (63.0)","1,875 (64.2)","1,922 (67.0)","1,911 (62.7)","8,918 (62.4)"
+"Sweets (candy, chocolate)",529 (21.3),795 (27.7),"1,009 (34.3)","1,143 (39.7)","1,227 (40.2)","4,703 (32.7)"
+"Salty snacks (chips, crackers)",400 (16.1),536 (18.4),665 (23.4),740 (26.2),679 (22.7),"3,020 (21.4)"
+Sugar-sweetened beverages,344 (13.7),422 (14.4),475 (16.4),482 (16.9),413 (14.0),"2,136 (15.1)"
+
+"Note: n, unweighted number of children; percentages, means and standard deviations are weighted with the child sampling weight. Household characteristics are attributed to each child living in the household. Quintiles are weighted fractional-rank quintiles of equivalized household income among analyzed children."
+"Note: Small-cell rule, applied to the number of children in the column (the denominator): no percentage is shown when the column has fewer than 20 children and percentages are flagged when it has 20–50 children. Every column has at least 2,584 children, so no cell is suppressed or flagged."
+"Note: Age group 6–23 months: the food questions were asked from the seventh month of age, so this group contains children aged 7–23 months. Maternal education levels correspond to about 4–5 (primary), 8 (lower-secondary) and 11–12 (upper-secondary) years of schooling; tertiary includes 2- or 3-year colleges, faculties and postgraduate degrees. Very easy and easy are combined because few households chose very easy."
+"Note: [a] Benchmark applied to reported household income: per-capita income below 41.52 TL per person per day (cost of a healthy diet divided by 0.52). With the approximate updated method (43.39 TL per person per day), the share is 39.7%. The share is not the FAO–World Bank affordability indicator, which uses national income distributions."
+"Note: Daily consumption in the total column differs by at most 0.1 percentage point from the TurkStat bulletin; the six children without maternal (or primary caregiver) education are not in the analytic sample, and on all 14,353 responding children the nine percentages equal the bulletin."
+"Note: Abbreviations: TL, Turkish lira; SD, standard deviation; SED, social and economic support."
+

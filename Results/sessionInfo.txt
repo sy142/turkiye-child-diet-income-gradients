@@ -1,0 +1,52 @@
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Turkish_Türkiye.utf8  LC_CTYPE=Turkish_Türkiye.utf8   
+[3] LC_MONETARY=Turkish_Türkiye.utf8 LC_NUMERIC=C                    
+[5] LC_TIME=Turkish_Türkiye.utf8    
+
+time zone: Europe/Istanbul
+tzcode source: internal
+
+attached base packages:
+[1] splines   grid      stats     graphics  grDevices utils     datasets 
+[8] methods   base     
+
+other attached packages:
+[1] openxlsx_4.2.8.1  officer_0.7.6     flextable_0.10.0  jsonlite_2.0.0   
+[5] survey_4.5        survival_3.8-9    Matrix_1.7-5      data.table_1.18.4
+
+loaded via a namespace (and not attached):
+ [1] tensorA_0.36.2.1        gtable_0.3.6            xfun_0.60              
+ [4] ggplot2_4.0.3           processx_3.9.0          lattice_0.22-9         
+ [7] vctrs_0.7.3             tools_4.6.1             generics_0.1.4         
+[10] parallel_4.6.1          tibble_3.3.1            cmdstanr_0.9.0         
+[13] pkgconfig_2.0.3         checkmate_2.3.4         RColorBrewer_1.1-3     
+[16] S7_0.2.2                distributional_0.8.1    uuid_1.2-2             
+[19] lifecycle_1.0.5         compiler_4.6.1          farver_2.1.2           
+[22] textshaping_1.0.5       mitools_2.4             fontquiver_0.2.1       
+[25] fontLiberation_0.1.0    htmltools_0.5.9         pillar_1.11.1          
+[28] tidyr_1.3.2             MASS_7.3-66             openssl_2.4.2          
+[31] abind_1.4-8             fontBitstreamVera_0.1.1 posterior_1.7.0        
+[34] tidyselect_1.2.1        zip_3.0.1               digest_0.6.39          
+[37] stringi_1.8.7           dplyr_1.2.1             purrr_1.2.2            
+[40] fastmap_1.2.0           cli_3.6.6               magrittr_2.0.5         
+[43] patchwork_1.3.2         gdtools_0.6.0           scales_1.4.0           
+[46] backports_1.5.1         rmarkdown_2.31          otel_0.2.0             
+[49] askpass_1.2.1           ragg_1.5.2              evaluate_1.0.5         
+[52] knitr_1.51              rlang_1.3.0             Rcpp_1.1.2             
+[55] glue_1.8.1              DBI_1.3.0               xml2_1.6.0             
+[58] R6_2.6.1                systemfonts_1.3.2      
+
+CmdStan: 2.40.0
+CmdStan yolu: <HOME>/.cmdstan/cmdstan-2.40.0
+
+Ham veri md5:
+TCA_Fert_0-17_Mikroveri.csv 1079f3ed69ae57d7d07fe400cf4428d9
+TCA_Hane_Mikroveri.csv 227be766401550a401308033042fa1ec
+TCA_Fertliste_Mikroveri.csv 38cfe08d866e81b4df9ee2386d862b01
