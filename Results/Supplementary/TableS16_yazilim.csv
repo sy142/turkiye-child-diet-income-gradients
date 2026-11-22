@@ -1,0 +1,29 @@
+Software,Version,Role
+A. Software and packages,"",""
+R,4.6.1,Analysis environment
+survey,4.5,Survey design and bootstrap replicate weights
+splines,4.6.1,Natural splines
+brms,2.23.0,Bayesian multilevel models (MAIHDA)
+cmdstanr,0.9.0,Interface to CmdStan
+CmdStan,2.40.0,Sampling
+posterior,1.7.0,Posterior summaries
+lme4,2.0-6,Two-level sensitivity models and simulation
+WeightedROC,2026.8.27,Weighted AUC
+MASS,7.3-66,Ordinal models
+data.table,1.18.4,Data handling (auxiliary)
+flextable,0.10.0,Tables (auxiliary)
+Python,3.13.7,Figures
+matplotlib,3.10.5,Figures
+B. External data sources (retrieved 16 November 2026),"",""
+Quantity,Value used,Source
+"Cost of a healthy diet, Türkiye 2022",4.44 PPP$ per person per day,"World Bank, Food Prices for Nutrition DataHub 5.0, series CoHD_PPP (last updated 21 July 2026)"
+"Cost of a healthy diet in local currency, 2022 (check)",21.61 TL per person per day,"World Bank, Food Prices for Nutrition DataHub 5.0, series CoHD_LCU"
+"PPP conversion factor, private consumption, 2022",4.86323 TL per international $,"World Bank, World Development Indicators, PA.NUS.PRVT.PP (last updated 11 November 2026)"
+Upper-middle-income poverty line,8.30 $ per person per day (2021 PPP),"World Bank, June 2025 global poverty update"
+Non-food share of basic needs,54%,"Bai et al. 2024, FAO Agricultural Development Economics Working Paper"
+"Food and non-alcoholic beverages CPI, 2022",October–December mean / annual mean = 1.1667,"OECD, DF_PRICES_ALL, national consumer price index (TurkStat source), monthly index"
+
+"Note: Panel A: the full R session information, the Python environment and the package citations are provided with the analysis code. Fonts: Sofia Sans (SIL Open Font License 1.1); color maps: Scientific Colour Maps 8 (Crameri 2023)."
+"Note: Panel B: the cost of a healthy diet in TL used in the analysis is 4.44 × 4.86323 = 21.593 TL per person per day; the series in local currency (21.61 TL) differs by 0.08% and was used only as a check. All sources are publicly available aggregate data."
+"Note: Abbreviations: TL, Turkish lira; PPP, purchasing power parity; CPI, consumer price index; AUC, area under the receiver operating characteristic curve; MAIHDA, multilevel analysis of individual heterogeneity and discriminatory accuracy."
+

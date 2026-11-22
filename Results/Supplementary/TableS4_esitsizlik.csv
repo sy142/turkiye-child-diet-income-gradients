@@ -1,0 +1,18 @@
+Food group,Index C (95% CI),Index E (95% CI),Accounting contribution to E (95% CI) Income,Accounting contribution to E (95% CI) Maternal education,Accounting contribution to E (95% CI) Age,Accounting contribution to E (95% CI) Sex,Accounting contribution to E (95% CI) Household composition,"Share of E Income, %","Share of E Maternal education, %"
+Animal-source foods,"","","","","","","","",""
+"Meat, poultry or fish","0.251 (0.215, 0.289)","0.127 (0.109, 0.146)","0.107 (0.080, 0.133)","0.024 (0.009, 0.038)","−0.001 (−0.003, 0.0001)","0.0003 (−0.0002, 0.0009)","−0.003 (−0.015, 0.010)","84 (69, 98)","19 (8, 31)"
+"Dairy (cheese, yogurt)","0.070 (0.057, 0.083)","0.163 (0.134, 0.191)","0.135 (0.096, 0.170)","0.046 (0.027, 0.064)","0.001 (−0.001, 0.003)","0.0000 (−0.0002, 0.0003)","−0.019 (−0.040, 0.004)","83 (66, 99)","28 (16, 42)"
+Nutrient-dense plant foods,"","","","","","","","",""
+Fruit,"0.155 (0.139, 0.170)","0.313 (0.284, 0.341)","0.214 (0.175, 0.249)","0.081 (0.062, 0.100)","0.007 (0.004, 0.010)","0.0000 (−0.0003, 0.0003)","0.011 (−0.009, 0.034)","68 (59, 76)","26 (20, 33)"
+Vegetables,"0.105 (0.083, 0.127)","0.139 (0.111, 0.167)","0.114 (0.076, 0.151)","0.048 (0.029, 0.067)","0.001 (−0.001, 0.003)","−0.0001 (−0.0006, 0.0002)","−0.023 (−0.045, −0.001)","82 (62, 100)","35 (21, 51)"
+"Legumes (beans, chickpeas, lentils)","0.059 (0.016, 0.101)","0.026 (0.007, 0.043)","0.039 (0.012, 0.064)","0.006 (−0.007, 0.021)","−0.001 (−0.002, 0.0005)","0.0001 (−0.0001, 0.0004)","−0.019 (−0.033, −0.003)","150 (70, 321)","25 (−35, 140)"
+Grain staples,"","","","","","","","",""
+"Grain staples (bread, pasta)","0.024 (0.012, 0.036)","0.060 (0.030, 0.090)","0.082 (0.045, 0.118)","−0.002 (−0.021, 0.016)","−0.007 (−0.010, −0.004)","0.0001 (−0.0002, 0.0006)","−0.013 (−0.035, 0.010)","136 (91, 210)","−4 (−44, 30)"
+Discretionary foods,"","","","","","","","",""
+"Sweets (candy, chocolate)","0.126 (0.106, 0.147)","0.165 (0.139, 0.191)","0.141 (0.105, 0.177)","0.025 (0.006, 0.043)","−0.009 (−0.013, −0.005)","0.0000 (−0.0002, 0.0003)","0.008 (−0.012, 0.028)","85 (70, 100)","15 (3, 27)"
+"Salty snacks (chips, crackers)","0.079 (0.052, 0.107)","0.067 (0.045, 0.091)","0.084 (0.053, 0.117)","−0.018 (−0.034, −0.002)","−0.006 (−0.008, −0.003)","0.0003 (−0.0002, 0.0009)","0.006 (−0.011, 0.023)","125 (94, 163)","−26 (−55, −3)"
+Sugar-sweetened beverages,"0.015 (−0.019, 0.051)","0.009 (−0.011, 0.030)","0.040 (0.013, 0.068)","−0.024 (−0.038, −0.010)","−0.006 (−0.008, −0.004)","0.0004 (−0.0003, 0.0010)","−0.001 (−0.018, 0.014)",–,–
+
+"Note: C, concentration index; E, Erreygers-corrected concentration index (8 × weighted covariance of daily consumption and the income rank). Contributions are 8 × β_j × cov(x_j, rank) from a linear probability model with the G1 covariates, grouped by determinant; they sum to E. The residual contribution is zero by construction: the income rank is a linear combination of the income spline columns. Sex contributions are shown with four decimals. Shares are shown only when the 95% interval of E excludes zero; –, not shown. For discretionary foods a positive E indicates that daily consumption is concentrated among higher-income children. Intervals are 95% bootstrap confidence intervals."
+"Note: Abbreviations: CI, confidence interval."
+

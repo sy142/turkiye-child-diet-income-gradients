@@ -1,0 +1,35 @@
+Food group,6–23 months,2–4 years,5–9 years,10–13 years,14–17 years,"Wald p, logit coefficients","Wald p, P90 − P10 scale"
+"A. Income-graded differences (P90 − P10, pp; 95% CI) by age group (model G1-Y)","","","","","","",""
+Animal-source foods,"","","","","","",""
+"Meat, poultry or fish","16.5 (10.7, 22.4)","9.7 (3.6, 15.7)","12.1 (7.6, 16.2)","16.3 (11.9, 20.9)","14.1 (9.8, 18.8)",0.503,0.167
+"Dairy (cheese, yogurt)","27.7 (16.8, 37.8)","13.0 (5.1, 20.5)","18.6 (12.2, 24.6)","10.6 (4.0, 16.9)","13.8 (7.1, 20.1)",0.007,0.011
+Nutrient-dense plant foods,"","","","","","",""
+Fruit,"44.8 (35.0, 55.7)","27.0 (19.2, 34.5)","27.9 (21.4, 33.9)","19.2 (12.3, 25.9)","21.2 (14.4, 27.4)",<0.001,<0.001
+Vegetables,"30.2 (20.0, 40.3)","10.9 (3.3, 18.5)","13.1 (7.1, 18.8)","8.2 (1.7, 14.8)","11.5 (5.0, 17.7)",0.013,0.003
+"Legumes (beans, chickpeas, lentils)","8.4 (2.2, 14.7)","0.9 (−4.7, 6.1)","4.0 (−0.01, 7.7)","6.4 (1.7, 10.7)","6.2 (1.8, 10.7)",0.277,0.174
+Grain staples,"","","","","","",""
+"Grain staples (bread, pasta)","12.8 (2.6, 22.5)","4.9 (−2.6, 12.7)","8.4 (2.3, 14.5)","12.5 (6.2, 19.0)","9.5 (3.0, 16.1)",0.316,0.377
+Discretionary foods,"","","","","","",""
+"Sweets (candy, chocolate)","−7.1 (−13.6, −1.4)","12.0 (4.9, 19.5)","21.6 (15.3, 27.3)","21.1 (14.4, 28.0)","15.4 (9.3, 21.7)",<0.001,<0.001
+"Salty snacks (chips, crackers)","−1.4 (−7.3, 4.1)","4.2 (−1.6, 10.1)","10.4 (5.1, 15.5)","11.4 (5.7, 17.4)","9.3 (3.9, 14.7)",0.442,0.006
+Sugar-sweetened beverages,"−1.6 (−4.9, 1.5)","−0.6 (−5.9, 4.6)","0.0 (−4.7, 4.5)","8.3 (3.2, 13.7)","8.1 (2.8, 13.5)",0.314,<0.001
+B. Children aged 6–23 months: daily consumption by breastfeeding and income tertile (%),"","","","","","",""
+Food group,"Continued, T1 (n = 119)","Continued, T2 (n = 192)","Continued, T3 (n = 214)","Not continued, T1 (n = 118)","Not continued, T2 (n = 178)","Not continued, T3 (n = 144)",""
+Animal-source foods,"","","","","","",""
+"Meat, poultry or fish",7.8,6.1,18.9,1.9,11.9,20.3,""
+"Dairy (cheese, yogurt)",41.3,54.0,62.8,47.3,61.5,74.2,""
+Nutrient-dense plant foods,"","","","","","",""
+Fruit,34.6,45.7,77.6,29.3,52.0,79.0,""
+Vegetables,28.2,29.2,52.0,19.8,40.5,52.9,""
+"Legumes (beans, chickpeas, lentils)",10.6,6.7,10.9,4.2,11.2,15.2,""
+Grain staples,"","","","","","",""
+"Grain staples (bread, pasta)",35.8,38.2,48.0,45.2,47.1,55.0,""
+Discretionary foods,"","","","","","",""
+"Sweets (candy, chocolate)",7.7,7.7,5.9,13.9,13.8,8.9,""
+"Salty snacks (chips, crackers)",6.3,4.0,2.6,11.3,9.3,11.5,""
+Sugar-sweetened beverages,3.5,3.8,–,5.4,4.5,3.2,""
+
+"Note: Panel A: each age group's curve is averaged over the children of that group; 95% bootstrap confidence intervals. Wald p, logit coefficients: test of the income-spline × age-group coefficients (12 df), the test set in the analysis plan. Wald p, P90 − P10 scale: supporting test (post hoc, added after the main results were seen) of equal P90 − P10 differences across the five age groups (4 df) with the bootstrap replicate covariance. In the 6–23-month group only children aged 7–23 months were asked the food questions. Children aged 6–23 months consuming the food daily (unweighted n): meat, poultry or fish (115); dairy (559); fruit (535); vegetables (372); legumes (97); grain staples (439); sweets (92); salty snacks (68); sugar-sweetened beverages (33)."
+"Note: Panel B: n, unweighted number of children in the cell (column); percentages are weighted shares consuming the food daily. Continued, breastfeeding continues; not continued, never breastfed or breastfeeding stopped; children with unknown breastfeeding status (n = 2) are not included. T1–T3, tertiles of equivalized household income (whole sample). Small-cell rule (all tables): no percentage is shown when the denominator has fewer than 20 children or the numerator has one or two children (–), and percentages based on 20–50 children are flagged with [a]. Here one cell is withheld because one or two children consumed the food daily."
+"Note: Abbreviations: pp, percentage points; df, degrees of freedom; CI, confidence interval."
+

@@ -1,0 +1,18 @@
+Food group,"G0: P90 − P10, pp (95% CI)","G1: P90 − P10, pp (95% CI)",Difference as % of G0 (95% CI)
+Animal-source foods,"","",""
+"Meat, poultry or fish","16.4 (13.5, 19.4)","13.6 (10.3, 16.9)","17 (8, 28)"
+"Dairy (cheese, yogurt)","20.3 (15.8, 24.2)","15.9 (11.0, 20.5)","21 (11, 34)"
+Nutrient-dense plant foods,"","",""
+Fruit,"33.0 (28.5, 36.9)","25.2 (20.1, 29.7)","23 (17, 31)"
+Vegetables,"17.9 (13.9, 21.9)","12.9 (8.2, 17.4)","28 (17, 43)"
+"Legumes (beans, chickpeas, lentils)","5.9 (3.0, 8.8)","4.9 (1.6, 8.0)","17 (−8, 53)"
+Grain staples,"","",""
+"Grain staples (bread, pasta)","9.1 (4.8, 13.3)","9.5 (5.0, 14.0)","−4 (−31, 19)"
+Discretionary foods,"","",""
+"Sweets (candy, chocolate)","18.4 (14.5, 22.3)","16.5 (12.0, 20.8)","10 (−0.2, 22)"
+"Salty snacks (chips, crackers)","6.5 (3.2, 10.0)","8.7 (5.0, 12.5)","−34 (−82, −8)"
+Sugar-sweetened beverages,"1.0 (−1.9, 3.9)","4.1 (0.7, 7.4)",–
+
+"Note: G0 adjusts for age, sex and household composition; G1 adds maternal (or primary caregiver) education (five levels). The last column is the share of the G0 difference that coincides with maternal education; it is not a mediated or causal share. –, not shown when the G0 interval includes zero. CI, 95% bootstrap confidence interval."
+"Note: Abbreviations: pp, percentage points."
+

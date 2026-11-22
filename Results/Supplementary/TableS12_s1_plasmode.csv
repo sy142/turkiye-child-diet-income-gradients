@@ -1,0 +1,103 @@
+Criterion and food group,Exact,"Rounded to 1,000",Log error SD 0.2,Log error SD 0.4,Rounded + SD 0.4
+Bias of P90 − P10 (pp),"","","","",""
+"Meat, poultry or fish",−0.05,−0.15,−1.52,−4.15,−4.11
+"Dairy (cheese, yogurt)",0.04,−0.36,−2.62,−5.79,−5.80
+Fruit,0.05,−0.39,−3.45,−8.39,−8.45
+Vegetables,0.05,−0.17,−1.73,−4.25,−4.22
+"Legumes (beans, chickpeas, lentils)",−0.01,−0.05,−0.54,−1.54,−1.49
+"Grain staples (bread, pasta)",0.01,−0.20,−1.42,−3.44,−3.50
+"Sweets (candy, chocolate)",−0.01,−0.27,−2.18,−5.47,−5.41
+"Salty snacks (chips, crackers)",−0.08,−0.24,−1.27,−2.95,−2.88
+Sugar-sweetened beverages,−0.03,−0.12,−0.65,−1.42,−1.35
+Relative bias of P90 − P10,"","","","",""
+"Meat, poultry or fish",0.00,−0.01,−0.11,−0.31,−0.30
+"Dairy (cheese, yogurt)",0.00,−0.02,−0.16,−0.36,−0.36
+Fruit,0.00,−0.02,−0.14,−0.33,−0.34
+Vegetables,0.00,−0.01,−0.13,−0.33,−0.33
+"Legumes (beans, chickpeas, lentils)",0.00,−0.01,−0.11,−0.31,−0.30
+"Grain staples (bread, pasta)",0.00,−0.02,−0.15,−0.36,−0.37
+"Sweets (candy, chocolate)",0.00,−0.02,−0.13,−0.33,−0.33
+"Salty snacks (chips, crackers)",−0.01,−0.03,−0.15,−0.34,−0.33
+Sugar-sweetened beverages,−0.01,−0.03,−0.16,−0.35,−0.33
+Empirical SE / model SE,"","","","",""
+"Meat, poultry or fish",1.07,1.06,1.06,1.05,1.04
+"Dairy (cheese, yogurt)",1.00,1.01,1.01,1.01,0.99
+Fruit,1.01,1.01,1.01,1.03,1.00
+Vegetables,1.01,1.01,1.00,1.03,1.01
+"Legumes (beans, chickpeas, lentils)",1.02,1.02,1.01,1.03,1.02
+"Grain staples (bread, pasta)",0.96,0.97,0.97,0.99,0.99
+"Sweets (candy, chocolate)",1.05,1.04,1.03,1.02,1.02
+"Salty snacks (chips, crackers)",1.01,1.01,1.00,1.01,1.02
+Sugar-sweetened beverages,1.01,1.01,1.01,1.03,1.03
+"Coverage of 95% CI, normal approximation with the linearization SE","","","","",""
+"Meat, poultry or fish",0.938,0.939,0.813,0.190,0.192
+"Dairy (cheese, yogurt)",0.946,0.943,0.793,0.210,0.209
+Fruit,0.954,0.944,0.668,0.029,0.020
+Vegetables,0.940,0.943,0.877,0.454,0.439
+"Legumes (beans, chickpeas, lentils)",0.941,0.942,0.929,0.779,0.794
+"Grain staples (bread, pasta)",0.953,0.950,0.917,0.618,0.621
+"Sweets (candy, chocolate)",0.936,0.937,0.799,0.190,0.218
+"Salty snacks (chips, crackers)",0.949,0.944,0.896,0.590,0.599
+Sugar-sweetened beverages,0.945,0.941,0.926,0.836,0.822
+"Coverage of 95% CI, percentile bootstrap (200 repetitions)","","","","",""
+"Meat, poultry or fish",0.940,0.945,0.810,0.205,0.220
+Fruit,0.960,0.965,0.665,0.020,0.025
+Sugar-sweetened beverages,0.935,0.935,0.920,0.805,0.805
+Bias of E,"","","","",""
+"Meat, poultry or fish",−0.0001,−0.0004,−0.0052,−0.0174,−0.0171
+"Dairy (cheese, yogurt)",0.0002,−0.0009,−0.0108,−0.0304,−0.0306
+Fruit,−0.0002,−0.0023,−0.0196,−0.0563,−0.0571
+Vegetables,0.0000,−0.0007,−0.0081,−0.0238,−0.0238
+"Legumes (beans, chickpeas, lentils)",−0.0001,0.0000,−0.0008,−0.0033,−0.0028
+"Grain staples (bread, pasta)",0.0000,−0.0004,−0.0047,−0.0138,−0.0140
+"Sweets (candy, chocolate)",−0.0001,−0.0010,−0.0109,−0.0316,−0.0311
+"Salty snacks (chips, crackers)",0.0000,−0.0005,−0.0060,−0.0165,−0.0160
+Sugar-sweetened beverages,−0.0001,−0.0001,−0.0021,−0.0050,−0.0043
+Relative bias of E,"","","","",""
+"Meat, poultry or fish",0.00,0.00,−0.04,−0.14,−0.13
+"Dairy (cheese, yogurt)",0.00,−0.01,−0.07,−0.19,−0.19
+Fruit,0.00,−0.01,−0.06,−0.18,−0.18
+Vegetables,0.00,0.00,−0.06,−0.17,−0.17
+"Legumes (beans, chickpeas, lentils)",0.00,0.00,−0.03,−0.13,−0.11
+"Grain staples (bread, pasta)",0.00,−0.01,−0.08,−0.23,−0.23
+"Sweets (candy, chocolate)",0.00,−0.01,−0.07,−0.19,−0.19
+"Salty snacks (chips, crackers)",0.00,−0.01,−0.09,−0.25,−0.24
+Sugar-sweetened beverages,−0.01,−0.02,−0.25,−0.60,−0.52
+H1 rejection rate,"","","","",""
+All groups,1.000,1.000,1.000,1.000,1.000
+"Meat, poultry or fish steepest","","","","",""
+All groups,0.000,0.000,0.000,0.000,0.001
+True steepest group remains steepest,"","","","",""
+All groups,1.000,1.000,1.000,1.000,0.999
+Quintile classification agreement,"","","","",""
+All groups,1.00,0.87,0.67,0.51,0.50
+"H3 rejection rate, data-generating model without interaction","","","","",""
+Sugar-sweetened beverages,0.053,0.061,0.065,0.088,0.084
+"Sweets (candy, chocolate)",0.067,0.061,0.079,0.114,0.115
+H3 power (observed interaction),"","","","",""
+Sugar-sweetened beverages,0.863,0.865,0.866,0.804,0.820
+"Sweets (candy, chocolate)",0.862,0.868,0.883,0.854,0.867
+"Change in H3 rejection rate from scenario (i), paired (MC SE)","","","","",""
+"Sugar-sweetened beverages, without interaction","",0.008 (0.005),0.012 (0.008),0.035 (0.010),0.031 (0.010)
+"Sweets (candy, chocolate), without interaction","",−0.006 (0.005),0.012 (0.009),0.047 (0.012),0.048 (0.011)
+"Sugar-sweetened beverages, observed interaction","",0.002 (0.005),0.003 (0.010),−0.059 (0.013),−0.043 (0.012)
+"Sweets (candy, chocolate), observed interaction","",0.006 (0.005),0.021 (0.009),−0.008 (0.011),0.005 (0.013)
+"Mean estimated D (pp), data-generating model without interaction","","","","",""
+Sugar-sweetened beverages,1.10,1.13,1.28,1.33,1.33
+"Sweets (candy, chocolate)",−0.35,−0.09,0.74,1.31,1.24
+"Mean estimated D (pp), observed interaction","","","","",""
+Sugar-sweetened beverages,7.12,7.07,6.69,5.62,5.60
+"Sweets (candy, chocolate)",7.22,7.31,7.42,6.57,6.51
+Bootstrap SE / model SE (200 repetitions),"","","","",""
+"Meat, poultry or fish",1.00,1.00,1.00,1.01,1.01
+Fruit,0.99,1.00,1.00,0.99,1.00
+Sugar-sweetened beverages,1.01,1.01,1.01,1.00,1.01
+"Stratum-share ratio, VPC(observed)/VPC(true) (200 repetitions)","","","","",""
+"Meat, poultry or fish",1.00,0.99,0.94,0.87,0.86
+Fruit,1.00,0.99,0.90,0.81,0.81
+Sugar-sweetened beverages,1.00,0.98,0.92,0.85,0.86
+
+"Note: 1,000 repetitions per scenario unless another number is given in the row label. The analyzed children, covariates, weights and household structure are held fixed; true income adds uniform noise to values that are multiples of 1,000 or 500 TL; outcomes are generated from the fitted G1 (or G1-E) models with a household random intercept whose SD is the Model 2 posterior median from MAIHDA. Because a household effect flattens the population gradient implied by marginal coefficients, all coefficients except the intercept were multiplied by a food-specific factor (2.73–3.84; post hoc, added after the main results were seen) and the intercept was set so that, after integrating over the household effect, the population prevalence and P90 − P10 difference equal the observed estimates; interaction models used the factor of the same food. Under the interaction model the generated education difference D (pp) is 7.16 for sugar-sweetened beverages and 7.30 for sweets, against 7.28 and 7.28 observed, so the interaction is generated at the observed size. The simulation therefore shows how much additional income measurement error would distort a gradient of the observed size; it does not correct the observed estimates. One standard normal household draw, scaled by each food's SD, enters all nine foods (perfectly correlated household tendencies). Within a repetition, all scenarios share the true incomes and household effects; measurement error and outcomes are drawn from different seeds. The model without interaction has a marginal education difference that is not zero (1.13 for sugar-sweetened beverages), so its rejection rate is a baseline rather than a nominal false-positive rate. Rounded scenarios round to the nearest 1,000 TL (minimum 1,000 TL)."
+"Note: Proportions are shown with three decimals. Bias of P90 − P10 and of E: mean estimate minus true value. Coverage: share of repetitions in which the 95% interval contains the true P90 − P10 difference. Normal approximation: estimate ± 1.96 × the household-cluster linearization standard error of the same repetition (model SE). Percentile bootstrap: 2.5th and 97.5th percentiles over 100 household-cluster bootstrap replicates, the interval type of the main analysis, computed in the first 200 repetitions for the three focal foods. Bias of E is in index units; relative bias of E is not informative for sugar-sweetened beverages, whose true E is 0.008. Meat, poultry or fish steepest: criterion of the analysis plan; in the data-generating process the steepest group is fruit (true P90 − P10 25.2 pp, against 13.6 pp for meat, poultry or fish), so this rate is close to zero by construction (at most 0.001) and the informative criterion is whether the true steepest group remains steepest. Monte Carlo standard errors (MC SE) of the proportions: H3 rejection rate without interaction 0.007–0.010; H3 power 0.010–0.013; coverage, normal approximation 0.004–0.016; coverage, percentile bootstrap 0.010–0.033. The paired differences use the same repetitions in both scenarios; the MC SE of each difference is in parentheses. Mean estimated D: average over repetitions of D from the fitted model with the income × maternal education interaction; true D (pp) without interaction and with the observed interaction: sugar-sweetened beverages 1.13 and 7.16; sweets (candy, chocolate) −0.14 and 7.30. Percentile bootstrap coverage, bias of E, the paired differences, the mean estimated D and the MC SE are post hoc, added after the main results were seen."
+"Note: Abbreviations: pp, percentage points; CI, confidence interval; TL, Turkish lira; SE, standard error; SD, standard deviation; VPC, variance partition coefficient; MC, Monte Carlo; MAIHDA, multilevel analysis of individual heterogeneity and discriminatory accuracy."
+

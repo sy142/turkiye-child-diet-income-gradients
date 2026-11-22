@@ -1,0 +1,51 @@
+Food group,"Latent-scale variance (95% credible interval) VPC_u, Model 1 (%)","Latent-scale variance (95% credible interval) VPC_v, Model 1 (%)","Latent-scale variance (95% credible interval) VPC_u, Model 2 (%)",Latent-scale variance (95% credible interval) PCV (%),"Weighted AUC, apparent (in-sample) (95% bootstrap CI) AUC, age + strata","Weighted AUC, apparent (in-sample) (95% bootstrap CI) AUC, age only","Weighted AUC, apparent (in-sample) (95% bootstrap CI) ΔAUC",Max R̂ / min bulk ESS
+"A. Variance partition, proportional change in variance and discriminatory accuracy","","","","","","","",""
+Animal-source foods,"","","","","","","",""
+"Meat, poultry or fish","6.24 (3.79, 11.37)","85.67 (80.70, 88.52)","0.14 (0.0004, 1.08)","98 (82, 100)","0.656 (0.636, 0.677)","0.509 (0.495, 0.524)","0.147 (0.121, 0.171)",1.006 / 889
+"Dairy (cheese, yogurt)","2.40 (1.28, 4.37)","83.61 (81.21, 85.51)","0.06 (0.0001, 0.69)","98 (71, 100)","0.590 (0.576, 0.604)","0.515 (0.505, 0.525)","0.075 (0.059, 0.091)",1.010 / 538
+Nutrient-dense plant foods,"","","","","","","",""
+Fruit,"8.00 (4.88, 13.88)","77.53 (72.30, 80.67)","0.05 (0.0001, 0.42)","99 (95, 100)","0.671 (0.657, 0.685)","0.554 (0.543, 0.564)","0.117 (0.103, 0.131)",1.008 / 752
+Vegetables,"2.53 (1.42, 4.98)","83.77 (81.36, 85.81)","0.10 (0.001, 0.60)","96 (73, 100)","0.585 (0.570, 0.601)","0.511 (0.500, 0.521)","0.074 (0.057, 0.092)",1.010 / 915
+"Legumes (beans, chickpeas, lentils)","0.78 (0.20, 1.90)","91.66 (89.70, 93.28)","0.30 (0.003, 1.28)","61 (−183, 100)","0.560 (0.538, 0.582)","0.522 (0.504, 0.540)","0.038 (0.013, 0.063)",1.004 / 1207
+Grain staples,"","","","","","","",""
+"Grain staples (bread, pasta)","0.82 (0.33, 1.93)","90.55 (89.05, 91.87)","0.18 (0.002, 0.87)","78 (−26, 100)","0.579 (0.566, 0.592)","0.537 (0.528, 0.548)","0.041 (0.029, 0.054)",1.009 / 855
+Discretionary foods,"","","","","","","",""
+"Sweets (candy, chocolate)","3.51 (1.99, 6.74)","80.84 (77.59, 83.30)","0.62 (0.12, 2.01)","83 (38, 97)","0.637 (0.624, 0.650)","0.550 (0.539, 0.559)","0.087 (0.073, 0.102)",1.009 / 839
+"Salty snacks (chips, crackers)","1.62 (0.79, 3.55)","86.25 (84.02, 88.25)","0.02 (0.0001, 0.31)","99 (77, 100)","0.611 (0.596, 0.627)","0.560 (0.547, 0.573)","0.051 (0.036, 0.067)",1.009 / 609
+Sugar-sweetened beverages,"1.80 (0.87, 3.78)","87.13 (84.68, 89.17)","0.05 (0.0001, 0.60)","97 (63, 100)","0.623 (0.607, 0.639)","0.593 (0.578, 0.608)","0.030 (0.018, 0.041)",1.009 / 789
+"B. Variance components on the latent logit scale (posterior median, 95% credible interval) and effective sample size of the stratum effects","","","","","","","",""
+Food group,"σ²_u, Model 1","σ²_v, Model 1","σ²_u, Model 2","σ²_v, Model 2","VPC_v, Model 2 (%)","Stratum effects, min bulk / tail ESS, Model 1","Stratum effects, min bulk / tail ESS, Model 2",""
+Animal-source foods,"","","","","","","",""
+"Meat, poultry or fish","2.59 (1.45, 5.08)","35.34 (28.78, 43.90)","0.06 (0.0002, 0.43)","35.29 (28.99, 43.89)","91.24 (89.51, 92.86)","806 / 1,288","2,827 / 3,531",""
+"Dairy (cheese, yogurt)","0.57 (0.31, 1.08)","19.77 (17.11, 22.68)","0.01 (0.00, 0.17)","19.96 (17.53, 22.74)","85.74 (84.10, 87.29)","871 / 1,572","1,254 / 1,304",""
+Nutrient-dense plant foods,"","","","","","","",""
+Fruit,"1.82 (1.07, 3.43)","17.68 (15.50, 20.24)","0.01 (0.00, 0.09)","17.65 (15.36, 20.03)","84.22 (82.30, 85.83)","2,047 / 3,158","1,636 / 1,249",""
+Vegetables,"0.61 (0.34, 1.29)","20.24 (17.76, 23.36)","0.02 (0.0002, 0.14)","20.53 (17.83, 23.49)","86.04 (84.28, 87.63)","998 / 1,662","2,278 / 2,429",""
+"Legumes (beans, chickpeas, lentils)","0.34 (0.09, 0.85)","40.28 (32.19, 49.83)","0.13 (0.001, 0.59)","40.87 (32.84, 50.88)","92.18 (90.49, 93.65)","2,890 / 4,619","2,178 / 3,374",""
+Grain staples,"","","","","","","",""
+"Grain staples (bread, pasta)","0.32 (0.12, 0.76)","34.72 (30.16, 40.52)","0.07 (0.001, 0.34)","35.22 (30.39, 40.88)","91.27 (89.86, 92.40)","871 / 1,584","2,504 / 3,369",""
+Discretionary foods,"","","","","","","",""
+"Sweets (candy, chocolate)","0.75 (0.41, 1.50)","17.11 (14.90, 19.78)","0.13 (0.03, 0.43)","17.26 (15.11, 19.90)","83.45 (81.13, 85.32)","863 / 1,603","1,129 / 1,702",""
+"Salty snacks (chips, crackers)","0.44 (0.22, 1.01)","23.61 (20.29, 27.74)","0.01 (0.00, 0.08)","24.06 (20.57, 28.43)","87.95 (86.13, 89.61)","1,042 / 1,960","2,096 / 2,053",""
+Sugar-sweetened beverages,"0.54 (0.26, 1.23)","26.06 (21.88, 31.77)","0.02 (0.00, 0.18)","26.72 (22.38, 31.73)","88.91 (87.03, 90.51)","983 / 1,612","1,240 / 1,278",""
+C. Model 2 fixed effects: odds ratios (95% credible interval),"","","","","","","",""
+Food group,Q2,Q3,Q4,Q5 (highest),Upper-secondary,Tertiary,Girls,""
+Animal-source foods,"","","","","","","",""
+"Meat, poultry or fish","1.64 (0.59, 4.06)","2.19 (0.88, 5.12)","4.46 (1.85, 10.40)","30.25 (11.77, 74.31)","2.02 (1.09, 3.77)","5.14 (2.66, 10.45)","0.55 (0.39, 0.82)",""
+"Dairy (cheese, yogurt)","1.63 (0.92, 2.78)","3.37 (1.93, 5.65)","4.30 (2.50, 7.13)","5.05 (2.80, 8.56)","1.82 (1.24, 2.66)","2.27 (1.48, 3.55)","0.95 (0.74, 1.16)",""
+Nutrient-dense plant foods,"","","","","","","",""
+Fruit,"2.83 (1.70, 4.57)","8.53 (5.17, 13.77)","19.30 (11.56, 31.50)","26.63 (15.47, 43.89)","2.38 (1.69, 3.43)","3.76 (2.49, 5.85)","1.15 (0.95, 1.39)",""
+Vegetables,"1.03 (0.59, 1.82)","1.87 (1.07, 3.17)","2.91 (1.68, 5.02)","4.54 (2.56, 8.06)","1.64 (1.10, 2.42)","2.78 (1.77, 4.46)","1.30 (1.04, 1.65)",""
+"Legumes (beans, chickpeas, lentils)","1.67 (0.58, 4.37)","1.15 (0.43, 2.85)","1.95 (0.74, 4.80)","3.58 (1.36, 8.91)","0.83 (0.40, 1.68)","1.56 (0.72, 3.46)","0.85 (0.56, 1.33)",""
+Grain staples,"","","","","","","",""
+"Grain staples (bread, pasta)","3.44 (1.55, 7.25)","3.02 (1.31, 6.22)","5.25 (2.28, 10.88)","3.82 (1.66, 8.07)","0.78 (0.47, 1.34)","0.61 (0.34, 1.17)","0.82 (0.60, 1.12)",""
+Discretionary foods,"","","","","","","",""
+"Sweets (candy, chocolate)","1.72 (0.76, 3.54)","3.51 (1.58, 7.01)","6.26 (2.78, 12.61)","7.45 (3.38, 15.16)","1.84 (1.14, 2.98)","1.07 (0.62, 1.91)","1.08 (0.76, 1.53)",""
+"Salty snacks (chips, crackers)","1.57 (0.86, 2.85)","3.30 (1.86, 5.98)","5.68 (3.17, 10.17)","5.63 (3.05, 10.45)","0.86 (0.57, 1.33)","0.23 (0.13, 0.38)","0.79 (0.63, 0.97)",""
+Sugar-sweetened beverages,"1.40 (0.68, 2.75)","2.29 (1.17, 4.44)","2.76 (1.36, 5.43)","2.49 (1.13, 5.00)","0.54 (0.32, 0.88)","0.15 (0.08, 0.28)","0.58 (0.44, 0.75)",""
+
+"Note: Models were fitted without sampling weights (brms, 4 chains of 2,000 iterations with half as warm-up); strata (30) and households are crossed random intercepts and age enters as a natural spline in both models. Model 1 contains age only; Model 2 adds income quintile, maternal education and sex. VPC_u and VPC_v, stratum and household shares of latent variance (π²/3 as level-1 variance). PCV, proportional change in stratum variance from Model 1 to Model 2 (point estimate from posterior medians; interval approximate, from randomly paired draws); if VPC_u in Model 1 is below 1%, PCV is reported but not interpreted. AUC: apparent (in-sample) discriminatory accuracy, computed in the sample used for fitting and weighted with the child sampling weight; intervals from household-cluster bootstrap replicate weights conditional on the fitted model. Max R̂ / min bulk ESS: largest R̂ and smallest bulk effective sample size over the parameters of Models 1 and 2 (criteria: R̂ ≤ 1.01, bulk and tail ESS ≥ 400, no divergent transitions). Of the 18 models, 5 (Meat, poultry or fish, Model 2; Fruit, Model 1; Legumes, Models 1 and 2; Grain staples, Model 2) were refitted with 4,000 iterations and adapt_delta 0.98 to meet these criteria."
+"Note: Panel B: σ²_u, stratum variance; σ²_v, household variance; VPC_v, household share of latent variance in Model 2. Stratum effects: smallest bulk and tail effective sample sizes over the 30 stratum random effects of each model, computed from the existing draws (smallest over the nine foods and both models: bulk 806, tail 1,249; largest R̂ 1.010)."
+"Note: Panel C: exponentiated posterior mean of each Model 2 coefficient with exponentiated 95% credible interval limits. Reference categories: Q1 (lowest) income quintile, lower-secondary or less maternal education and boys; age coefficients (natural spline) are not shown. The odds ratios are conditional on the stratum and household random intercepts; because the household variance is large they are further from 1 than population-averaged odds ratios."
+"Note: Abbreviations: CI, confidence interval; ESS, effective sample size."
+

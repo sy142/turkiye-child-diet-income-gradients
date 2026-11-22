@@ -1,0 +1,46 @@
+Food group,"Linear vs spline, Wald p","Max calibration error, pp","MAIHDA vs direct weighted, MAD (pp)","MAIHDA vs unweighted observed, MAD (pp)",Max R̂,Divergent transitions,"Min bulk / tail ESS, fixed effects and SDs","Min bulk / tail ESS, stratum effects"
+A. Diagnostics by food group,"","","","","","","",""
+Animal-source foods,"","","","","","","",""
+"Meat, poultry or fish",0.040,1.24,1.27,1.20,1.006,0,"889 / 1,664","806 / 1,288"
+"Dairy (cheese, yogurt)",0.029,2.38,2.50,2.02,1.010,0,"538 / 1,295","871 / 1,304"
+Nutrient-dense plant foods,"","","","","","","",""
+Fruit,0.251,3.56,1.60,1.72,1.008,0,"752 / 1,113","1,636 / 1,249"
+Vegetables,0.337,1.50,2.35,2.24,1.010,0,"915 / 1,388","998 / 1,662"
+"Legumes (beans, chickpeas, lentils)",0.634,1.73,1.45,1.74,1.004,0,"1,207 / 1,617","2,178 / 3,374"
+Grain staples,"","","","","","","",""
+"Grain staples (bread, pasta)",<0.001,2.44,2.50,2.59,1.009,0,"855 / 1,479","871 / 1,584"
+Discretionary foods,"","","","","","","",""
+"Sweets (candy, chocolate)",0.059,2.52,2.12,2.03,1.009,0,"839 / 1,472","863 / 1,603"
+"Salty snacks (chips, crackers)",0.056,1.67,2.47,2.06,1.009,0,"609 / 1,104","1,042 / 1,960"
+Sugar-sweetened beverages,0.483,1.55,1.38,1.36,1.009,0,"789 / 1,229","983 / 1,278"
+"B. Prior predictive check, Model 1 priors (meat, poultry or fish; 200 draws from the priors only)","","","","","","","",""
+Quantity,Prior predictive median (95% interval),Value in the data or posterior,"","","","","",""
+Mean predicted probability of daily consumption (%),"50.4 (0.2, 99.7)","12.8 (observed, unweighted)","","","","","",""
+"Stratum share of latent variance, VPC_u (%)","10.6 (0.0, 76.0)","6.2 (3.8, 11.4) (posterior, Model 1)","","","","","",""
+"C. Posterior predictive check, unweighted (200 posterior draws; strata with n ≥ 20)","","","","","","","",""
+"","",Fitted household effects (in-sample households),Fitted household effects (in-sample households),Fitted household effects (in-sample households),New household effects,New household effects,New household effects,""
+Food group,Model,Strata within 95% PI,"Mean / largest |O − P|, pp","Stratum ppp, range",Strata within 95% PI,"Mean / largest |O − P|, pp","Stratum ppp, range","Overall daily share, % (ppp, fitted / new)"
+"Meat, poultry or fish",Model 1,28/28,0.11 / 0.58,0.40–0.68,28/28,1.07 / 5.69,0.14–0.80,12.8 (0.54 / 0.62)
+"",Model 2,28/28,0.50 / 3.03,0.24–0.80,28/28,1.92 / 6.64,0.06–0.92,12.8 (0.52 / 0.68)
+"Dairy (cheese, yogurt)",Model 1,28/28,0.36 / 2.44,0.42–0.64,28/28,1.95 / 12.12,0.11–0.81,57.8 (0.54 / 0.54)
+"",Model 2,28/28,0.89 / 4.17,0.18–0.82,28/28,2.70 / 18.18,0.05–0.89,57.8 (0.46 / 0.44)
+Fruit,Model 1,28/28,0.34 / 2.44,0.42–0.69,28/28,1.87 / 9.72,0.15–0.90,50.9 (0.52 / 0.74)
+"",Model 2,28/28,0.80 / 4.88,0.22–0.76,28/28,2.60 / 17.07,0.06–0.96,50.9 (0.47 / 0.70)
+Vegetables,Model 1,28/28,0.33 / 3.03,0.38–0.74,28/28,2.26 / 6.19,0.20–0.84,33.0 (0.44 / 0.49)
+"",Model 2,28/28,0.82 / 3.03,0.27–0.86,28/28,2.33 / 7.79,0.04–0.92,33.0 (0.52 / 0.32)
+"Legumes (beans, chickpeas, lentils)",Model 1,28/28,0.40 / 3.03,0.34–0.88,28/28,1.62 / 6.49,0.05–0.88,10.7 (0.46 / 0.33)
+"",Model 2,28/28,0.44 / 3.03,0.26–0.93,28/28,1.54 / 7.79,0.08–0.78,10.7 (0.48 / 0.34)
+"Grain staples (bread, pasta)",Model 1,28/28,0.48 / 3.03,0.38–0.73,28/28,2.56 / 9.09,0.07–0.90,62.2 (0.54 / 0.34)
+"",Model 2,28/28,0.72 / 3.03,0.26–0.78,28/28,2.97 / 12.12,0.04–0.88,62.2 (0.52 / 0.38)
+"Sweets (candy, chocolate)",Model 1,28/28,0.28 / 3.03,0.38–0.66,28/28,2.12 / 9.09,0.14–0.92,32.8 (0.43 / 0.74)
+"",Model 2,28/28,0.60 / 6.06,0.25–0.72,28/28,2.10 / 18.18,0.08–0.93,32.8 (0.52 / 0.72)
+"Salty snacks (chips, crackers)",Model 1,28/28,0.24 / 1.16,0.39–0.78,28/28,2.18 / 12.12,0.14–0.96,21.0 (0.54 / 0.76)
+"",Model 2,28/28,0.59 / 3.03,0.34–0.77,26/28,3.00 / 24.24,0.00–0.98,21.0 (0.50 / 0.79)
+Sugar-sweetened beverages,Model 1,28/28,0.26 / 1.39,0.38–0.80,28/28,1.32 / 6.49,0.10–0.90,14.9 (0.46 / 0.64)
+"",Model 2,28/28,0.59 / 3.03,0.24–0.80,27/28,2.14 / 10.39,0.02–0.84,14.9 (0.57 / 0.69)
+
+"Note: Panel A: linear vs spline, Wald test of the departure of the G1 income spline from linearity (3 df); the spline was kept regardless. Calibration: largest absolute difference between weighted observed and predicted proportions across income deciles (Figure S2b). MAD: mean absolute difference between the MAIHDA Model 1 stratum proportion (children's own ages) and the survey-weighted direct or unweighted observed proportion, strata with n ≥ 20 (Figure S2c). Max R̂, divergent transitions and ESS: main MAIHDA Models 1 and 2 of each food (smallest effective sample sizes over both models); fixed effects and SDs, the population-level coefficients and the standard deviations of the random intercepts; stratum effects, the 30 stratum random effects, from the existing draws."
+"Note: Panel B (post hoc, added after the main results were seen): probabilities and VPC_u simulated from the Model 1 priors without the data (mean over children of the predicted probability in each draw); median and 95% prior predictive interval (2.5th and 97.5th percentiles of the draws)."
+"Note: Panel C (post hoc, added after the main results were seen): replicated outcomes drawn from the posterior predictive distribution of the main MAIHDA Models 1 and 2 (unweighted fits) at 200 equally spaced posterior draws; fitted household effects, the households' own estimated random intercepts; new household effects, intercepts drawn from N(0, σ²_v) for new households and shared by siblings, so that the check also covers the household variance. For each stratum the unweighted observed share of children consuming the food daily (O) is compared with the median (P) and 95% posterior predictive interval (PI) of the replicated share; ppp, posterior predictive p value, the share of draws in which the replicated share is at least the observed share (values near 0 or 1 indicate misfit). 28 strata with n ≥ 20 are shown; the two with n < 20 are excluded. Overall daily share: unweighted observed share of all analyzed children, with the ppp of the replicated overall share. Unweighted, like the MAIHDA fits; not comparable with the weighted estimates of the main analysis."
+"Note: Abbreviations: pp, percentage points; df, degrees of freedom; ESS, effective sample size; VPC, variance partition coefficient; MAIHDA, multilevel analysis of individual heterogeneity and discriminatory accuracy."
+

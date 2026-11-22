@@ -1,0 +1,39 @@
+Food group,"Difference between percentiles U′ and L′, by maternal education Lower-secondary or less, pp (95% CI)","Difference between percentiles U′ and L′, by maternal education Upper-secondary or higher, pp (95% CI)","Interaction D, pp (95% CI)",Interaction Wald p
+"A. Income-graded differences and their difference D (pp, 95% CI)","","","",""
+Animal-source foods,"","","",""
+"Meat, poultry or fish","6.6 (3.8, 9.7)","10.8 (6.4, 15.0)","−4.2 (−9.3, 0.9)",0.072
+"Dairy (cheese, yogurt)","14.2 (10.0, 18.2)","9.4 (2.6, 16.2)","4.8 (−2.8, 12.8)",0.450
+Nutrient-dense plant foods,"","","",""
+Fruit,"23.8 (19.7, 27.8)","15.5 (8.8, 22.3)","8.3 (0.5, 16.1)",0.083
+Vegetables,"13.6 (9.5, 17.7)","8.6 (1.9, 15.5)","5.0 (−2.7, 12.5)",0.520
+"Legumes (beans, chickpeas, lentils)","2.1 (−0.8, 5.1)","5.8 (1.6, 9.6)","−3.7 (−8.3, 1.5)",0.016
+Grain staples,"","","",""
+"Grain staples (bread, pasta)","11.3 (7.2, 15.5)","−1.3 (−7.8, 5.2)","12.6 (5.1, 20.3)",<0.001
+Discretionary foods,"","","",""
+"Sweets (candy, chocolate)","15.6 (11.5, 19.4)","8.3 (1.8, 14.7)","7.3 (−0.003, 14.9)",0.008
+"Salty snacks (chips, crackers)","10.2 (6.7, 13.9)","5.7 (0.3, 10.7)","4.5 (−1.5, 10.9)",0.301
+Sugar-sweetened beverages,"6.6 (3.5, 10.0)","−0.7 (−5.1, 3.8)","7.3 (1.7, 12.6)",0.008
+"B. Shared and group-specific parts of D (pp, 95% CI)","","","",""
+Contrast,Main analysis,Sensitivity analysis 15,Sensitivity analysis 16,""
+Shared part,"","","",""
+Sum of the nine D,"41.9 (8.3, 77.2)","16.2 (−16.9, 50.1)","9.7 (−1.0, 21.1)",""
+Mean of the nine D,"4.7 (0.9, 8.6)","1.8 (−1.9, 5.6)","1.1 (−0.1, 2.3)",""
+Group-specific part: D of the food minus the mean D of the other eight groups,"","","",""
+Animal-source foods,"","","",""
+"Meat, poultry or fish","−9.9 (−14.8, −4.6)","−8.1 (−13.5, −2.7)","−7.2 (−12.5, −2.1)",""
+"Dairy (cheese, yogurt)","0.2 (−7.0, 7.4)","−3.3 (−11.5, 4.9)","−2.1 (−9.8, 6.1)",""
+Nutrient-dense plant foods,"","","",""
+Fruit,"4.1 (−3.1, 11.2)","4.1 (−4.8, 12.0)","2.5 (−6.1, 9.8)",""
+Vegetables,"0.3 (−6.4, 7.2)","0.7 (−7.5, 8.9)","−0.7 (−8.9, 7.1)",""
+"Legumes (beans, chickpeas, lentils)","−9.4 (−14.2, −4.4)","−8.4 (−13.4, −2.5)","−7.3 (−12.3, −1.2)",""
+Grain staples,"","","",""
+"Grain staples (bread, pasta)","8.9 (1.8, 16.3)","4.7 (−2.7, 12.7)","8.4 (1.5, 16.5)",""
+Discretionary foods,"","","",""
+"Sweets (candy, chocolate)","3.0 (−3.7, 9.6)","4.2 (−3.0, 11.8)","2.7 (−4.5, 10.0)",""
+"Salty snacks (chips, crackers)","−0.1 (−6.0, 5.6)","1.0 (−5.7, 7.9)","−0.4 (−7.2, 6.2)",""
+Sugar-sweetened beverages,"3.0 (−2.5, 8.1)","5.0 (−1.0, 11.0)","4.1 (−2.2, 10.0)",""
+
+"Note: Panel A: L′ = 0.222 and U′ = 0.800 are the larger of the two groups' weighted 5th income percentiles (bounded below by 0.20) and the smaller of their 95th percentiles (bounded above by 0.80); they were computed from the income distribution only. Each group's curve is averaged over the children of that group. D = difference in the lower-education group minus difference in the higher-education group. Wald p: test of the three income-spline × maternal-education coefficients (3 df). CI, 95% bootstrap confidence interval."
+"Note: Panel B (post hoc, added after the main results were seen): linear contrasts of the nine D values computed in each bootstrap replicate, with 95% percentile intervals (main analysis, 2,000 replicates; sensitivity analyses 15 and 16, 500 replicates, as in Table S13). Sum of the nine D: D of the expected number of the nine food groups consumed daily (0–9), in percentage points of one group (100 pp = one group). Group-specific part: D of the food minus the mean D of the other eight groups. Sensitivity analysis 15 keeps only children with at least one daily response; sensitivity analysis 16 adds the number of daily responses in the other eight groups as a covariate; both condition on a quantity built from the nine responses (outcome-related)."
+"Note: Abbreviations: pp, percentage points; df, degrees of freedom."
+
