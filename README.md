@@ -1,5 +1,7 @@
 # Household income, maternal education and food-group consumption among children in Türkiye
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24437290
+
 Analysis code and aggregated outputs for a secondary analysis of the Türkiye Child Survey 2022 (Turkish Statistical Institute, TurkStat). The study estimates income gradients in caregiver-reported daily consumption of nine food groups among 14,347 children aged 7 months to 17 years, examines how the gradients differ by maternal education and age, and asks how well household income identifies individual children with infrequent consumption.
 
 This repository contains no microdata and no row-level data.
