@@ -74,7 +74,7 @@
     "2": "G"
   },
   "yas_katman": {
-    "1": "6–23 months",
+    "1": "7–23 months",
     "2": "2–4 years",
     "3": "5–9 years",
     "4": "10–13 years",
@@ -145,15 +145,15 @@
     "tabaka": "Stratum rule",
     "olcut": "Affordability benchmark",
     "olcut_g": "Benchmark (updated method)",
-    "yardim": "Current assistance",
+    "yardim": "Assistance in the previous 12 months",
     "alt40": "Bottom 40% selected"
   },
   "seyrek": {
-    "seyrek_et": "Meat, poultry or fish less than several times a week",
-    "seyrek_baklagil": "Legumes less than several times a week",
-    "seyrek_meyve": "Fruit not daily",
-    "seyrek_sebze": "Vegetables not daily",
-    "seyrek_sut": "Dairy not daily"
+    "seyrek_et": "Meat, poultry or fish once a week or less",
+    "seyrek_baklagil": "Legumes once a week or less",
+    "seyrek_meyve": "Fruit less than daily",
+    "seyrek_sebze": "Vegetables less than daily",
+    "seyrek_sut": "Dairy less than daily"
   },
   "senaryo": {
     "olcut_taban": "Benchmark floor",
@@ -168,7 +168,7 @@
   },
   "olcum_senaryo": {
     "i": "Exact",
-    "ii": "Rounded to 1,000",
+    "ii": "Rounded to 1000",
     "iii": "Log error SD 0.2",
     "iv": "Log error SD 0.4",
     "v": "Rounded + SD 0.4"
@@ -182,7 +182,7 @@
     "vpc_zayiflama": "Stratum-share\nattenuation"
   },
   "h5": {
-    "seyrek": "Meat, poultry or fish less than several times a week",
+    "seyrek": "Meat, poultry or fish once a week or less",
     "sik": "Meat, poultry or fish several times a week or more"
   },
   "lejant": {
@@ -212,7 +212,7 @@
     "05": "5. Income difficulty",
     "07_df3": "7. Spline 3 df",
     "07_df5": "7. Spline 5 df",
-    "08": "8. Without children aged 6–23 months",
+    "08": "8. Without children aged 7–23 months",
     "09": "9. Extended covariates",
     "11": "11. Rank recomputed",
     "15": "15. Only children with at least\none daily response",

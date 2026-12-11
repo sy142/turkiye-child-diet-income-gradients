@@ -172,7 +172,7 @@ def figur1():
     for g in ("seyrek", "sik"):
         h = h5[h5["grup"] == g]
         axc.fill_between(h["r"], h["alt"], h["ust"], color=fs.acik(renk, 0.72 if g == "seyrek" else 0.86), lw=0)
-        axc.plot(h["r"], h["p"], color=renk, lw=1.5, ls=cizgi[g], label=E["h5"][g].replace(" several", chr(10) + "several"))
+        axc.plot(h["r"], h["p"], color=renk, lw=1.5, ls=cizgi[g], label=E["h5"][g].replace("or fish ", "or fish" + chr(10)))
     sy = h5[h5["grup"] == "seyrek"]
     p10 = sy[np.isclose(sy["r"], 0.10)]["p"].iloc[0]
     p90 = sy[np.isclose(sy["r"], 0.90)]["p"].iloc[0]
@@ -277,49 +277,14 @@ def figur2():
 
 
 def figur3():
-    ay = oku("fig3a_ayristirma.csv").set_index("besin")
     mk = oku("fig3b_makas.csv")
     yo = oku("fig3c_diyet_uzayi.csv")
-    fig = plt.figure(figsize=(fs.TAM, 19.0 * fs.CM))
-    axa = fig.add_axes([0.215, 0.655, 0.27, 0.31])
-    sira = fs.SIRA[::-1]
-    bilesen = ["gelir", "egitim", "yas_cins_komp", "artik"]
-    for i, k in enumerate(sira):
-        r_ = ay.loc[k]
-        poz, neg = 0.0, 0.0
-        for b in bilesen:
-            v = r_[b]
-            if abs(v) < 1e-12:
-                continue
-            bas = poz if v > 0 else neg
-            axa.barh(i, v, left=bas, height=0.62, color=fs.AYRISTIRMA[b], lw=0.4, edgecolor="white",
-                     hatch="////" if b == "artik" else None)
-            if v > 0:
-                poz += v
-            else:
-                neg += v
-        axa.plot([r_["E_alt"], r_["E_ust"]], [i, i], color=fs.MUREKKEP, lw=0.9, zorder=4)
-        axa.scatter(r_["E"], i, marker="D", s=16, facecolor="white", edgecolor=fs.MUREKKEP, linewidth=0.8, zorder=5)
-    axa.axvline(0, color=fs.MUREKKEP, lw=0.9)
-    axa.set_yticks(range(len(sira)))
-    axa.set_yticklabels([ad_kisa(k) for k in sira])
-    axa.tick_params(axis="y", length=0, pad=9)
-    axa.set_ylim(-0.6, len(sira) - 0.4)
-    for i, k in enumerate(sira):
-        fs.aile_isareti(axa, -0.035, i, k, transform=axa.get_yaxis_transform())
-    axa.set_xlabel(E["eksen"]["e_katki"])
-    axa.xaxis.set_major_locator(MultipleLocator(0.1))
-    tut = [Patch(facecolor=fs.AYRISTIRMA[b], edgecolor="white", label=E["ayristirma"][b]) for b in bilesen[:3]]
-    tut.append(Line2D([], [], marker="D", ls="-", color=fs.MUREKKEP, markerfacecolor="white", markersize=4, lw=0.9, label=E["lejant"]["e_aralik"]))
-    fig.legend(handles=tut, loc="upper left", bbox_to_anchor=(0.02, 0.585), ncol=2, fontsize=7, handlelength=1.3,
-               columnspacing=1.0, borderaxespad=0.1, frameon=False)
-    fs.panel_etiketi(axa, "a", x=-0.78, y=1.0, ha="left")
+    fig = plt.figure(figsize=(fs.TAM, 15.4 * fs.CM))
 
     besler = fs.sirala(["icecek", "tatli", "et", "meyve"])
-    x0s, gen, yuk = (0.615, 0.82), 0.165, 0.155
-    y0s = (0.795, 0.585)
+    x0s, gen, yuk, y_alt = (0.083, 0.317, 0.551, 0.785), 0.195, 0.240, 0.705
     for i, k in enumerate(besler):
-        ax = fig.add_axes([x0s[i % 2], y0s[i // 2], gen, yuk])
+        ax = fig.add_axes([x0s[i], y_alt, gen, yuk])
         d = mk[mk["besin"] == k]
         dl = d[d["grup"] == "dusuk"].set_index("r"); dh = d[d["grup"] == "yuksek"].set_index("r")
         ortak = dl.index[(dl["destek"].values) & (dh.loc[dl.index, "destek"].values)]
@@ -346,15 +311,11 @@ def figur3():
         ax.set_ylim(0, ax.get_ylim()[1] * 1.03)
         ax.yaxis.set_major_locator(MaxNLocator(4, integer=True))
         x_yuzdelik(ax, etiket=False)
-        if i < 2:
-            ax.set_xticklabels([])
-        fs.bant_etiketi(ax, k, ad_kisa(k), etiket_renk(k), en_cok=20)
-        if i == 0:
-            fs.panel_etiketi(ax, "b", x=-0.42, y=1.17, ha="left")
-    fig.text(0.552, y0s[1] + (y0s[0] + yuk - y0s[1]) / 2, E["eksen"]["gunluk_std"], rotation=90, ha="center", va="center", fontsize=8)
-    fig.text(x0s[0] + (x0s[1] + gen - x0s[0]) / 2, 0.542, E["eksen"]["gelir_sira_kisa"], ha="center", va="center", fontsize=8)
+        fs.bant_etiketi(ax, k, ad_kisa(k), etiket_renk(k), en_cok=30)
+    fig.text(0.020, y_alt + yuk / 2, E["eksen"]["gunluk_std"].replace(" daily", chr(10) + "daily"), rotation=90, ha="center", va="center", fontsize=8, linespacing=1.0)
+    fig.text((x0s[0] + x0s[-1] + gen) / 2, 0.651, E["eksen"]["gelir_sira_kisa"], ha="center", va="center", fontsize=8)
 
-    axc = fig.add_axes([0.085, 0.06, 0.895, 0.395])
+    axc = fig.add_axes([0.083, 0.072, 0.897, 0.505])
     for g in ("dusuk", "yuksek"):
         d = yo[yo["grup"] == g].sort_values("r")
         lam = fs.LAMBDA[g]
@@ -410,7 +371,8 @@ def figur3():
     axc.margins(0.06)
     tut = [Line2D([], [], color=fs.EGITIM[g], marker=fs.ISARET_EGITIM[g], markersize=4, lw=1.6, label=E["egitim2"][g]) for g in ("dusuk", "yuksek")]
     axc.legend(handles=tut, title=E["egitim2_baslik"], title_fontsize=7, loc="lower right", fontsize=7)
-    fs.panel_etiketi(axc, "c", x=-0.075, y=1.02, ha="left")
+    fs.panel_etiketi_fig(fig, "a", 0.008, 0.995)
+    fs.panel_etiketi_fig(fig, "b", 0.008, 0.622)
     return fig
 
 
@@ -445,7 +407,7 @@ def hedefleme_tutamaclari():
     return [Line2D([], [], color=fs.AYRISTIRMA["gelir"], lw=2.4, label=E["hedefleme"]["gelir"]),
             Line2D([], [], color=TABAKA, lw=1.0, ls=(0, (3, 2)), label=E["hedefleme"]["tabaka"]),
             Line2D([], [], color=fs.SOLUK, lw=0.7, ls=(0, (1, 1.6)), label=E["hedefleme"]["kosegen"]),
-            Line2D([], [], marker="D", ls="", markersize=4, markerfacecolor="white", markeredgecolor=fs.MUREKKEP, label=E["hedefleme"]["yardim"]),
+            Line2D([], [], marker="D", ls="", markersize=4, markerfacecolor="white", markeredgecolor=fs.MUREKKEP, label=E["hedefleme"]["yardim"].replace("in the previous", "in the" + chr(10) + "previous")),
             Line2D([], [], marker=fs.VURGU_ISARET, ls="", markersize=8, color=fs.VURGU, markeredgecolor=fs.MUREKKEP, label=E["hedefleme"]["olcut"]),
             Line2D([], [], marker="|", ls="", markersize=11, markeredgecolor=fs.VURGU_RAMPA[4], markeredgewidth=1.3, label=E["hedefleme"]["olcut_g"]),
             Line2D([], [], marker="^", ls="", markersize=5, markerfacecolor="white", markeredgecolor=fs.MUREKKEP, markeredgewidth=0.7,
@@ -619,28 +581,28 @@ def figur4():
         else:
             ax.set_xlabel(E["eksen"]["secilen"])
     fig.text(cx0 - 0.075, 0.105 + ch + 0.0175, E["eksen"]["ulasilan"], rotation=90, ha="center", va="center", fontsize=8)
-    fig.legend(handles=hedefleme_tutamaclari(), loc="upper left", bbox_to_anchor=(0.575, 0.66), ncol=2, fontsize=7, handlelength=1.8,
+    fig.legend(handles=hedefleme_tutamaclari(), loc="upper left", bbox_to_anchor=(0.575, 0.682), ncol=2, fontsize=7, handlelength=1.8,
                columnspacing=1.0, frameon=False)
     return fig
 
 
-FIG5_VERI = ("fig5a_s2.csv", "fig5b_s1.csv")
+FIGS2_VERI = ("fig5a_s2.csv", "fig5b_s1.csv")
 
 
-def figur5():
-    eksik = [a for a in FIG5_VERI if not (V / a).exists()]
+def figur_s2():
+    eksik = [a for a in FIGS2_VERI if not (V / a).exists()]
     if eksik:
-        print(f"NOT: Figure 5 atlandı; figür verisi yok: {', '.join(eksik)}")
+        print(f"NOT: Figure S2 atlandı; figür verisi yok: {', '.join(eksik)}")
         return None
     s2 = oku("fig5a_s2.csv")
     s1 = oku("fig5b_s1.csv")
     fig = plt.figure(figsize=(fs.TAM, 13.5 * fs.CM))
-    figur5a(fig, s2)
-    figur5b(fig, s1)
+    figur_s2a(fig, s2)
+    figur_s2b(fig, s1)
     return fig
 
 
-def figur5a(fig, s2):
+def figur_s2a(fig, s2):
     sira = fs.SIRA
     satir = {k: i for i, k in enumerate(sira)}
     ofs = {"dusuk": -0.19, "yuksek": 0.19}
@@ -723,7 +685,7 @@ def s1_seri_stili(k):
                 markeredgewidth=0.9 if acik_ else 0.5)
 
 
-def figur5b(fig, s1):
+def figur_s2b(fig, s1):
     olcutler = [("gercek_en_dik_kalir", ["hepsi"], None, (0, 1.05)), ("pd_goreli_yanlilik", fs.sirala(["et", "meyve", "icecek"]), 0, None),
                 ("e_goreli_yanlilik", fs.sirala(["et", "meyve", "icecek"]), 0, None), ("h3_yanlis", fs.sirala(["icecek", "tatli"]), 0.05, (0, None)),
                 ("h3_guc", fs.sirala(["icecek", "tatli"]), None, (0, 1)), ("vpc_zayiflama", fs.sirala(["et", "meyve", "icecek"]), 1, (0, None))]
@@ -754,6 +716,44 @@ def figur5b(fig, s1):
 
 
 EK_TAM = 16.0 * fs.CM
+
+
+def figur_s1():
+    ay = oku("fig3a_ayristirma.csv").set_index("besin")
+    fig = plt.figure(figsize=(EK_TAM, 9.6 * fs.CM))
+    axa = fig.add_axes([0.235, 0.215, 0.735, 0.765])
+    sira = fs.SIRA[::-1]
+    bilesen = ["gelir", "egitim", "yas_cins_komp", "artik"]
+    for i, k in enumerate(sira):
+        r_ = ay.loc[k]
+        poz, neg = 0.0, 0.0
+        for b in bilesen:
+            v = r_[b]
+            if abs(v) < 1e-12:
+                continue
+            bas = poz if v > 0 else neg
+            axa.barh(i, v, left=bas, height=0.62, color=fs.AYRISTIRMA[b], lw=0.4, edgecolor="white",
+                     hatch="////" if b == "artik" else None)
+            if v > 0:
+                poz += v
+            else:
+                neg += v
+        axa.plot([r_["E_alt"], r_["E_ust"]], [i, i], color=fs.MUREKKEP, lw=0.9, zorder=4)
+        axa.scatter(r_["E"], i, marker="D", s=16, facecolor="white", edgecolor=fs.MUREKKEP, linewidth=0.8, zorder=5)
+    axa.axvline(0, color=fs.MUREKKEP, lw=0.9)
+    axa.set_yticks(range(len(sira)))
+    axa.set_yticklabels([ad_kisa(k) for k in sira])
+    axa.tick_params(axis="y", length=0, pad=9)
+    axa.set_ylim(-0.6, len(sira) - 0.4)
+    for i, k in enumerate(sira):
+        fs.aile_isareti(axa, -0.014, i, k, transform=axa.get_yaxis_transform())
+    axa.set_xlabel(E["eksen"]["e_katki"])
+    axa.xaxis.set_major_locator(MultipleLocator(0.1))
+    tut = [Patch(facecolor=fs.AYRISTIRMA[b], edgecolor="white", label=E["ayristirma"][b]) for b in bilesen[:3]]
+    tut.append(Line2D([], [], marker="D", ls="-", color=fs.MUREKKEP, markerfacecolor="white", markersize=4, lw=0.9, label=E["lejant"]["e_aralik"]))
+    fig.legend(handles=tut, loc="upper left", bbox_to_anchor=(0.10, 0.070), ncol=4, fontsize=7, handlelength=1.3,
+               columnspacing=1.0, borderaxespad=0.1, frameon=False)
+    return fig
 
 
 DUY_SONUCA_BAGLI = {"15", "16"}
@@ -872,7 +872,7 @@ def _s_uzlastirma(sf):
     sf.text(0.655, 0.015, E["eksen"]["uzlastirma"], ha="center", fontsize=8)
 
 
-def figur_s1():
+def figur_s3():
     fig = plt.figure(figsize=(EK_TAM, 24.5 * fs.CM))
     ust, alt = fig.subfigures(2, 1, height_ratios=[1.15, 0.62], hspace=0.0)
     _s_duyarlilik(ust)
@@ -880,7 +880,7 @@ def figur_s1():
     return fig
 
 
-def figur_s2():
+def figur_s4():
     yk = oku("fig4c_yakalama.csv")
     nk = oku("fig4c_noktalar.csv")
     kal = pd.read_csv(fs.SONUC / "denetim" / "kalibrasyon_ondalik.csv")
@@ -919,8 +919,8 @@ def figur_s2():
     return fig
 
 
-FIGURLER = {"1": figur1, "2": figur2, "3": figur3, "4": figur4, "5": figur5,
-            "S1": figur_s1, "S2": figur_s2}
+FIGURLER = {"1": figur1, "2": figur2, "3": figur3, "4": figur4,
+            "S1": figur_s1, "S2": figur_s2, "S3": figur_s3, "S4": figur_s4}
 
 
 def denetim_yaz():
@@ -932,6 +932,7 @@ def denetim_yaz():
                 satirlar[r_["figur"]] = r_
     for r_ in fs.DENETIM:
         satirlar[r_["figur"]] = {k: str(v) for k, v in r_.items()}
+    satirlar = {a: r_ for a, r_ in satirlar.items() if a.replace("Figure", "") in FIGURLER}
     alanlar = list(fs.DENETIM[0])
     sira = sorted(satirlar, key=lambda a: (a.startswith("FigureS"), len(a), a))
     with open(yol, "w", newline="", encoding="utf-8") as f:

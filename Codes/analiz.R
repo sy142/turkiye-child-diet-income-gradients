@@ -26,6 +26,7 @@ sure_olc("perde I gradyanlar", source("Codes/adimlar/05_gradyan.R")); sayilari_y
 sure_olc("yaş-gelir yüzeyleri", source("Codes/adimlar/05b_yuzey.R"))
 sure_olc("TÜFE oranı", source("Codes/adimlar/tufe_orani.R"))
 sure_olc("eşitsizlik ve karşılanabilirlik", source("Codes/adimlar/06_esitsizlik.R")); sayilari_yaz()
+sure_olc("meyve-sebze ve keyfi besin desenleri (post hoc)", source("Codes/adimlar/06b_desen.R")); sayilari_yaz()
 
 eski_isp <- Sys.getenv("TCA2022_ISPARCACIGI", NA)
 Sys.setenv(TCA2022_ISPARCACIGI = "1")
@@ -59,6 +60,7 @@ sure_olc("H3 özgüllük kontrastları (duyarlılık 15-16 önbelleğiyle)", sou
 Sys.unsetenv("TCA2022_07B_BLOK")
 sure_olc("figür verileri", source("Codes/adimlar/10a_figur_verileri.R"))
 sure_olc("sayılar ve tablolar", source("Codes/adimlar/10_tablolar.R")); sayilari_yaz()
+sure_olc("Table 2", source("Codes/adimlar/10d_tablo2.R"))
 sure_olc("ek tablolar", source("Codes/adimlar/10b_tablolar_ek.R")); sayilari_yaz()
 sure_olc("sayılar ek bloklar", source("Codes/adimlar/10c_sayilar.R")); sayilari_yaz()
 sure_olc("ortam ve atıflar", source("Codes/adimlar/11_ortam.R"))
