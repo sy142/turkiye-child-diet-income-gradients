@@ -1,9 +1,9 @@
 ﻿file,related_table,rows,contents
 missing_values_by_age_and_income.csv,Table S1,420,"Missing values by variable, age group and equivalized income quintile (all children aged 0-17 years in the child file)"
-infants_daily_consumption_by_breastfeeding_and_income.csv,Table S6,54,Children aged 6-23 months: weighted % with caregiver-reported daily consumption by breastfeeding status and income tertile (withheld when the denominator has fewer than 20 children or one or two children consumed the food daily)
+infants_daily_consumption_by_breastfeeding_and_income.csv,Table S6,54,Children aged 7-23 months (published by TurkStat as 6-23 months): weighted % with caregiver-reported daily consumption by breastfeeding status and income tertile (withheld when the denominator has fewer than 20 children or one or two children consumed the food daily)
 daily_consumption_by_benchmark_status.csv,Table S9,90,Weighted % with caregiver-reported daily consumption of the nine food groups among children in households below and at or above the healthy-diet affordability benchmark applied to reported household income
 s2_gross_transfer.csv,Table S11,2,Gross annual transfer that would close the gap between reported household income and the benchmark (2022 TL; household weight); not a program cost
-s2_gross_transfer_intervals.csv,Table S11,8,"Gross annual transfer with 95% bootstrap confidence intervals (2,000 household-cluster replicates); not a program cost"
+s2_gross_transfer_intervals.csv,Table S11,8,Gross annual transfer with 95% bootstrap confidence intervals (2000 household-cluster replicates); not a program cost
 s2_additional_children_consuming_daily.csv,Table S11,12,Income scenario projections: change in standardized daily consumption multiplied by the weighted number of analyzed children (95% bootstrap confidence intervals); projections under the scenario assumptions
 reconciliation_with_previous_estimates.csv,Table S14,72,"Lower minus higher socioeconomic position, standardized % daily (percentage points), by weighting, socioeconomic measure, threshold and adjustment (500 bootstrap replicates)"
-current_assistance_standardized_difference.csv,Table S10,9,Bottom 40% by income: standardized % daily with minus without current assistance (percentage points; 95% bootstrap confidence intervals)
+current_assistance_standardized_difference.csv,Table S10,9,Bottom 40% by income: standardized % daily with minus without assistance in the previous 12 months (percentage points; 95% bootstrap confidence intervals)
