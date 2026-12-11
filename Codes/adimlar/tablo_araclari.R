@@ -7,6 +7,7 @@ yuv0 <- function(x, d) { x <- round(x, d); x[!is.na(x) & x == 0] <- 0; x }
 f1 <- function(x) formatC(yuv0(x, 1), format = "f", digits = 1, big.mark = ",")
 f2 <- function(x) formatC(yuv0(x, 2), format = "f", digits = 2, big.mark = ",")
 nfmt <- function(n) formatC(n, format = "d", big.mark = ",")
+dort_basamak <- function(x) gsub("(?<![0-9.,])([0-9]),([0-9]{3})(?![0-9])(?!,[0-9]{3})", "\\1\\2", x, perl = TRUE)
 sinir_f <- function(x, d) vapply(x, function(v) {
   if (is.na(v)) return("NA")
   for (dd in d:(d + 2)) if (round(v, dd) != 0) return(formatC(round(v, dd), format = "f", digits = dd))
@@ -137,7 +138,11 @@ KUCUK_KURAL <- "Small-cell rule (all tables): no percentage is shown when the de
 tablo_cikar <- function(disp, ad, baslik, ust = NULL, notlar = character(0), grup_satir = integer(0), girinti = integer(0), yatay = FALSE, klasor = "Results", soluk = integer(0), orta = TRUE, ilk_gen = NULL, blok = integer(0), genis = integer(0), bas_yok = FALSE, blok_ust = integer(0)) {
   disp <- as.data.frame(disp, stringsAsFactors = FALSE, check.names = FALSE)
   disp[] <- lapply(disp, function(x) gsub("(^|[ (\\[,;])-([0-9.])", "\\1−\\2", x))
-  notlar <- notlar[nzchar(notlar)]
+  disp[] <- lapply(disp, dort_basamak)
+  names(disp) <- dort_basamak(names(disp))
+  baslik <- dort_basamak(baslik)
+  if (!is.null(ust)) ust$degerler <- dort_basamak(ust$degerler)
+  notlar <- dort_basamak(notlar[nzchar(notlar)])
   notlar <- kisaltma_ekle(disp, notlar, ust)
   notlar <- gsub("(^|[ (\\[,;])-([0-9.])", "\\1−\\2", notlar)
   ft <- flextable(disp)

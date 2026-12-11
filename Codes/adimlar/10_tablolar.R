@@ -70,7 +70,7 @@ tablo_cikar(t1, "Table1", "Table 1. Characteristics of children and households b
             ust = list(degerler = c("Characteristic", "Equivalized household income quintile", "Total"), genislik = c(1, 5, 1), dikey = c(1, 7)),
             notlar = c("n, unweighted number of children; percentages, means and standard deviations are weighted with the child sampling weight. Household characteristics are attributed to each child living in the household. Quintiles are weighted fractional-rank quintiles of equivalized household income among analyzed children.",
                        kucuk_notu,
-                       "Age group 6–23 months: the food questions were asked from the seventh month of age, so this group contains children aged 7–23 months. Maternal education levels correspond to about 4–5 (primary), 8 (lower-secondary) and 11–12 (upper-secondary) years of schooling; tertiary includes 2- or 3-year colleges, faculties and postgraduate degrees. Very easy and easy are combined because few households chose very easy.",
+                       "Age group 7–23 months: published by TurkStat as 6–23 months; the food questions were asked from the seventh month of age, so all analyzed children in this group were aged 7–23 months. Maternal education levels correspond to about 4–5 (primary), 8 (lower-secondary) and 11–12 (upper-secondary) years of schooling; tertiary includes 2- or 3-year colleges, faculties and postgraduate degrees. Very easy and easy are combined because few households chose very easy.",
                        sprintf("^{%s} Benchmark applied to reported household income: per-capita income below %s TL per person per day (cost of a healthy diet divided by 0.52). With the approximate updated method (%s TL per person per day), the share is %s%%. The share is not the FAO–World Bank affordability indicator, which uses national income distributions.", harf_olcut,
                                formatC(SAB$T52, format = "f", digits = 2), formatC(SAB$Tg, format = "f", digits = 2), f1(yuzde_w(d$olcut_alti_g, d$FAKTOR_FERT))),
                        sprintf("Daily consumption in the total column differs by at most 0.1 percentage point from the TurkStat bulletin; the %s children without maternal (or primary caregiver) education are not in the analytic sample, and on all %s responding children the nine percentages equal the bulletin.", sayi_soz(n_egitim_eksik), nfmt(n_yanitli))),
@@ -82,7 +82,7 @@ stopifnot(all(abs(toplam_kontrol - c(et = 12.7, sut = 57.8, meyve = 50.5, sebze 
 bolum("Supplementary tablolar")
 EKNO <- c(degisken = "S1", tahmin = "S2", g0g1 = "S3", esitsizlik = "S4", egitim = "S5", yas = "S6", maihda_model = "S7",
           maihda_tabaka = "S8", olcut = "S9", hedefleme = "S10", s2 = "S11", s1 = "S12", duyarlilik = "S13", uzlastirma = "S14",
-          tani = "S15", yazilim = "S16")
+          tani = "S15", yazilim = "S16", desen = "S17")
 ek_ad <- function(anahtar, ad) paste0("Table", EKNO[[anahtar]], "_", ad)
 ek_bas <- function(anahtar, metin) sprintf("Table %s. %s", EKNO[[anahtar]], metin)
 BN <- function(k) E$besin[[k]]
@@ -113,7 +113,7 @@ TAHMIN_BLOK <- x
 
 ad_h <- c(H1 = "H1. Hierarchy of nine income gradients", "H1 (destekleyici)" = "H1, supporting: common income spline across nine foods (logit scale)",
           H2 = "H2. Sugar-sweetened beverages: rise in lower half (A > 0) and flattening (B < 0)", H3 = "H3. Sugar-sweetened beverages: income × maternal education",
-          H4 = "H4. Meat, poultry or fish at 6–23 months: P90 − P10 > 0", H5 = "H5. Legumes among infrequent meat consumers: P10 − P90 < +5 pp")
+          H4 = "H4. Meat, poultry or fish at 7–23 months: P90 − P10 > 0", H5 = "H5. Legumes among infrequent meat consumers: P10 − P90 < +5 pp")
 tek_yon <- c("H2", "H4", "H5")
 iki_sut <- grep("iki_yan|two_sided|iki_yanli|holm_2", names(ht), value = TRUE)
 iki_sut <- iki_sut[grepl("holm", iki_sut, ignore.case = TRUE)][1]

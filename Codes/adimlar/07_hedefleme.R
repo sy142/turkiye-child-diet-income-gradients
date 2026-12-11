@@ -148,8 +148,8 @@ YRD <- NULL
 if (file.exists(ydos)) {
   YRD <- readRDS(ydos)
   if (!isTRUE(all.equal(YRD[[1]]$sp$dugum, DUGUM_ALT))) {
-    if (agir_izinli()) stop("yardim_modelleri.rds tam örneklemin düğümleriyle uydurulmuş; önce Hakem/agir_kuyruk.sh'deki taşıma komutunu çalıştırın")
-    message("yardim_modelleri.rds tam örneklemin düğümleriyle uydurulmuş; yardım bloğu atlandı, eski çıktılar korunuyor (tam koşu Hakem/agir_kuyruk.sh)")
+    if (agir_izinli()) stop("yardim_modelleri.rds tam örneklemin düğümleriyle uydurulmuş; önce Codes/temiz_kosu.sh ile yeniden uydurun")
+    message("yardim_modelleri.rds tam örneklemin düğümleriyle uydurulmuş; yardım bloğu atlandı, eski çıktılar korunuyor (tam koşu Codes/temiz_kosu.sh)")
     YRD <- NULL
   }
 } else if (agir_izinli()) {

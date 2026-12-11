@@ -44,7 +44,7 @@ agir_onbellek <- function(ad, hesapla) {
   dosya <- file.path(ONB_YAZ, "bootstrap", ad)
   if (file.exists(dosya)) return(readRDS(dosya))
   if (!agir_izinli()) {
-    message("Ağır önbellek yok, bu blok atlandı (TCA2022_AGIR_ATLA = 1): ", ad, "; tam koşu Hakem/agir_kuyruk.sh")
+    message("Ağır önbellek yok, bu blok atlandı (TCA2022_AGIR_ATLA = 1): ", ad, "; tam koşu Codes/temiz_kosu.sh")
     return(NULL)
   }
   x <- hesapla()
@@ -213,7 +213,7 @@ ek_veri_yayinla <- function() {
            y
          }),
     list(kaynak = "bebek_emzirme_gelir.csv", ad = "infants_daily_consumption_by_breastfeeding_and_income.csv", tablo = "Table S6",
-         icerik = "Children aged 6-23 months: weighted % with caregiver-reported daily consumption by breastfeeding status and income tertile (withheld when the denominator has fewer than 20 children or one or two children consumed the food daily)",
+         icerik = "Children aged 7-23 months (published by TurkStat as 6-23 months): weighted % with caregiver-reported daily consumption by breastfeeding status and income tertile (withheld when the denominator has fewer than 20 children or one or two children consumed the food daily)",
          donustur = function(x) {
            y <- data.table(breastfeeding = esle(x$emzirme, c(devam = "Continuing", devam_yok = "Not breastfeeding")), income_tertile = x$gelir_ucte,
                            food_group = bn(x$besin), n_unweighted = x$n, weighted_percent_daily = x$yuzde)
@@ -239,7 +239,7 @@ ek_veri_yayinla <- function() {
            yuvarla(y, c("annual_TL", "households_weighted", "children_weighted", "TL_per_child"), 0)
          }),
     list(kaynak = "s2_brut_transfer_aralik.csv", ad = "s2_gross_transfer_intervals.csv", tablo = "Table S11",
-         icerik = "Gross annual transfer with 95% bootstrap confidence intervals (2,000 household-cluster replicates); not a program cost",
+         icerik = "Gross annual transfer with 95% bootstrap confidence intervals (2000 household-cluster replicates); not a program cost",
          donustur = function(x) {
            y <- cbind(data.table(benchmark = esle(x$esik, ESIK_AD), measure = esle(x$olcu, c(yillik_milyar_TL = "Annual transfer, billion TL", hane_milyon = "Households, million",
                                                                                          cocuk_milyon = "Children, million", cocuk_basina_TL = "TL per child")),
@@ -263,7 +263,7 @@ ek_veri_yayinla <- function() {
            yuvarla(y, unname(ARALIK), 1)
          }),
     list(kaynak = "yardim_standart_fark.csv", ad = "current_assistance_standardized_difference.csv", tablo = "Table S10",
-         icerik = "Bottom 40% by income: standardized % daily with minus without current assistance (percentage points; 95% bootstrap confidence intervals)",
+         icerik = "Bottom 40% by income: standardized % daily with minus without assistance in the previous 12 months (percentage points; 95% bootstrap confidence intervals)",
          donustur = function(x) {
            y <- cbind(data.table(food_group = bn(x$besin), n_unweighted = x$n), setnames(x[, names(ARALIK), with = FALSE], ARALIK))
            yuvarla(y, unname(ARALIK), 1)

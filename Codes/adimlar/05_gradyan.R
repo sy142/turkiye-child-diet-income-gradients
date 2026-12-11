@@ -224,7 +224,7 @@ y_olay <- d[yas_katman == 1, lapply(.SD, sum), .SDcols = paste0("gun_", BESIN)]
 fwrite(y_pd, file.path(RES, "h4_yas_pd.csv"), bom = TRUE)
 fwrite(h4w, file.path(RES, "h4_yas_wald.csv"), bom = TRUE)
 h4r <- y_pd[besin == "et" & yas_katman == 1]
-testler$H4 <- data.table(hipotez = "H4", test = "Meat, poultry or fish at 6–23 months: P90 − P10 > 0 (one-sided)",
+testler$H4 <- data.table(hipotez = "H4", test = "Meat, poultry or fish at 7–23 months: P90 − P10 > 0 (one-sided)",
                          istatistik = h4r$tahmin / h4r$se, sd = NA_real_, p = pnorm(h4r$tahmin / h4r$se, lower.tail = FALSE))
 
 h5s <- ANA$H5_seyrek; h5k <- ANA$H5_sik

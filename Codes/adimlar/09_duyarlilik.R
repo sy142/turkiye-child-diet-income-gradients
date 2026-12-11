@@ -126,14 +126,14 @@ for (df in c(3, 5)) {
 }
 
 M <- calistir("08_bebeksiz", c(g1(alt = function(v) v$yas_katman != 1), g1e(besinler = KEYFI, alt = function(v) v$yas_katman != 1)))
-DUY$d08 <- pd_ozet(M, "08", "Children aged 6–23 months excluded")
+DUY$d08 <- pd_ozet(M, "08", "Children aged 7–23 months excluded")
 TEST$d08 <- rbind(h1_testi(M), h2_testi(M), h3_testi(M), fill = TRUE)[, analiz := "08"]
 
 M <- calistir("09_genis", c(g1(ekstra = TRUE), g1e(besinler = KEYFI, ekstra = TRUE)))
 DUY$d09 <- pd_ozet(M, "09", "Extended covariate set")
 TEST$d09 <- rbind(h1_testi(M), h2_testi(M), h3_testi(M), fill = TRUE)[, analiz := "09"]
 
-bolum("Duyarlılık 15-16: genel her gün bileşeni (Hakem 3, H3.1)")
+bolum("Duyarlılık 15-16: genel her gün bileşeni")
 d[, gun_sayisi := as.integer(rowSums(as.matrix(.SD))), .SDcols = paste0("gun_", BESIN)]
 for (k in BESIN) d[, paste0("diger8_", k) := gun_sayisi - get(paste0("gun_", k))]
 J15 <- deneme_J(JD)

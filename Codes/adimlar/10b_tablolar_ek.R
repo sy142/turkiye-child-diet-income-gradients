@@ -31,7 +31,7 @@ tanim_l <- list(
        c("Ordinal consumption (sensitivity analysis 2)", "Five levels: every day; several times a week; once a week; several times a month or once a month; less often or never"),
        c("Expected nutrient-dense score", "Number of the five nutrient-dense groups (meat, poultry or fish; dairy; fruit; vegetables; legumes) consumed daily (0–5)"),
        c("Expected discretionary score", "Number of the three discretionary foods consumed daily (0–3); grain staples enter neither score"),
-       c("Targeting outcomes", "Meat, poultry or fish and legumes: less than several times a week (categories 3–9); fruit, vegetables and dairy: not daily (categories 2–9)")),
+       c("Targeting outcomes", "Meat, poultry or fish and legumes: once a week or less (categories 3–9); fruit, vegetables and dairy: less than daily (categories 2–9)")),
   "Income",
   list(c("Reported household income", "“Considering the past 12 months, what is the average monthly net income of your household (wages, salaries, rent, interest, entrepreneurial and other income)?” (H9; TL, open answer)"),
        c("Equivalized household income", "Household income divided by the modified OECD scale: 1 for the first member aged 14 years or older, 0.5 for each further member aged 14 years or older and 0.3 for each member younger than 14 years (ages from the household roster)"),
@@ -47,7 +47,7 @@ tanim_l <- list(
        c("Three levels (strata)", "Lower-secondary or less; upper-secondary; tertiary"),
        c("Three levels (sensitivity analysis 6)", "Primary or less; lower- or upper-secondary; tertiary")),
   "Covariates",
-  list(c("Age", "12 × completed years + months; age groups 6–23 months (answers from 7 months), 2–4, 5–9, 10–13 and 14–17 years"),
+  list(c("Age", "12 × completed years + months; age groups 7–23 months (published by TurkStat as 6–23 months; answers from 7 months), 2–4, 5–9, 10–13 and 14–17 years"),
        c("Household composition", "Numbers of household members aged 0–5, 6–13, 14–17, 18–64 and 65 years or older, including the child; upper categories combined"),
        c("Mother (or primary caregiver) employed", "Working status of the person whose education is used (FL20) = employed (extended covariate set)"),
        c("Grocery store or market within walking distance", "Grocery store, market or bazaar within walking distance of about 1–2 km (H7_12; extended covariate set)"),
@@ -94,7 +94,7 @@ if (!is.null(eks)) {
   eks_v <- intersect(names(eks_ad), unique(eks$degisken))
   eks[, yk := fifelse(yas_katman %in% as.character(1:5), yas_katman, "0")]
   yk_sev <- intersect(c("0", as.character(1:5)), unique(eks$yk))
-  yk_ad <- c("0" = "Younger than 6 months", unlist(E$yas_katman[as.character(1:5)]))
+  yk_ad <- c("0" = "Younger than 7 months", unlist(E$yas_katman[as.character(1:5)]))
   n_yk <- eks[degisken == eks_v[1], .(n = sum(n)), by = yk]
   n_q5 <- eks[degisken == eks_v[1], .(n = sum(n)), by = gelir_q5]
   n_top <- sum(n_yk$n)
@@ -113,13 +113,20 @@ if (!is.null(eks)) {
     tek <- function(tb) { tb <- copy(tb); set(tb, gun_i[1], 1L, sprintf("Each of the %s consumption-frequency items", sayi_soz(length(gun_i)))); tb[-gun_i[-1]] }
     tab_yk <- tek(tab_yk); tab_q5 <- tek(tab_q5)
   }
-  s1_bloklar[[3]] <- list(baslik = "C. Missing values by age group (number of children with a missing value)",
+  s1_bloklar[[3]] <- list(baslik = sprintf("C. Missing values by age group, all surveyed children (n = %s): number of children with a missing value", nfmt(n_top)),
                           alt = c("Variable", sprintf("%s (n = %s)", yk_ad[yk_sev], nfmt(n_yk[match(yk_sev, yk), n])), sprintf("Total (n = %s)", nfmt(n_top))),
                           df = tab_yk, girinti = seq_len(nrow(tab_yk)))
-  s1_bloklar[[4]] <- list(baslik = "D. Missing values by equivalized household income quintile (number of children with a missing value)",
+  s1_bloklar[[4]] <- list(baslik = sprintf("D. Missing values by equivalized household income quintile, all surveyed children (n = %s): number of children with a missing value", nfmt(n_top)),
                           alt = c("Variable", sprintf("%s (n = %s)", unlist(E$gelir_q5[as.character(1:5)]), nfmt(n_q5[match(1:5, gelir_q5), n])), sprintf("Total (n = %s)", nfmt(n_top))),
                           df = tab_q5, girinti = seq_len(nrow(tab_q5)))
-  eks_not <- sprintf("Panels C and D: all %s children aged 0–17 years in the child file; income quintiles computed among these children. Missing food answers are structural: the questions were asked from the seventh month of age (missing answers in the 6–23-month group are children aged exactly 6 months).%s Counts by age group and income quintile jointly are provided as a supplementary data file (missing_values_by_age_and_income.csv).", nfmt(n_top),
+  n_an <- vapply(1:5, function(a) sum(dd0$yas_katman == a), 0)
+  n_bt <- vapply(1:5, function(a) n_yk[yk == as.character(a), n], 0)
+  n_kucuk7 <- n_yk[yk == "0", n]
+  n_fark <- sum(n_bt) - sum(n_an)
+  stopifnot(sum(n_an) == nrow(dd0), sum(n_bt) + n_kucuk7 == n_top, all(n_bt >= n_an), n_kucuk7 == eks_top("gun_meyve"), n_fark == eks_top("egitim5"))
+  eks_not <- sprintf("Panels C and D: all %s children aged 0–17 years in the child file, including the %s children not analyzed; income quintiles computed among these children. Missing food answers are structural: the questions were asked from the seventh month of age, so all %s children younger than 7 months lack them. Analyzed children by age group, with all surveyed children in parentheses: %s; the differences are the %s children whose maternal (or primary caregiver) education was unknown (Section 2.1 of the main text).%s Counts cross-tabulated by age group and income quintile are available in missing_values_by_age_and_income.csv in the study’s Zenodo archive (https://doi.org/10.5281/zenodo.24437290).",
+                     nfmt(n_top), nfmt(n_top - nrow(dd0)), nfmt(n_kucuk7),
+                     paste(sprintf("%s, %s (%s)", unlist(E$yas_katman[as.character(1:5)]), nfmt(n_an), nfmt(n_bt)), collapse = "; "), sayi_soz(n_fark),
                      paste0(if (gizli_eks) " For variables with fewer than 20 missing values in total, only the total is shown (–)." else "",
                             if (uc_alti_eks) " Other counts of one or two children are shown as <3." else ""))
 }
@@ -198,18 +205,18 @@ bb_kucuk <- any(grepl("^{a}", unlist(x$df[, -1]), fixed = TRUE)) || any(unlist(x
 sj0 <- fromJSON(file.path(RES, "sayilar.json"))
 bb_ <- bloklari_birlestir(list(
   list(baslik = "A. Income-graded differences (P90 − P10, pp; 95% CI) by age group (model G1-Y)", df = YAS_BLOK$df, grup = YAS_BLOK$grup, girinti = YAS_BLOK$girinti),
-  list(baslik = "B. Children aged 6–23 months: daily consumption by breastfeeding and income tertile (%)",
+  list(baslik = "B. Children aged 7–23 months: daily consumption by breastfeeding and income tertile (%)",
        alt = c("Food group", bb_bas),
        df = x$df, grup = x$grup, girinti = x$girinti)), names(YAS_BLOK$df))
-tablo_cikar(bb_$df, ek_ad("yas", "yas_bebek"), ek_bas("yas", "Income gradients by age group and daily consumption at 6–23 months by breastfeeding."),
+tablo_cikar(bb_$df, ek_ad("yas", "yas_bebek"), ek_bas("yas", "Income gradients by age group and daily consumption at 7–23 months by breastfeeding."),
             klasor = ek_kl, yatay = TRUE, grup_satir = bb_$grup, girinti = bb_$girinti, blok = bb_$blok,
             notlar = c(paste0("Panel A: each age group's curve is averaged over the children of that group; 95% bootstrap confidence intervals. ",
                               if (!is.null(YAS_PD_WALD)) sprintf("Wald p, logit coefficients: test of the income-spline × age-group coefficients (12 df), the test set in the analysis plan. Wald p, P90 − P10 scale: supporting test (%s) of equal P90 − P10 differences across the five age groups (%s df) with the bootstrap replicate covariance.", POST_HOC, paste(unique(YAS_PD_WALD$sd), collapse = "/"))
                               else "Wald p, test of the income-spline × age-group coefficients (12 df).",
-                              " In the 6–23-month group only children aged 7–23 months were asked the food questions.",
+                              " The 7–23-month group is published by TurkStat as 6–23 months; the food questions were asked from the seventh month of age.",
                               if (file.exists(file.path(DEN, "h4_6_23ay_olay.csv"))) {
                                 ol_ <- fread(file.path(DEN, "h4_6_23ay_olay.csv"))[yas_katman == 1]
-                                sprintf(" Children aged 6–23 months consuming the food daily (unweighted n): %s.", paste(sprintf("%s (%s)", tolower(unlist(E$besin_kisa[BESIN])), nfmt(unlist(ol_[, paste0("gun_", BESIN), with = FALSE]))), collapse = "; "))
+                                sprintf(" Children aged 7–23 months consuming the food daily (unweighted n): %s.", paste(sprintf("%s (%s)", tolower(unlist(E$besin_kisa[BESIN])), nfmt(unlist(ol_[, paste0("gun_", BESIN), with = FALSE]))), collapse = "; "))
                               } else ""),
                        sprintf("Panel B: n, unweighted number of children in the cell (column); percentages are weighted shares consuming the food daily. Continued, breastfeeding continues; not continued, never breastfed or breastfeeding stopped; children with unknown breastfeeding status (n = %s) are not included. T1–T3, tertiles of equivalized household income (whole sample).%s",
                                nfmt(sj0$orn_6_23_emzirme_bilinmiyor$deger), if (bb_kucuk) paste0(" ", KUCUK_KURAL, if (bb_pay_gizli > 0) sprintf(" Here %s %s withheld because one or two children consumed the food daily.", sayi_soz(bb_pay_gizli), if (bb_pay_gizli == 1) "cell is" else "cells are") else "") else "")))
@@ -352,7 +359,7 @@ tablo_cikar(s9_bb$df, ek_ad("olcut", "karsilanabilirlik"), ek_bas("olcut", if (l
 
 hd <- fread(file.path(RES, "hedefleme_ozet.csv"))
 kural_ad <- c(gelir_alt40 = "Income rule, bottom 40%", tabaka_alt40 = "Stratum rule, bottom 40%", olcut = "Affordability benchmark (T_{52})",
-              olcut_g = "Affordability benchmark (T_{g})", yardim = "Current assistance (household or child level)")
+              olcut_g = "Affordability benchmark (T_{g})", yardim = paste(E$hedefleme$yardim, "(household or child level)"))
 ayni_yol <- file.path(RES, "hedefleme_ayni_secim.csv")
 ayni <- if (file.exists(ayni_yol)) fread(ayni_yol) else NULL
 ayni_h <- function(k, kr, o_, d_) {
@@ -380,7 +387,7 @@ birl_satir <- integer(0); birl_not <- ""
 if (!is.null(birl)) {
   ob <- function(m, d_ = 1) { q <- birl[olcu == m]; if (!nrow(q) || is.na(q$tahmin)) "–" else ga(q$tahmin, q$alt, q$ust, d_) }
   ub <- birl[olcu == "ulasilan"]
-  sat[[length(sat) + 1]] <- c("Either outcome (meat, poultry or fish less than several times a week, or fruit not daily); income rule, bottom 40% (post hoc)",
+  sat[[length(sat) + 1]] <- c("Either outcome (meat, poultry or fish once a week or less, or fruit less than daily); income rule, bottom 40% (post hoc)",
                               ob("secilen"), ob("ulasilan"), ga(100 - ub$tahmin, 100 - ub$ust, 100 - ub$alt), ob("sizinti"),
                               if (!is.null(ayni)) c(ob("oran", 2), "–"))
   birl_satir <- length(sat)
@@ -417,10 +424,10 @@ if (!is.null(s10c)) s10_bloklar[[3]] <- list(baslik = "C. Overlap between the af
                                               alt = c("Quantity (denominator)", "Benchmark rule (T_{52})", "Benchmark rule (T_{g})"), df = s10c)
 bb_ <- bloklari_birlestir(s10_bloklar, names(s11))
 yd_h <- yard_duzey("hane_duzeyi_yardim_var"); yd_c <- yard_duzey("yalniz_cocuk_duzeyi_sed")
-tablo_cikar(bb_$df, ek_ad("hedefleme", "hedefleme_yardim"), ek_bas("hedefleme", if (!is.null(s10c)) "Hypothetical targeting rules, daily consumption by receipt of current assistance and overlap between the targeting rules." else "Hypothetical targeting rules and daily consumption by receipt of current assistance."),
+tablo_cikar(bb_$df, ek_ad("hedefleme", "hedefleme_yardim"), ek_bas("hedefleme", if (!is.null(s10c)) "Hypothetical targeting rules, daily consumption by receipt of assistance in the previous 12 months and overlap between the targeting rules." else "Hypothetical targeting rules and daily consumption by receipt of assistance in the previous 12 months."),
             klasor = ek_kl, yatay = !is.null(ayni), grup_satir = bb_$grup, girinti = bb_$girinti, blok = bb_$blok,
             notlar = c(paste0("Panel A: share reached, weighted share of children with the outcome who are selected by the rule; leakage, share of selected children without the outcome. Affordability benchmark rules select children in households below the benchmark applied to reported household income. Rules are hypothetical and do not correspond to any program's criteria; not reached is a descriptive share. Stratum rule: strata ordered by the posterior mean Model 1 stratum probability of daily consumption of the food; this order is held fixed in the bootstrap (replicates recompute the shares only).",
-                              if (!is.null(ayni)) paste0(" The last two columns are ", POST_HOC, ". Share reached / selected: share reached divided by the share selected, so that rules selecting different shares of children can be compared. Income rule at the same selected share: share reached by an income rule that selects the lowest-income children up to the share selected by the benchmark or current-assistance rule; –, not applicable.") else if (any(unlist(s11[, -1]) == "–")) " –, not defined." else "", birl_not),
+                              if (!is.null(ayni)) paste0(" The last two columns are ", POST_HOC, ". Share reached / selected: share reached divided by the share selected, so that rules selecting different shares of children can be compared. Income rule at the same selected share: share reached by an income rule that selects the lowest-income children up to the share selected by the benchmark or the assistance rule; –, not applicable.") else if (any(unlist(s11[, -1]) == "–")) " –, not defined." else "", birl_not),
                        sprintf("Panel B: standardized daily consumption with assistance minus without, conditional on the income spline and G1 covariates. Any assistance combines two household-level programs (social assistance for families; housing or food assistance) and child-level social and economic support (SED)%s. The difference is descriptive: assisted households were already selected by existing programs, and reported income includes transfers. Among children below the benchmark (T_{52}), %s%% live in households receiving any assistance; among children in assisted households, %s%% live above the benchmark. Intervals are 95%% bootstrap confidence intervals.",
                                if (is.finite(yd_h) && is.finite(yd_c)) sprintf(": %s%% of children with any assistance live in households receiving household-level assistance and %s%% receive only child-level SED", f1(yd_h), f1(yd_c)) else "",
                                f1(sj$p3_olcut_alti_yardim$deger), f1(sj$p3_yardim_olcut_ustu$deger)),
@@ -564,7 +571,7 @@ du <- fread(file.path(RES, "duyarlilik_tum.csv"), colClasses = list(character = 
 an_no <- function(a) as.integer(sub("_.*$", "", a))
 an_sira <- function(a) order(an_no(a), a)
 soru_ek <- c("06" = "Alternative three-level maternal education",
-             "08" = "Without children aged 6–23 months",
+             "08" = "Without children aged 7–23 months",
              "15" = "Only children with at least one daily response",
              "16" = "Adjusted for the number of daily responses in the other eight groups")
 AN_SONUC_KOSUL <- c("15", "16")
@@ -733,7 +740,7 @@ setnames(s18, uz_besin, unlist(E$besin_kisa[uz_besin]))
 s18[] <- lapply(s18, eksi)
 tablo_cikar(s18, ek_ad("uzlastirma", "uzlastirma"), ek_bas("uzlastirma", "Reconciliation with the previous analysis of the same survey: lower-minus-higher socioeconomic difference in consumption of discretionary foods (pp, 95% CI) under alternative analytic choices."),
             klasor = ek_kl, yatay = TRUE, orta = TRUE,
-            notlar = c(sprintf("Positive values: consumption more frequent among children of lower socioeconomic position. Rows are the %d combinations of four analytic choices, ordered by weighting, socioeconomic measure, consumption threshold and adjustment. Standardized differences from logistic models with an age spline and sex; 500 bootstrap replicates. The previous analysis (Çelik Keçili 2025) used n = 11,802 children aged 0–17 years, binary logistic models and categorical socioeconomic status; this analysis uses 14,347 children aged 7 months to 17 years.", nrow(s18))))
+            notlar = c(sprintf("Positive values: consumption more frequent among children of lower socioeconomic position. Rows are the %d combinations of four analytic choices, ordered by weighting, socioeconomic measure, consumption threshold and adjustment. Standardized differences from logistic models with an age spline and sex; 500 bootstrap replicates. The previous analysis (Keçili, 2025) used n = 11,802 children aged 0–17 years, binary logistic models and categorical socioeconomic status; this analysis uses 14,347 children aged 7 months to 17 years.", nrow(s18))))
 
 bolum("Tanılar (S15)")
 lin <- fread(file.path(DEN, "spline_dogrusallik_wald.csv")); kal <- fread(file.path(DEN, "kalibrasyon_ondalik.csv"))
@@ -823,6 +830,36 @@ tablo_cikar(yz_bb$df, ek_ad("yazilim", "yazilim"), ek_bas("yazilim", "Software, 
             notlar = c("Panel A: the full R session information, the Python environment and the package citations are provided with the analysis code. Fonts: Sofia Sans (SIL Open Font License 1.1); color maps: Scientific Colour Maps 8 (Crameri 2023).",
                        sprintf("Panel B: the cost of a healthy diet in TL used in the analysis is %s × %s = %s TL per person per day; the series in local currency (%s TL) differs by %s%% and was used only as a check. All sources are publicly available aggregate data.",
                                formatC(SAB$cohd_ppp, format = "f", digits = 2), formatC(SAB$ppp, format = "f", digits = 5), formatC(SAB$cohd_tl, format = "f", digits = 3), formatC(SAB$cohd_lcu_birincil, format = "f", digits = 2), formatC(100 * abs(SAB$cohd_lcu_birincil / SAB$cohd_tl - 1), format = "f", digits = 2))))
+
+bolum("Desenler (S17)")
+if (file.exists(file.path(RES, "desen_paylari.csv"))) {
+  ds <- fread(file.path(RES, "desen_paylari.csv"))
+  ds_ad <- c(hicbiri = "Neither", yalniz_mv = "Fruit or vegetables without a discretionary food", yalniz_keyfi = "A discretionary food without fruit or vegetables", ikisi = "Both")
+  ds_ad_ve <- replace(ds_ad, c("yalniz_mv", "yalniz_keyfi"), c("Fruit and vegetables without a discretionary food", "A discretionary food without both fruit and vegetables"))
+  ds_sut <- c("Pattern of daily consumption", unlist(E$gelir_q5[as.character(1:5)], use.names = FALSE), "Difference, Q5 − Q1 (pp)")
+  ds_sifir <- function(n) sprintf("0.0 (0/%s)", dort_basamak(nfmt(n)))
+  ds_sn <- unique(ds[son != "fark" & tahmin == 0, n])
+  ds_satir <- function(tn, ys) {
+    z <- ds[tanim == tn & yas == ys]
+    h <- function(dn, sn) { r_ <- z[desen == dn & son == sn]; if (!nrow(r_) || is.na(r_$tahmin)) "–" else if (sn != "fark" && r_$tahmin == 0) ds_sifir(r_$n) else ga(r_$tahmin, r_$alt, r_$ust) }
+    ad_ <- if (tn == "mv_ve") ds_ad_ve else ds_ad
+    n_ <- z[desen == "hicbiri" & son != "fark"][order(son)]$n
+    m <- rbind(do.call(rbind, lapply(names(ds_ad), function(dn) c(ad_[[dn]], vapply(c(paste0("q", 1:5), "fark"), function(sn) h(dn, sn), "")))), c("Children, n", nfmt(n_), ""))
+    as.data.table(m)
+  }
+  ds_c <- rbind(as.data.table(t(c(E$yas_katman[["1"]], rep("", 6)))), ds_satir("mv_veya", "ay7_23"), as.data.table(t(c("2–17 years (age-standardized)", rep("", 6)))), ds_satir("mv_veya", "yil2_17"), use.names = FALSE)
+  ds_a <- ds_satir("mv_veya", "tum"); ds_b <- ds_satir("mv_ve", "tum")
+  for (x_ in list(ds_a, ds_b, ds_c)) for (j_ in names(x_)) set(x_, j = j_, value = eksi(x_[[j_]]))
+  ds_bb <- bloklari_birlestir(list(
+    list(baslik = "A. Fruit or vegetables daily, all ages (age-standardized)", df = ds_a, girinti = 1:5),
+    list(baslik = "B. Fruit and vegetables daily, all ages (age-standardized)", df = ds_b, girinti = 1:5),
+    list(baslik = "C. Fruit or vegetables daily, by age", df = ds_c, grup = c(1L, 7L), girinti = c(2:6, 8:12))), ds_sut)
+  tablo_cikar(ds_bb$df, ek_ad("desen", "desenler"), ek_bas("desen", "Age-standardized daily consumption patterns of fruit or vegetables and discretionary foods by income quintile."),
+              klasor = ek_kl, yatay = TRUE, grup_satir = ds_bb$grup, girinti = ds_bb$girinti,
+              notlar = paste0("Shares are weighted percentages; in Panels A and B they are directly standardized to the age-group distribution of all analyzed children, in Panel C the 7–23-month group is not standardized and the 2–17-year group is standardized to its own age-group distribution. Within each quintile the four patterns sum to 100%. Q1–Q5, weighted fractional-rank quintiles of equivalized household income; difference, Q5 minus Q1 in percentage points; CI, 95% percentile bootstrap confidence interval from 2000 household-cluster bootstrap replicates; n, unweighted number of children. Fruit or vegetables daily: fruit, vegetables or both eaten every day (Panel B: both). Discretionary food daily: sweets, salty snacks or sugar-sweetened beverages consumed every day. ",
+                              if (length(ds_sn)) paste0(paste(ds_sifir(ds_sn), collapse = "; "), ": no child in the cell showed the pattern; because the percentile bootstrap cannot give an informative confidence interval for a share of zero, the count is shown instead. ") else "",
+                              "Added during peer review (post hoc)."))
+}
 
 sayfa_sira <- function(ad) {
   if (grepl("^Table[0-9]", ad)) return(as.numeric(sub("^Table([0-9]+).*", "\\1", ad)) / 10)

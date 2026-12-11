@@ -297,7 +297,7 @@ tabak_fark <- rbindlist(lapply(fark_ciftleri, function(fc) {
 tabak <- rbind(tabak, tabak_fark)
 tabak[n < 20, c("tahmin", "alt", "ust", "se", "alt_normal", "ust_normal") := NA_real_]
 tabak[, `:=`(besin_ad = vapply(besin, function(k) ETIKET$besin[[k]], ""), agirlikli = TRUE,
-             aralik_turu = sprintf("95%% bootstrap confidence interval (percentile, %s household-cluster replicates)", format(length(JA), big.mark = ",")))]
+             aralik_turu = sprintf("95%% bootstrap confidence interval (percentile, %s household-cluster replicates)", format(length(JA))))]
 setcolorder(tabak, c("kod", "grup", "olcut", "egitim2", "besin", "besin_ad", "olcu", "n", "cocuk_payi_agirlikli"))
 fwrite(tabak, file.path(SUPP, "olcut_tabak.csv"), bom = TRUE)
 for (i in seq_len(nrow(tabak))) if (is.finite(tabak$tahmin[i]))

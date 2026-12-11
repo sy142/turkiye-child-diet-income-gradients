@@ -88,7 +88,7 @@ if (!is.null(x)) {
                                     aciklama = "largest absolute weighted observed minus predicted daily share over income deciles (pp)")
 }
 x <- oku(DEN, "h4_6_23ay_olay.csv")
-if (!is.null(x)) for (k in BESIN) ekle(paste0("p1_tani_6_23ay_gunluk_n_", k), x[[paste0("gun_", k)]][1], agirlikli = FALSE, aciklama = "children aged 6-23 months consuming daily (unweighted)")
+if (!is.null(x)) for (k in BESIN) ekle(paste0("p1_tani_6_23ay_gunluk_n_", k), x[[paste0("gun_", k)]][1], agirlikli = FALSE, aciklama = "children aged 7-23 months consuming daily (unweighted)")
 x <- oku(DEN, "yuzey_hucre_n.csv")
 if (!is.null(x)) for (s in c("gizle", "isaretle", "tam")) ekle(paste0("p1_tani_yuzey_hucre_", s, "_n"), sum(x$durum == s), agirlikli = FALSE,
                                                               aciklama = "age-year x income-decile cells: gizle n < 20, isaretle 20-50")
@@ -288,7 +288,7 @@ if (!is.null(x)) for (i in seq_len(nrow(x))) {
 }
 x <- oku(SUPP, "bebek_emzirme_gelir.csv")
 if (!is.null(x)) for (i in seq_len(nrow(x))) ekle(paste0("p1_emzirme_", x$emzirme[i], "_u", x$gelir_ucte[i], "_", x$besin[i]), x$yuzde[i], agirlikli = TRUE,
-                                                  aciklama = paste0("6-23 months, weighted % daily, by breastfeeding and income tertile; n = ", x$n[i]))
+                                                  aciklama = paste0("7-23 months, weighted % daily, by breastfeeding and income tertile; n = ", x$n[i]))
 
 bolum("10c: MAIHDA tabakaları")
 x <- oku(RES, "maihda_tabaka_boyutlari.csv")
@@ -352,7 +352,7 @@ if (!is.null(xb)) {
             ulasilamayan = "not reached (%): 100 minus share reached", sizinti = "leakage (%): share of selected children with neither outcome",
             oran = "share reached / share selected (ratio)", yayginlik = "weighted prevalence of either outcome (%)")
   for (i in seq_len(nrow(xb))) ekle(paste0("p4_birlesik_", xb$kural[i], "_", xb$olcu[i]), xb$tahmin[i], xb$alt[i], xb$ust[i], "bootstrap", TRUE,
-                                    paste0("hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish less than several times a week or fruit not daily; income rule, bottom 40%; ",
+                                    paste0("hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish once a week or less or fruit less than daily; income rule, bottom 40%; ",
                                            ac_b[[xb$olcu[i]]], "; ", xb$replikat[i], " household-cluster bootstrap replicates, 95% percentile CI"))
   ekle("p4_birlesik_n_sonuc", xb$n_sonuc[1], agirlikli = FALSE, aciklama = "hedefleme_birlesik.csv: children with either outcome (unweighted)")
   ekle("p4_birlesik_n_secilen", xb$n_secilen[1], agirlikli = FALSE, aciklama = "hedefleme_birlesik.csv: children in the bottom 40% by income (unweighted)")

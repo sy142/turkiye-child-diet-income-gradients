@@ -101,14 +101,15 @@ fwrite(eksik_profil[, .(n)], file.path(DEN, "egitim_eksik_profil.csv"))
 fwrite(eksik_profil, file.path(VERI, "egitim_eksik_profil.csv"))
 d_e <- copy(d)
 d_e[, q5_gecici := pmin(5L, as.integer(floor(agirlikli_sira(es_gelir, FAKTOR_FERT) * 5)) + 1L)]
-d_e[, yk := fifelse(is.na(yas_katman), "0", as.character(yas_katman))]
+d_e[, yk := fifelse(is.na(yas_katman) | yas_ay < 7, "0", as.character(yas_katman))]
+stopifnot(d_e[yk == "0", .N] == sum(is.na(d_e$MEYVE_YEME)), all(is.na(d_e[yk == "0", MEYVE_YEME])), !anyNA(d_e[yk != "0", MEYVE_YEME]))
 eksiklik <- rbindlist(lapply(c("egitim5", paste0("gun_", BESIN), "GELIR_HANE", "anne_calisma", "market", "konut_sorun"), function(v)
   d_e[, .(degisken = v, n = .N, eksik = sum(is.na(get(v)))), by = .(yas_katman = yk, gelir_q5 = q5_gecici)]))
 eksiklik[, eksik_yuzde := fifelse(n < 20, NA_real_, round(100 * eksik / n, 2))]
 setorder(eksiklik, degisken, yas_katman, gelir_q5)
 fwrite(eksiklik, file.path(VERI, "eksiklik_tablosu_tam.csv"), bom = TRUE)
 eksiklik_yayin <- copy(eksiklik)
-eksiklik_yayin[, yas_katman_ad := c("0" = "Younger than 6 months", "1" = "6-23 months", "2" = "2-4 years", "3" = "5-9 years", "4" = "10-13 years", "5" = "14-17 years")[yas_katman]]
+eksiklik_yayin[, yas_katman_ad := c("0" = "Younger than 7 months", "1" = "7-23 months", "2" = "2-4 years", "3" = "5-9 years", "4" = "10-13 years", "5" = "14-17 years")[yas_katman]]
 eksiklik_yayin[, toplam_eksik := sum(eksik), by = degisken]
 eksiklik_yayin[, gizli := fifelse(toplam_eksik < 20 & toplam_eksik > 0, "breakdown withheld: fewer than 20 missing values in total",
                                   fifelse(eksik %in% 1:2, "count of one or two withheld", ""))]
