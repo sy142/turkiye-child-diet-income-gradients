@@ -822,63 +822,63 @@
     "aralik": [5.83735406198499, 13.7985136756878],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_baklagil": {
     "deger": 4.91136503227462,
     "aralik": [1.54424893617908, 8.00992919460601],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_et": {
     "deger": 13.8073012339261,
     "aralik": [10.2145191884558, 17.2641968197082],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_icecek": {
     "deger": 4.48797807386436,
     "aralik": [1.04520087677236, 7.72967919970944],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_meyve": {
     "deger": 24.7787448250358,
     "aralik": [19.1454791868728, 28.9462410538624],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_sebze": {
     "deger": 12.6655297999647,
     "aralik": [8.07104667773931, 17.6963797440128],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_sut": {
     "deger": 15.8452614441241,
     "aralik": [11.1359682459345, 20.5569162359559],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_tahil": {
     "deger": 9.69754655608114,
     "aralik": [5.1682807874681, 14.2679237452189],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_08_PD_tatli": {
     "deger": 18.1924448772473,
     "aralik": [13.9326892911321, 22.7755649104765],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children aged 6–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
+    "aciklama": "Children aged 7–23 months excluded; PD; n = 13380; 95% bootstrap CI (500 replicates)"
   },
   "duy_09_H1_en_dik": {
     "deger": "meyve",
@@ -3881,267 +3881,267 @@
   "p1_emzirme_devam_u1_atistirmalik": {
     "deger": 6.25452040135631,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_baklagil": {
     "deger": 10.5668222446507,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_et": {
     "deger": 7.76804846105871,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_icecek": {
     "deger": 3.53561571549768,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_meyve": {
     "deger": 34.5975529511331,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_sebze": {
     "deger": 28.2338733771608,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_sut": {
     "deger": 41.3104209162169,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_tahil": {
     "deger": 35.8289060722664,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u1_tatli": {
     "deger": 7.68171705175002,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 119"
   },
   "p1_emzirme_devam_u2_atistirmalik": {
     "deger": 4.02161735459206,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_baklagil": {
     "deger": 6.67459836664075,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_et": {
     "deger": 6.06070244122756,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_icecek": {
     "deger": 3.84226034790727,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_meyve": {
     "deger": 45.7063106572453,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_sebze": {
     "deger": 29.2204769393847,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_sut": {
     "deger": 54.0049897171639,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_tahil": {
     "deger": 38.170352137543,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u2_tatli": {
     "deger": 7.67352186455497,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 192"
   },
   "p1_emzirme_devam_u3_atistirmalik": {
     "deger": 2.64416542444672,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_u3_baklagil": {
     "deger": 10.9058249834645,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_u3_et": {
     "deger": 18.9260871225508,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_u3_meyve": {
     "deger": 77.6152754015088,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_u3_sebze": {
     "deger": 51.9574809988519,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_u3_sut": {
     "deger": 62.8194128091784,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_u3_tahil": {
     "deger": 48.013903295873,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_u3_tatli": {
     "deger": 5.94297609958569,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 214"
   },
   "p1_emzirme_devam_yok_u1_atistirmalik": {
     "deger": 11.3413944576695,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_baklagil": {
     "deger": 4.21485660761212,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_et": {
     "deger": 1.94865458455802,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_icecek": {
     "deger": 5.43927115550682,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_meyve": {
     "deger": 29.2862607749383,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_sebze": {
     "deger": 19.7537637351606,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_sut": {
     "deger": 47.3390291288885,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_tahil": {
     "deger": 45.1762932303903,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u1_tatli": {
     "deger": 13.9343660561722,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 118"
   },
   "p1_emzirme_devam_yok_u2_atistirmalik": {
     "deger": 9.29512129599582,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_baklagil": {
     "deger": 11.1869725205477,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_et": {
     "deger": 11.9023288096705,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_icecek": {
     "deger": 4.4824522161293,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_meyve": {
     "deger": 52.0451372528057,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_sebze": {
     "deger": 40.5067993859003,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_sut": {
     "deger": 61.5256143835281,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_tahil": {
     "deger": 47.1444672817222,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u2_tatli": {
     "deger": 13.7746431625332,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 178"
   },
   "p1_emzirme_devam_yok_u3_atistirmalik": {
     "deger": 11.5170858080185,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_baklagil": {
     "deger": 15.2459798369327,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_et": {
     "deger": 20.3203644860943,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_icecek": {
     "deger": 3.24729380148149,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_meyve": {
     "deger": 79.0166735602908,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_sebze": {
     "deger": 52.927645323594,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_sut": {
     "deger": 74.2476949220151,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_tahil": {
     "deger": 54.968995101622,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_emzirme_devam_yok_u3_tatli": {
     "deger": 8.87377225479021,
     "agirlikli": true,
-    "aciklama": "6-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
+    "aciklama": "7-23 months, weighted % daily, by breastfeeding and income tertile; n = 144"
   },
   "p1_G0_A_atistirmalik": {
     "deger": 7.31481185939869,
@@ -6966,47 +6966,47 @@
   "p1_tani_6_23ay_gunluk_n_atistirmalik": {
     "deger": 68,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_baklagil": {
     "deger": 97,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_et": {
     "deger": 115,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_icecek": {
     "deger": 33,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_meyve": {
     "deger": 535,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_sebze": {
     "deger": 372,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_sut": {
     "deger": 559,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_tahil": {
     "deger": 439,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_6_23ay_gunluk_n_tatli": {
     "deger": 92,
     "agirlikli": false,
-    "aciklama": "children aged 6-23 months consuming daily (unweighted)"
+    "aciklama": "children aged 7-23 months consuming daily (unweighted)"
   },
   "p1_tani_dogrusallik_p_atistirmalik": {
     "deger": 0.0558667215887772,
@@ -7308,12 +7308,12 @@
   "p1_test_H4_istatistik": {
     "deger": 5.41882091117093,
     "agirlikli": true,
-    "aciklama": "Meat, poultry or fish at 6–23 months: P90 − P10 > 0 (one-sided)"
+    "aciklama": "Meat, poultry or fish at 7–23 months: P90 − P10 > 0 (one-sided)"
   },
   "p1_test_H4_p": {
     "deger": 2.99966876641506e-08,
     "agirlikli": true,
-    "aciklama": "Meat, poultry or fish at 6–23 months: P90 − P10 > 0 (one-sided)"
+    "aciklama": "Meat, poultry or fish at 7–23 months: P90 − P10 > 0 (one-sided)"
   },
   "p1_test_H4_p_holm": {
     "deger": 1.19986750656603e-07,
@@ -23173,28 +23173,19 @@
   },
   "p3_pay_olcut_alti": {
     "deger": 39.0505211015595,
-    "aralik": [
-      37.6454877633836,
-      40.4503825066729
-    ],
+    "aralik": [37.6454877633836, 40.4503825066729],
     "aralik_turu": "bootstrap",
     "agirlikli": true
   },
   "p3_pay_olcut_alti_g": {
     "deger": 39.7150300075968,
-    "aralik": [
-      38.3050904088668,
-      41.1138388982089
-    ],
+    "aralik": [38.3050904088668, 41.1138388982089],
     "aralik_turu": "bootstrap",
     "agirlikli": true
   },
   "p3_pay_olcut_alti_tufe": {
     "deger": 49.5463829956758,
-    "aralik": [
-      48.2098615221522,
-      50.897252478778
-    ],
+    "aralik": [48.2098615221522, 50.897252478778],
     "aralik_turu": "bootstrap",
     "agirlikli": true
   },
@@ -23250,273 +23241,192 @@
   },
   "p3_tabak_alti_atistirmalik": {
     "deger": 16.9864526448271,
-    "aralik": [
-      15.3386693720081,
-      18.7573308051294
-    ],
+    "aralik": [15.3386693720081, 18.7573308051294],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_baklagil": {
     "deger": 10.1975715079138,
-    "aralik": [
-      8.83159603458771,
-      11.6679581538769
-    ],
+    "aralik": [8.83159603458771, 11.6679581538769],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_atistirmalik": {
     "deger": 17.0930286805858,
-    "aralik": [
-      15.3374637608535,
-      18.9730152821367
-    ],
+    "aralik": [15.3374637608535, 18.9730152821367],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_baklagil": {
     "deger": 10.1901076635103,
-    "aralik": [
-      8.78852366383569,
-      11.773015161837
-    ],
+    "aralik": [8.78852366383569, 11.773015161837],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_et": {
     "deger": 7.55073596098607,
-    "aralik": [
-      6.29372037624564,
-      8.85326504044796
-    ],
+    "aralik": [6.29372037624564, 8.85326504044796],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_icecek": {
     "deger": 13.9659677195034,
-    "aralik": [
-      12.3078977094047,
-      15.6235014344459
-    ],
+    "aralik": [12.3078977094047, 15.6235014344459],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_meyve": {
     "deger": 33.1509100325739,
-    "aralik": [
-      30.8534319740637,
-      35.3090920394386
-    ],
+    "aralik": [30.8534319740637, 35.3090920394386],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_sebze": {
     "deger": 25.6930625029518,
-    "aralik": [
-      23.5277043497372,
-      27.9244993041682
-    ],
+    "aralik": [23.5277043497372, 27.9244993041682],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_sut": {
     "deger": 48.8418324115258,
-    "aralik": [
-      46.427144768163,
-      51.3320310479208
-    ],
+    "aralik": [46.427144768163, 51.3320310479208],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_tahil": {
     "deger": 58.2841194115677,
-    "aralik": [
-      55.8998671523107,
-      60.836067832613
-    ],
+    "aralik": [55.8998671523107, 60.836067832613],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e0_tatli": {
     "deger": 23.2741239424696,
-    "aralik": [
-      21.2773787968151,
-      25.311199482838
-    ],
+    "aralik": [21.2773787968151, 25.311199482838],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_atistirmalik": {
     "deger": 16.0818850941017,
-    "aralik": [
-      11.7057674458245,
-      20.7921523039408
-    ],
+    "aralik": [11.7057674458245, 20.7921523039408],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_baklagil": {
     "deger": 10.2609211287081,
-    "aralik": [
-      6.53058727554151,
-      14.5078867529365
-    ],
+    "aralik": [6.53058727554151, 14.5078867529365],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_et": {
     "deger": 10.7401650168597,
-    "aralik": [
-      6.78516858720372,
-      15.1261963728871
-    ],
+    "aralik": [6.78516858720372, 15.1261963728871],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_icecek": {
     "deger": 12.740805404716,
-    "aralik": [
-      8.59417813379585,
-      17.2032259442185
-    ],
+    "aralik": [8.59417813379585, 17.2032259442185],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_meyve": {
     "deger": 52.5896389140767,
-    "aralik": [
-      46.1301200001473,
-      59.2489923063264
-    ],
+    "aralik": [46.1301200001473, 59.2489923063264],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_sebze": {
     "deger": 35.9551639380176,
-    "aralik": [
-      29.938247941842,
-      42.4376495535351
-    ],
+    "aralik": [29.938247941842, 42.4376495535351],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_sut": {
     "deger": 59.3073113470395,
-    "aralik": [
-      52.8961188414637,
-      65.409120920926
-    ],
+    "aralik": [52.8961188414637, 65.409120920926],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_tahil": {
     "deger": 67.5414009081227,
-    "aralik": [
-      61.4979129869849,
-      73.1605676330322
-    ],
+    "aralik": [61.4979129869849, 73.1605676330322],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_e1_tatli": {
     "deger": 31.3099229648316,
-    "aralik": [
-      25.4682428369741,
-      37.3174418520767
-    ],
+    "aralik": [25.4682428369741, 37.3174418520767],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_et": {
     "deger": 7.88690652039245,
-    "aralik": [
-      6.67876924792877,
-      9.10786456389893
-    ],
+    "aralik": [6.67876924792877, 9.10786456389893],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_icecek": {
     "deger": 13.8368337919224,
-    "aralik": [
-      12.2788188816678,
-      15.4288416040409
-    ],
+    "aralik": [12.2788188816678, 15.4288416040409],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_meyve": {
     "deger": 35.1997809269458,
-    "aralik": [
-      33.0211618157907,
-      37.2518237577004
-    ],
+    "aralik": [33.0211618157907, 37.2518237577004],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_sebze": {
     "deger": 26.7747032354077,
-    "aralik": [
-      24.783405673667,
-      28.9243738148683
-    ],
+    "aralik": [24.783405673667, 28.9243738148683],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_sut": {
     "deger": 49.9449094345836,
-    "aralik": [
-      47.6861070585927,
-      52.2787237808252
-    ],
+    "aralik": [47.6861070585927, 52.2787237808252],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_tahil": {
     "deger": 59.259850630153,
-    "aralik": [
-      56.9610239536256,
-      61.6030556056959
-    ],
+    "aralik": [56.9610239536256, 61.6030556056959],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_alti_tatli": {
     "deger": 24.1211090941379,
-    "aralik": [
-      22.2321494055181,
-      26.0418619611745
-    ],
+    "aralik": [22.2321494055181, 26.0418619611745],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households below the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_cocuk_payi_alti": {
     "deger": 39.0505211015595,
@@ -23555,363 +23465,255 @@
   },
   "p3_tabak_fark_atistirmalik": {
     "deger": -7.20275204428374,
-    "aralik": [
-      -9.30030237609544,
-      -5.14722810823669
-    ],
+    "aralik": [-9.30030237609544, -5.14722810823669],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_baklagil": {
     "deger": -1.20749372973371,
-    "aralik": [
-      -2.88682271536902,
-      0.541108436120608
-    ],
+    "aralik": [-2.88682271536902, 0.541108436120608],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_atistirmalik": {
     "deger": -9.90770337813196,
-    "aralik": [
-      -12.3285997795,
-      -7.54589028083719
-    ],
+    "aralik": [-12.3285997795, -7.54589028083719],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_baklagil": {
     "deger": -0.611895859990375,
-    "aralik": [
-      -2.54023125905717,
-      1.44314528386154
-    ],
+    "aralik": [-2.54023125905717, 1.44314528386154],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_et": {
     "deger": -4.71096321489222,
-    "aralik": [
-      -6.45379794172218,
-      -2.92842552403145
-    ],
+    "aralik": [-6.45379794172218, -2.92842552403145],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_icecek": {
     "deger": -5.68136811032667,
-    "aralik": [
-      -7.88597580367539,
-      -3.41788088585949
-    ],
+    "aralik": [-7.88597580367539, -3.41788088585949],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_meyve": {
     "deger": -21.6795798403757,
-    "aralik": [
-      -24.4388883156356,
-      -18.5975444672378
-    ],
+    "aralik": [-24.4388883156356, -18.5975444672378],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_sebze": {
     "deger": -8.04701338949525,
-    "aralik": [
-      -10.8519188174787,
-      -5.25854341818123
-    ],
+    "aralik": [-10.8519188174787, -5.25854341818123],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_sut": {
     "deger": -11.2864498213711,
-    "aralik": [
-      -14.3816888948635,
-      -7.96797109080845
-    ],
+    "aralik": [-14.3816888948635, -7.96797109080845],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_tahil": {
     "deger": -8.72524381555626,
-    "aralik": [
-      -11.7657000642979,
-      -5.49974751423116
-    ],
+    "aralik": [-11.7657000642979, -5.49974751423116],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e0_tatli": {
     "deger": -14.486644996154,
-    "aralik": [
-      -17.1370811606775,
-      -11.6471746884924
-    ],
+    "aralik": [-17.1370811606775, -11.6471746884924],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Lower-secondary or less; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_atistirmalik": {
     "deger": -5.06179722580406,
-    "aralik": [
-      -9.62828552813842,
-      0.00878831122323593
-    ],
+    "aralik": [-9.62828552813842, 0.00878831122323593],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_baklagil": {
     "deger": -1.79739684277357,
-    "aralik": [
-      -5.67270430797027,
-      2.45160247229023
-    ],
+    "aralik": [-5.67270430797027, 2.45160247229023],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_et": {
     "deger": -8.81226207484303,
-    "aralik": [
-      -12.9447423300873,
-      -4.20525002332792
-    ],
+    "aralik": [-12.9447423300873, -4.20525002332792],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_icecek": {
     "deger": 0.942270226051694,
-    "aralik": [
-      -3.4020240766279,
-      5.6194592630488
-    ],
+    "aralik": [-3.4020240766279, 5.6194592630488],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_meyve": {
     "deger": -13.8403043519374,
-    "aralik": [
-      -20.5197204141055,
-      -6.98862045300342
-    ],
+    "aralik": [-20.5197204141055, -6.98862045300342],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_sebze": {
     "deger": -4.78265781056258,
-    "aralik": [
-      -11.1749314205205,
-      2.08554207356478
-    ],
+    "aralik": [-11.1749314205205, 2.08554207356478],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_sut": {
     "deger": -6.4381968647632,
-    "aralik": [
-      -13.0806983203182,
-      0.13183287230582
-    ],
+    "aralik": [-13.0806983203182, 0.13183287230582],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_tahil": {
     "deger": 5.90540272009947,
-    "aralik": [
-      -0.338208684884025,
-      11.8265116511346
-    ],
+    "aralik": [-0.338208684884025, 11.8265116511346],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_e1_tatli": {
     "deger": -7.24633163912417,
-    "aralik": [
-      -13.2829894702854,
-      -0.715416355637462
-    ],
+    "aralik": [-13.2829894702854, -0.715416355637462],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52), maternal education Upper-secondary or higher; difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_et": {
     "deger": -7.87452067450297,
-    "aralik": [
-      -9.41146632094062,
-      -6.30836741885412
-    ],
+    "aralik": [-9.41146632094062, -6.30836741885412],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_icecek": {
     "deger": -2.04288543340587,
-    "aralik": [
-      -3.859771243894,
-      -0.18120480212506
-    ],
+    "aralik": [-3.859771243894, -0.18120480212506],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_meyve": {
     "deger": -25.1987307558535,
-    "aralik": [
-      -27.6311293870232,
-      -22.6851655395001
-    ],
+    "aralik": [-27.6311293870232, -22.6851655395001],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_sebze": {
     "deger": -10.3244621094814,
-    "aralik": [
-      -12.697903977861,
-      -7.86678601719137
-    ],
+    "aralik": [-12.697903977861, -7.86678601719137],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_sut": {
     "deger": -12.8797788875953,
-    "aralik": [
-      -15.5164416594296,
-      -10.1980428235121
-    ],
+    "aralik": [-15.5164416594296, -10.1980428235121],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_tahil": {
     "deger": -5.1701657332742,
-    "aralik": [
-      -7.79915043538541,
-      -2.50252107774671
-    ],
+    "aralik": [-7.79915043538541, -2.50252107774671],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_fark_tatli": {
     "deger": -14.0215124528715,
-    "aralik": [
-      -16.2967768057829,
-      -11.6940053139312
-    ],
+    "aralik": [-16.2967768057829, -11.6940053139312],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Below minus at or above the benchmark (T52); difference in weighted % with caregiver-reported daily consumption (percentage points); 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_atistirmalik": {
     "deger": 21.3764924821649,
-    "aralik": [
-      20.4009094770269,
-      22.4146083258746
-    ],
+    "aralik": [20.4009094770269, 22.4146083258746],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_baklagil": {
     "deger": 10.9335326439178,
-    "aralik": [
-      10.1757281634681,
-      11.7214525581269
-    ],
+    "aralik": [10.1757281634681, 11.7214525581269],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_et": {
     "deger": 12.686385837252,
-    "aralik": [
-      11.9388369450256,
-      13.5023141752134
-    ],
+    "aralik": [11.9388369450256, 13.5023141752134],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_icecek": {
     "deger": 15.0819618180755,
-    "aralik": [
-      14.2439589950431,
-      15.958378099379
-    ],
+    "aralik": [14.2439589950431, 15.958378099379],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_meyve": {
     "deger": 50.5582760116596,
-    "aralik": [
-      49.3478038878308,
-      51.7877222047844
-    ],
+    "aralik": [49.3478038878308, 51.7877222047844],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_sebze": {
     "deger": 33.0674090902035,
-    "aralik": [
-      31.9513292804326,
-      34.2558915273065
-    ],
+    "aralik": [31.9513292804326, 34.2558915273065],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_sut": {
     "deger": 57.7950675498443,
-    "aralik": [
-      56.6496774267147,
-      59.0303593597372
-    ],
+    "aralik": [56.6496774267147, 59.0303593597372],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_tahil": {
     "deger": 62.4110397027694,
-    "aralik": [
-      61.2356881281065,
-      63.6631102752557
-    ],
+    "aralik": [61.2356881281065, 63.6631102752557],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_hepsi_tatli": {
     "deger": 32.6671478678431,
-    "aralik": [
-      31.5946239337636,
-      33.7876787910866
-    ],
+    "aralik": [31.5946239337636, 33.7876787910866],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "All children; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_n_alti": {
     "deger": 5294,
@@ -23950,273 +23752,192 @@
   },
   "p3_tabak_ustu_atistirmalik": {
     "deger": 24.1892046891109,
-    "aralik": [
-      23.0266535666894,
-      25.3846601792497
-    ],
+    "aralik": [23.0266535666894, 25.3846601792497],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_baklagil": {
     "deger": 11.4050652376475,
-    "aralik": [
-      10.5067730081754,
-      12.2630506328604
-    ],
+    "aralik": [10.5067730081754, 12.2630506328604],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_atistirmalik": {
     "deger": 27.0007320587178,
-    "aralik": [
-      25.331663659769,
-      28.7068749359942
-    ],
+    "aralik": [25.331663659769, 28.7068749359942],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_baklagil": {
     "deger": 10.8020035235006,
-    "aralik": [
-      9.57089500787244,
-      12.0499001264372
-    ],
+    "aralik": [9.57089500787244, 12.0499001264372],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_et": {
     "deger": 12.2616991758783,
-    "aralik": [
-      10.9927112988076,
-      13.6395198343644
-    ],
+    "aralik": [10.9927112988076, 13.6395198343644],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_icecek": {
     "deger": 19.64733582983,
-    "aralik": [
-      18.1438301688238,
-      21.2505361597922
-    ],
+    "aralik": [18.1438301688238, 21.2505361597922],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_meyve": {
     "deger": 54.8304898729495,
-    "aralik": [
-      52.947633462563,
-      56.6543521056196
-    ],
+    "aralik": [52.947633462563, 56.6543521056196],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_sebze": {
     "deger": 33.7400758924471,
-    "aralik": [
-      31.849480180315,
-      35.5413134806381
-    ],
+    "aralik": [31.849480180315, 35.5413134806381],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_sut": {
     "deger": 60.1282822328969,
-    "aralik": [
-      58.2064856459042,
-      62.0109817383849
-    ],
+    "aralik": [58.2064856459042, 62.0109817383849],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_tahil": {
     "deger": 67.0093632271239,
-    "aralik": [
-      65.2562650450174,
-      68.8006494066826
-    ],
+    "aralik": [65.2562650450174, 68.8006494066826],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e0_tatli": {
     "deger": 37.7607689386236,
-    "aralik": [
-      35.8906222296321,
-      39.5888150754289
-    ],
+    "aralik": [35.8906222296321, 39.5888150754289],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Lower-secondary or less; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_atistirmalik": {
     "deger": 21.1436823199057,
-    "aralik": [
-      19.6376039471975,
-      22.7384260122016
-    ],
+    "aralik": [19.6376039471975, 22.7384260122016],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_baklagil": {
     "deger": 12.0583179714817,
-    "aralik": [
-      10.7238422586417,
-      13.3552903412309
-    ],
+    "aralik": [10.7238422586417, 13.3552903412309],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_et": {
     "deger": 19.5524270917028,
-    "aralik": [
-      18.0501846643847,
-      21.137388223546
-    ],
+    "aralik": [18.0501846643847, 21.137388223546],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_icecek": {
     "deger": 11.7985351786643,
-    "aralik": [
-      10.5893697748164,
-      13.0481348510047
-    ],
+    "aralik": [10.5893697748164, 13.0481348510047],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_meyve": {
     "deger": 66.4299432660141,
-    "aralik": [
-      64.6719030147656,
-      68.1762636118947
-    ],
+    "aralik": [64.6719030147656, 68.1762636118947],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_sebze": {
     "deger": 40.7378217485802,
-    "aralik": [
-      38.8586732536626,
-      42.5061513296751
-    ],
+    "aralik": [38.8586732536626, 42.5061513296751],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_sut": {
     "deger": 65.7455082118027,
-    "aralik": [
-      63.9560385772814,
-      67.5302456421792
-    ],
+    "aralik": [63.9560385772814, 67.5302456421792],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_tahil": {
     "deger": 61.6359981880232,
-    "aralik": [
-      59.7251478170135,
-      63.5666288341212
-    ],
+    "aralik": [59.7251478170135, 63.5666288341212],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_e1_tatli": {
     "deger": 38.5562546039558,
-    "aralik": [
-      36.810929657289,
-      40.356640790268
-    ],
+    "aralik": [36.810929657289, 40.356640790268],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52), maternal education Upper-secondary or higher; weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_et": {
     "deger": 15.7614271948954,
-    "aralik": [
-      14.7789672332077,
-      16.7999552736745
-    ],
+    "aralik": [14.7789672332077, 16.7999552736745],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_icecek": {
     "deger": 15.8797192253283,
-    "aralik": [
-      14.8864482559176,
-      16.9235325042185
-    ],
+    "aralik": [14.8864482559176, 16.9235325042185],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_meyve": {
     "deger": 60.3985116827994,
-    "aralik": [
-      59.143504482281,
-      61.714085874441
-    ],
+    "aralik": [59.143504482281, 61.714085874441],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_sebze": {
     "deger": 37.099165344889,
-    "aralik": [
-      35.7568672981535,
-      38.3867203882946
-    ],
+    "aralik": [35.7568672981535, 38.3867203882946],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_sut": {
     "deger": 62.8246883221789,
-    "aralik": [
-      61.5014691554072,
-      64.1321052023337
-    ],
+    "aralik": [61.5014691554072, 64.1321052023337],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_tahil": {
     "deger": 64.4300163634272,
-    "aralik": [
-      63.1298560759187,
-      65.6753257440746
-    ],
+    "aralik": [63.1298560759187, 65.6753257440746],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_tabak_ustu_tatli": {
     "deger": 38.1426215470095,
-    "aralik": [
-      36.7960998403072,
-      39.4895853251164
-    ],
+    "aralik": [36.7960998403072, 39.4895853251164],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2,000 household-cluster replicates)"
+    "aciklama": "Children in households at or above the benchmark (T52); weighted % with caregiver-reported daily consumption; 95% bootstrap confidence interval (percentile, 2000 household-cluster replicates)"
   },
   "p3_Tg": {
     "deger": 43.38973806
@@ -24326,42 +24047,42 @@
     "aralik": [1.19417801990278, 1.23447714959513],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish less than several times a week or fruit not daily; income rule, bottom 40%; share reached / share selected (ratio); 2000 household-cluster bootstrap replicates, 95% percentile CI"
+    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish once a week or less or fruit less than daily; income rule, bottom 40%; share reached / share selected (ratio); 2000 household-cluster bootstrap replicates, 95% percentile CI"
   },
   "p4_birlesik_gelir_alt40_secilen": {
     "deger": 39.9196761175375,
     "aralik": [38.5339667523405, 41.2847055463257],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish less than several times a week or fruit not daily; income rule, bottom 40%; selected (%); 2000 household-cluster bootstrap replicates, 95% percentile CI"
+    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish once a week or less or fruit less than daily; income rule, bottom 40%; selected (%); 2000 household-cluster bootstrap replicates, 95% percentile CI"
   },
   "p4_birlesik_gelir_alt40_sizinti": {
     "deger": 18.9615488599126,
     "aralik": [17.2562876577907, 20.6647487959337],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish less than several times a week or fruit not daily; income rule, bottom 40%; leakage (%): share of selected children with neither outcome; 2000 household-cluster bootstrap replicates, 95% percentile CI"
+    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish once a week or less or fruit less than daily; income rule, bottom 40%; leakage (%): share of selected children with neither outcome; 2000 household-cluster bootstrap replicates, 95% percentile CI"
   },
   "p4_birlesik_gelir_alt40_ulasilamayan": {
     "deger": 51.5221670784665,
     "aralik": [49.8894148784525, 53.1390661815216],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish less than several times a week or fruit not daily; income rule, bottom 40%; not reached (%): 100 minus share reached; 2000 household-cluster bootstrap replicates, 95% percentile CI"
+    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish once a week or less or fruit less than daily; income rule, bottom 40%; not reached (%): 100 minus share reached; 2000 household-cluster bootstrap replicates, 95% percentile CI"
   },
   "p4_birlesik_gelir_alt40_ulasilan": {
     "deger": 48.4778329215335,
     "aralik": [46.8609338184785, 50.1105851215475],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish less than several times a week or fruit not daily; income rule, bottom 40%; share reached (%): weighted share of children with either outcome who are in the bottom 40% by income; 2000 household-cluster bootstrap replicates, 95% percentile CI"
+    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish once a week or less or fruit less than daily; income rule, bottom 40%; share reached (%): weighted share of children with either outcome who are in the bottom 40% by income; 2000 household-cluster bootstrap replicates, 95% percentile CI"
   },
   "p4_birlesik_gelir_alt40_yayginlik": {
     "deger": 66.7321232740623,
     "aralik": [65.6181581662106, 67.8329957520184],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
-    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish less than several times a week or fruit not daily; income rule, bottom 40%; weighted prevalence of either outcome (%); 2000 household-cluster bootstrap replicates, 95% percentile CI"
+    "aciklama": "hedefleme_birlesik.csv (post hoc): either outcome, meat, poultry or fish once a week or less or fruit less than daily; income rule, bottom 40%; weighted prevalence of either outcome (%); 2000 household-cluster bootstrap replicates, 95% percentile CI"
   },
   "p4_birlesik_n_secilen": {
     "deger": 5464,
@@ -31471,10 +31192,7 @@
   },
   "p4_s2_et_degisen_lambda1": {
     "deger": 1.79090274253413,
-    "aralik": [
-      0.478114756082389,
-      3.19217418524422
-    ],
+    "aralik": [0.478114756082389, 3.19217418524422],
     "aralik_turu": "bootstrap",
     "agirlikli": true,
     "aciklama": "Geliri değişen çocuklarda λ = 1 altında her gün et-tavuk-balık değişimi (yüzde puan)"
@@ -34286,6 +34004,783 @@
     "deger": -0.0949404276919246,
     "agirlikli": false,
     "aciklama": "mean change in income percentile among children whose rank changes (unweighted)"
+  },
+  "r2_desen_dislanan_n": {
+    "deger": 0,
+    "agirlikli": false,
+    "aciklama": "analyzed children excluded from Table S17 because an answer to one of the five items was missing (unweighted)"
+  },
+  "r2_desen_mv_ve_tum_hicbiri_fark": {
+    "deger": -29.7536247486071,
+    "aralik": [-33.585686556247, -25.9219677379921],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_ve_tum_hicbiri_q1": {
+    "deger": 64.9196403228975,
+    "aralik": [61.7823553917907, 68.1592612509546],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_hicbiri_q2": {
+    "deger": 57.2034405069102,
+    "aralik": [54.3918696365628, 59.9448278904921],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_hicbiri_q3": {
+    "deger": 45.1754093513882,
+    "aralik": [42.6778861866115, 47.5972015416947],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_hicbiri_q4": {
+    "deger": 38.534017889918,
+    "aralik": [36.1200425488943, 40.8707234835048],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_hicbiri_q5": {
+    "deger": 35.1660155742904,
+    "aralik": [33.1021160965412, 37.3058588206153],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_ikisi_fark": {
+    "deger": 8.44905184308674,
+    "aralik": [5.74417652670656, 11.041786127254],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_ve_tum_ikisi_q1": {
+    "deger": 9.71002891951166,
+    "aralik": [7.75863983840305, 11.7959530234259],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_ikisi_q2": {
+    "deger": 11.4812331884707,
+    "aralik": [9.68267038005472, 13.2970806727119],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_ikisi_q3": {
+    "deger": 13.8114708104215,
+    "aralik": [12.0012875740909, 15.5547514497259],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_ikisi_q4": {
+    "deger": 15.3464988492043,
+    "aralik": [13.7048684220312, 17.0757999596727],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_ikisi_q5": {
+    "deger": 18.1590807625984,
+    "aralik": [16.3923578768932, 19.9458961873403],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_n_q1": {
+    "deger": 2584,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 1 (unweighted)"
+  },
+  "r2_desen_mv_ve_tum_n_q2": {
+    "deger": 2880,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 2 (unweighted)"
+  },
+  "r2_desen_mv_ve_tum_n_q3": {
+    "deger": 2953,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 3 (unweighted)"
+  },
+  "r2_desen_mv_ve_tum_n_q4": {
+    "deger": 2888,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 4 (unweighted)"
+  },
+  "r2_desen_mv_ve_tum_n_q5": {
+    "deger": 3042,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 5 (unweighted)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_keyfi_fark": {
+    "deger": 12.1717739979372,
+    "aralik": [9.17176254840893, 15.09090706795],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_keyfi_q1": {
+    "deger": 14.970370120499,
+    "aralik": [12.6883756142841, 17.2090618225444],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_keyfi_q2": {
+    "deger": 20.3631750669379,
+    "aralik": [18.1835170439914, 22.4456842851961],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_keyfi_q3": {
+    "deger": 26.5094009365844,
+    "aralik": [24.4725861779895, 28.644690971372],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_keyfi_q4": {
+    "deger": 29.3229866784607,
+    "aralik": [27.2434293154907, 31.4307321771414],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_keyfi_q5": {
+    "deger": 27.1421441184362,
+    "aralik": [25.151192927629, 28.9710175740021],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_mv_fark": {
+    "deger": 9.13279890758307,
+    "aralik": [6.38473051590164, 11.6332560679799],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_mv_q1": {
+    "deger": 10.3999606370919,
+    "aralik": [8.45139841935011, 12.5834724951701],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_mv_q2": {
+    "deger": 10.9521512376812,
+    "aralik": [9.23825461498863, 12.7168654614556],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_mv_q3": {
+    "deger": 14.5037189016058,
+    "aralik": [12.8966171320799, 16.2637152212443],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_mv_q4": {
+    "deger": 16.7964965824169,
+    "aralik": [14.976343749577, 18.6368236262216],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_ve_tum_yalniz_mv_q5": {
+    "deger": 19.532759544675,
+    "aralik": [17.9086635284165, 21.1645927492941],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit and vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_hicbiri_fark": {
+    "deger": -47.675613731662,
+    "aralik": [-57.6682914315127, -37.6147588423168],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; neither criterion nor any discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_ay7_23_hicbiri_q1": {
+    "deger": 64.5306529317588,
+    "aralik": [55.7440833340756, 73.0364532970082],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; neither criterion nor any discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_hicbiri_q2": {
+    "deger": 48.0660232251077,
+    "aralik": [39.4433319062021, 56.4772910661584],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; neither criterion nor any discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_hicbiri_q3": {
+    "deger": 43.0297057966604,
+    "aralik": [36.4734671567678, 49.8912759033565],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; neither criterion nor any discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_hicbiri_q4": {
+    "deger": 31.6516767314246,
+    "aralik": [24.2233756432857, 39.1015656500116],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; neither criterion nor any discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_hicbiri_q5": {
+    "deger": 16.8550392000968,
+    "aralik": [12.1653184379369, 21.9195449241044],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; neither criterion nor any discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_ikisi_fark": {
+    "deger": 0.619696541915665,
+    "aralik": [-5.69205122814333, 6.29629617220763],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met and at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_ay7_23_ikisi_q1": {
+    "deger": 8.47691495507163,
+    "aralik": [4.0927816206541, 13.6400502119662],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met and at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_ikisi_q2": {
+    "deger": 7.5193778217028,
+    "aralik": [3.37118976284088, 12.3664800861171],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met and at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_ikisi_q3": {
+    "deger": 8.54516907967303,
+    "aralik": [5.06189228086948, 12.3611992828876],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met and at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_ikisi_q4": {
+    "deger": 8.99866913296304,
+    "aralik": [4.96845720290073, 13.6760290706916],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met and at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_ikisi_q5": {
+    "deger": 9.0966114969873,
+    "aralik": [5.42453425145122, 12.8464181850784],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met and at least one discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_n_q1": {
+    "deger": 149,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 7-23 months, not standardized; children in income quintile 1 (unweighted)"
+  },
+  "r2_desen_mv_veya_ay7_23_n_q2": {
+    "deger": 163,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 7-23 months, not standardized; children in income quintile 2 (unweighted)"
+  },
+  "r2_desen_mv_veya_ay7_23_n_q3": {
+    "deger": 236,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 7-23 months, not standardized; children in income quintile 3 (unweighted)"
+  },
+  "r2_desen_mv_veya_ay7_23_n_q4": {
+    "deger": 170,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 7-23 months, not standardized; children in income quintile 4 (unweighted)"
+  },
+  "r2_desen_mv_veya_ay7_23_n_q5": {
+    "deger": 249,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 7-23 months, not standardized; children in income quintile 5 (unweighted)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_keyfi_fark": {
+    "deger": -6.61753141455988,
+    "aralik": [-11.1914031509464, -2.82894967460084],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion not met, at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_keyfi_q1": {
+    "deger": 6.61753141455988,
+    "aralik": [2.82894967460084, 11.1914031509464],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion not met, at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_keyfi_q2": {
+    "deger": 2.100012964595,
+    "aralik": [0, 5.25906183627862],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion not met, at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_keyfi_q3": {
+    "deger": 4.86332154224165,
+    "aralik": [2.26398357205329, 7.8615833086932],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion not met, at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_keyfi_q4": {
+    "deger": 2.62296597201987,
+    "aralik": [0.518614757042663, 5.6262573968448],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion not met, at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_keyfi_q5": {
+    "deger": 0,
+    "aralik": [0, 0],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion not met, at least one discretionary food daily; income quintile 5, weighted share (%); the share is zero, so the interval is not informative"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_mv_fark": {
+    "deger": 53.6734486043062,
+    "aralik": [44.448970031571, 63.1058063102583],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met, no discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_mv_q1": {
+    "deger": 20.3749006986097,
+    "aralik": [13.326986791751, 27.5424045578571],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met, no discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_mv_q2": {
+    "deger": 42.3145859885945,
+    "aralik": [34.3757823551271, 51.1085015760032],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met, no discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_mv_q3": {
+    "deger": 43.561803581425,
+    "aralik": [36.7617860333703, 50.1834592906455],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met, no discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_mv_q4": {
+    "deger": 56.7266881635925,
+    "aralik": [48.877395261524, 64.760392259889],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met, no discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_ay7_23_yalniz_mv_q5": {
+    "deger": 74.0483493029158,
+    "aralik": [68.21681812719, 79.6914383082466],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 7-23 months, not standardized; criterion met, no discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_hicbiri_fark": {
+    "deger": -35.2765012094012,
+    "aralik": [-39.0919292025278, -31.4754909537945],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_tum_hicbiri_q1": {
+    "deger": 53.4015539729496,
+    "aralik": [49.9889132207303, 56.9473869816751],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_hicbiri_q2": {
+    "deger": 44.3083932566091,
+    "aralik": [41.291009939674, 47.1097295625653],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_hicbiri_q3": {
+    "deger": 28.6640821344786,
+    "aralik": [26.4207903479439, 30.9117352291918],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_hicbiri_q4": {
+    "deger": 22.2427459658315,
+    "aralik": [20.2457720015463, 24.2807839230662],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_hicbiri_q5": {
+    "deger": 18.1250527635484,
+    "aralik": [16.4546692679607, 19.9283977926148],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; neither criterion nor any discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_ikisi_fark": {
+    "deger": 19.3282904186419,
+    "aralik": [15.9575152854314, 22.3460623203367],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_tum_ikisi_q1": {
+    "deger": 14.8539454952975,
+    "aralik": [12.5705590218321, 17.3245982053881],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_ikisi_q2": {
+    "deger": 20.8048558996059,
+    "aralik": [18.5134423220335, 23.1413858364636],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_ikisi_q3": {
+    "deger": 27.2883204110487,
+    "aralik": [25.0258317852176, 29.5289247497548],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_ikisi_q4": {
+    "deger": 32.5968967978538,
+    "aralik": [30.4338392689073, 34.8921521659016],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_ikisi_q5": {
+    "deger": 34.1822359139394,
+    "aralik": [32.0446207045462, 36.2779440562114],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met and at least one discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_n_q1": {
+    "deger": 2584,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 1 (unweighted)"
+  },
+  "r2_desen_mv_veya_tum_n_q2": {
+    "deger": 2880,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 2 (unweighted)"
+  },
+  "r2_desen_mv_veya_tum_n_q3": {
+    "deger": 2953,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 3 (unweighted)"
+  },
+  "r2_desen_mv_veya_tum_n_q4": {
+    "deger": 2888,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 4 (unweighted)"
+  },
+  "r2_desen_mv_veya_tum_n_q5": {
+    "deger": 3042,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): all ages, age-standardized; children in income quintile 5 (unweighted)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_keyfi_fark": {
+    "deger": 1.29253542238208,
+    "aralik": [-1.00336290793767, 3.64094660897379],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_keyfi_q1": {
+    "deger": 9.82645354471313,
+    "aralik": [7.98833981836246, 11.687144914231],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_keyfi_q2": {
+    "deger": 11.0395523558027,
+    "aralik": [9.53646656821914, 12.5905123396839],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_keyfi_q3": {
+    "deger": 13.0325513359572,
+    "aralik": [11.5198264818323, 14.653364396382],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_keyfi_q4": {
+    "deger": 12.0725887298113,
+    "aralik": [10.6083620673855, 13.5441683264597],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_keyfi_q5": {
+    "deger": 11.1189889670952,
+    "aralik": [9.75254051264248, 12.5440411194909],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion not met, at least one discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_mv_fark": {
+    "deger": 14.6556753683772,
+    "aralik": [11.2204623531693, 17.9961389272965],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_mv_q1": {
+    "deger": 21.9180469870398,
+    "aralik": [19.1898786544931, 24.7941393260022],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_mv_q2": {
+    "deger": 23.8471984879823,
+    "aralik": [21.6218039700121, 26.208254371761],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_mv_q3": {
+    "deger": 31.0150461185155,
+    "aralik": [28.8224833350792, 33.2354832307974],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_mv_q4": {
+    "deger": 33.0877685065034,
+    "aralik": [30.7765259493172, 35.310117752636],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_tum_yalniz_mv_q5": {
+    "deger": 36.573722355417,
+    "aralik": [34.5806118755694, 38.6820139511096],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; all ages, age-standardized; criterion met, no discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_hicbiri_fark": {
+    "deger": -34.3521621403481,
+    "aralik": [-38.3007538305779, -30.4174665399999],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; neither criterion nor any discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_yil2_17_hicbiri_q1": {
+    "deger": 52.5718929022467,
+    "aralik": [48.9925254610275, 56.1352024728107],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; neither criterion nor any discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_hicbiri_q2": {
+    "deger": 44.0282664184429,
+    "aralik": [41.0326897920631, 46.9421102870365],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; neither criterion nor any discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_hicbiri_q3": {
+    "deger": 27.5931420023983,
+    "aralik": [25.3448009849468, 29.8386260414914],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; neither criterion nor any discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_hicbiri_q4": {
+    "deger": 21.5413213849158,
+    "aralik": [19.4935845698323, 23.6317073475004],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; neither criterion nor any discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_hicbiri_q5": {
+    "deger": 18.2197307618986,
+    "aralik": [16.4803331722001, 20.0500660730805],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; neither criterion nor any discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_ikisi_fark": {
+    "deger": 20.7229938069899,
+    "aralik": [17.1707420781822, 23.9102459196138],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met and at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_yil2_17_ikisi_q1": {
+    "deger": 15.3293455259282,
+    "aralik": [12.9023583771484, 17.9526540250821],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met and at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_ikisi_q2": {
+    "deger": 21.7952724650179,
+    "aralik": [19.4259047942603, 24.2354242471502],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met and at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_ikisi_q3": {
+    "deger": 28.685600016477,
+    "aralik": [26.2620672084625, 31.1140236627919],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met and at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_ikisi_q4": {
+    "deger": 34.3561165607124,
+    "aralik": [32.0027886327024, 36.7948243919966],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met and at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_ikisi_q5": {
+    "deger": 36.0523393329181,
+    "aralik": [33.8093461388923, 38.3232898886666],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met and at least one discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_n_q1": {
+    "deger": 2435,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 2-17 years, age-standardized; children in income quintile 1 (unweighted)"
+  },
+  "r2_desen_mv_veya_yil2_17_n_q2": {
+    "deger": 2717,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 2-17 years, age-standardized; children in income quintile 2 (unweighted)"
+  },
+  "r2_desen_mv_veya_yil2_17_n_q3": {
+    "deger": 2717,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 2-17 years, age-standardized; children in income quintile 3 (unweighted)"
+  },
+  "r2_desen_mv_veya_yil2_17_n_q4": {
+    "deger": 2718,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 2-17 years, age-standardized; children in income quintile 4 (unweighted)"
+  },
+  "r2_desen_mv_veya_yil2_17_n_q5": {
+    "deger": 2793,
+    "agirlikli": false,
+    "aciklama": "TableS17_desenler.csv (post hoc): 2-17 years, age-standardized; children in income quintile 5 (unweighted)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_keyfi_fark": {
+    "deger": 1.88222148282229,
+    "aralik": [-0.489630065002289, 4.310140638811],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion not met, at least one discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_keyfi_q1": {
+    "deger": 10.0656748671364,
+    "aralik": [8.10645674595541, 11.9743562967085],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion not met, at least one discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_keyfi_q2": {
+    "deger": 11.705984368884,
+    "aralik": [10.0552460603983, 13.3369531096683],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion not met, at least one discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_keyfi_q3": {
+    "deger": 13.6415576861171,
+    "aralik": [12.0278177230541, 15.3395208167479],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion not met, at least one discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_keyfi_q4": {
+    "deger": 12.7770468502742,
+    "aralik": [11.1722676979199, 14.3840951195135],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion not met, at least one discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_keyfi_q5": {
+    "deger": 11.9478963499587,
+    "aralik": [10.4842131833949, 13.4884694117799],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion not met, at least one discretionary food daily; income quintile 5, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_mv_fark": {
+    "deger": 11.7469468505358,
+    "aralik": [8.27013663571833, 15.15507091931],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met, no discretionary food daily; Q5 minus Q1 (percentage points)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_mv_q1": {
+    "deger": 22.0330867046889,
+    "aralik": [19.294274467092, 25.0253453712058],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met, no discretionary food daily; income quintile 1, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_mv_q2": {
+    "deger": 22.4704767476551,
+    "aralik": [20.224520133462, 24.760514466054],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met, no discretionary food daily; income quintile 2, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_mv_q3": {
+    "deger": 30.0797002950076,
+    "aralik": [27.7525599900189, 32.4025628825737],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met, no discretionary food daily; income quintile 3, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_mv_q4": {
+    "deger": 31.3255152040976,
+    "aralik": [28.8780336611824, 33.6513173281532],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met, no discretionary food daily; income quintile 4, weighted share (%)"
+  },
+  "r2_desen_mv_veya_yil2_17_yalniz_mv_q5": {
+    "deger": 33.7800335552247,
+    "aralik": [31.731467473853, 35.8830626835799],
+    "aralik_turu": "bootstrap",
+    "agirlikli": true,
+    "aciklama": "TableS17_desenler.csv (post hoc): fruit or vegetables daily; 2-17 years, age-standardized; criterion met, no discretionary food daily; income quintile 5, weighted share (%)"
   },
   "s2_ondalik_degisen_pay": {
     "deger": 94.9192736733966,
