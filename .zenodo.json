@@ -1,11 +1,12 @@
 {
   "title": "Household income, maternal education and food-group consumption among children in Türkiye: analysis code and aggregated outputs",
   "description": "<p>Analysis code (R and Python) and aggregated outputs (tables, figures and machine-readable results) for a secondary analysis of the Türkiye Child Survey 2022 of the Turkish Statistical Institute (TurkStat). The study estimates income gradients in caregiver-reported daily consumption of nine food groups among children, examines how the gradients differ by maternal education and age, and asks how well household income identifies individual children with infrequent consumption.</p><p>The archive contains no microdata and no row-level data. The microdata are not publicly available because of the confidentiality provisions of Statistical Law No. 5429; researchers may apply for access through TurkStat's official microdata procedures.</p><p>Code is released under the MIT License. Tables, figures and other outputs are released under CC BY 4.0.</p>",
+  "version": "1.1.0",
   "upload_type": "software",
   "creators": [
     {
       "name": "Yılmaz, Salim",
-      "affiliation": "Acıbadem Mehmet Ali Aydınlar University, Istanbul, Türkiye"
+      "affiliation": "Acibadem Mehmet Ali Aydinlar University, Istanbul, Türkiye"
     },
     {
       "name": "Günal, Ahmet Murat",

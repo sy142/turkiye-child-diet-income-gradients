@@ -8,7 +8,7 @@ This repository contains no microdata and no row-level data.
 
 ## Authors
 
-- Salim Yılmaz, Acıbadem Mehmet Ali Aydınlar University, Istanbul, Türkiye
+- Salim Yılmaz, Acibadem Mehmet Ali Aydinlar University, Istanbul, Türkiye
 - Ahmet Murat Günal, Haliç University, Istanbul, Türkiye
 
 ## Data
@@ -42,15 +42,15 @@ Codes/
   renv.lock           R package versions
   temiz_kosu.sh       full clean rerun: archives caches, runs every stage, compares numbers
 Results/
-  Table1.csv, Table1.docx
-  Supplementary/TableS1 ... TableS16 (csv and docx)
+  Table1, Table2 (csv and docx)
+  Supplementary/TableS1 ... TableS17 (csv and docx)
   Supplementary/ek_veri_yayin/   supplementary data files; index.csv describes each file
   tablolar_tumu.xlsx  all tables in one workbook
   sayilar.json        every reported number, machine readable
   sessionInfo.txt, python_ortam.txt, paket_atiflari.txt   software environment and package citations
 Figures/
-  Figure1 ... Figure5 (png at 600 dpi, pdf)
-  Supplementary/FigureS1, FigureS2 (png, pdf)
+  Figure1 ... Figure4 (png at 600 dpi, pdf)
+  Supplementary/FigureS1 ... FigureS4 (png, pdf)
   figur_altyazilari.md   figure captions
 ```
 
@@ -61,7 +61,7 @@ Figures/
 3. From the repository root, run `Rscript Codes/analiz.R`. The script reads the microdata, builds the variables, fits every model and writes the tables and `Results/sayilar.json`. Derived data and caches are written to `R_Data ve Python Data/`, which is created on the first run and is not part of this repository.
 4. Run `python Codes/figurler.py` (Python 3.13, Matplotlib 3.10) to draw the figures from the aggregated figure data written in step 3.
 
-The full run is long: it includes a household-cluster bootstrap with 2,000 replicates, Bayesian multilevel models and a simulation. Intermediate results are cached, so completed heavy stages are not repeated when the script is run again. `Codes/temiz_kosu.sh` repeats the whole analysis from an empty cache.
+The full run is long: it includes a household-cluster bootstrap with 2000 replicates, Bayesian multilevel models and a simulation. Intermediate results are cached, so completed heavy stages are not repeated when the script is run again. `Codes/temiz_kosu.sh` repeats the whole analysis from an empty cache.
 
 Random seeds are fixed in the code.
 
@@ -77,7 +77,7 @@ Each key in `Results/sayilar.json` holds one reported quantity:
 | `agirlikli` | `true` if the quantity uses the survey weights |
 | `aciklama` | description, source file and units |
 
-Key prefixes follow the stages of the analysis: `orn` sample, `p1` to `p4` main analyses, `duy` sensitivity analyses, `kapi` data checks.
+Key prefixes follow the stages of the analysis: `orn` sample, `p1` to `p4` main analyses, `duy` sensitivity analyses, `kapi` data checks, `r2_desen` daily consumption patterns of fruit or vegetables and discretionary foods (Table S17).
 
 ## Names used in the code
 
@@ -99,10 +99,21 @@ File, variable and key names are in Turkish.
 | figurler | figures | hane | household |
 | ortam | environment | cocuk | child |
 | tabaka | stratum | temiz kosu | clean run |
+| desen | pattern | keyfi | discretionary |
 
-## Release notes
+## Release notes, v1.1.0
 
-The code is the code that produced the archived outputs. Three changes that do not affect any computation were made for this release: the prefix of the optional environment variables is `TCA2022_`, the script checks for `README.md` to confirm that it is run from the repository root, and the microdata are read from `data_raw/`.
+- Labels are uniform in all tables and figures: `once a week or less`, `less than daily`, `7–23 months` and `assistance in the previous 12 months`.
+- New Table 2 summarizes the five hypotheses, their primary tests and their outcomes (`Codes/adimlar/10d_tablo2.R`).
+- New Table S17 reports daily consumption patterns of fruit or vegetables and discretionary foods by income quintile (`Codes/adimlar/06b_desen.R`). This analysis is post hoc.
+- Panel C of Table S1 shows children younger than 7 months in a separate column.
+- Figures are renumbered: the former Figure 3a is Figure S1, the former Figure 5 is Figure S2, and the former Figures S1 and S2 are Figures S3 and S4. Figure 3 has two panels.
+- Table 2 shows confidence intervals for the H2 percentiles; Table S17 shows the count for a cell with a share of zero.
+- No estimate published in v1.0.0 changed.
+
+## Release notes, v1.0.0
+
+The code is the code that produced the archived outputs. Three changes that do not affect any computation were made for the public release: the prefix of the optional environment variables is `TCA2022_`, the script checks for `README.md` to confirm that it is run from the repository root, and the microdata are read from `data_raw/`.
 
 ## Disclosure control
 
