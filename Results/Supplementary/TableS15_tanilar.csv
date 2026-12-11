@@ -1,18 +1,18 @@
 Food group,"Linear vs spline, Wald p","Max calibration error, pp","MAIHDA vs direct weighted, MAD (pp)","MAIHDA vs unweighted observed, MAD (pp)",Max R̂,Divergent transitions,"Min bulk / tail ESS, fixed effects and SDs","Min bulk / tail ESS, stratum effects"
 A. Diagnostics by food group,"","","","","","","",""
 Animal-source foods,"","","","","","","",""
-"Meat, poultry or fish",0.040,1.24,1.27,1.20,1.006,0,"889 / 1,664","806 / 1,288"
-"Dairy (cheese, yogurt)",0.029,2.38,2.50,2.02,1.010,0,"538 / 1,295","871 / 1,304"
+"Meat, poultry or fish",0.040,1.24,1.27,1.20,1.006,0,889 / 1664,806 / 1288
+"Dairy (cheese, yogurt)",0.029,2.38,2.50,2.02,1.010,0,538 / 1295,871 / 1304
 Nutrient-dense plant foods,"","","","","","","",""
-Fruit,0.251,3.56,1.60,1.72,1.008,0,"752 / 1,113","1,636 / 1,249"
-Vegetables,0.337,1.50,2.35,2.24,1.010,0,"915 / 1,388","998 / 1,662"
-"Legumes (beans, chickpeas, lentils)",0.634,1.73,1.45,1.74,1.004,0,"1,207 / 1,617","2,178 / 3,374"
+Fruit,0.251,3.56,1.60,1.72,1.008,0,752 / 1113,1636 / 1249
+Vegetables,0.337,1.50,2.35,2.24,1.010,0,915 / 1388,998 / 1662
+"Legumes (beans, chickpeas, lentils)",0.634,1.73,1.45,1.74,1.004,0,1207 / 1617,2178 / 3374
 Grain staples,"","","","","","","",""
-"Grain staples (bread, pasta)",<0.001,2.44,2.50,2.59,1.009,0,"855 / 1,479","871 / 1,584"
+"Grain staples (bread, pasta)",<0.001,2.44,2.50,2.59,1.009,0,855 / 1479,871 / 1584
 Discretionary foods,"","","","","","","",""
-"Sweets (candy, chocolate)",0.059,2.52,2.12,2.03,1.009,0,"839 / 1,472","863 / 1,603"
-"Salty snacks (chips, crackers)",0.056,1.67,2.47,2.06,1.009,0,"609 / 1,104","1,042 / 1,960"
-Sugar-sweetened beverages,0.483,1.55,1.38,1.36,1.009,0,"789 / 1,229","983 / 1,278"
+"Sweets (candy, chocolate)",0.059,2.52,2.12,2.03,1.009,0,839 / 1472,863 / 1603
+"Salty snacks (chips, crackers)",0.056,1.67,2.47,2.06,1.009,0,609 / 1104,1042 / 1960
+Sugar-sweetened beverages,0.483,1.55,1.38,1.36,1.009,0,789 / 1229,983 / 1278
 "B. Prior predictive check, Model 1 priors (meat, poultry or fish; 200 draws from the priors only)","","","","","","","",""
 Quantity,Prior predictive median (95% interval),Value in the data or posterior,"","","","","",""
 Mean predicted probability of daily consumption (%),"50.4 (0.2, 99.7)","12.8 (observed, unweighted)","","","","","",""

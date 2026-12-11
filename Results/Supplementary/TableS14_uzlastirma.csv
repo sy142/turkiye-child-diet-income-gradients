@@ -24,6 +24,6 @@ Weighted,Maternal education (lower vs higher),Daily,Mutual (income and education
 Weighted,Maternal education (lower vs higher),Several times a week or more,Age and sex,"−6.7 (−8.8, −4.7)","2.3 (−0.1, 4.5)","9.2 (6.8, 11.3)"
 Weighted,Maternal education (lower vs higher),Several times a week or more,Mutual (income and education),"−0.5 (−2.9, 2.0)","5.7 (3.0, 8.5)","9.4 (6.8, 11.9)"
 
-"Note: Positive values: consumption more frequent among children of lower socioeconomic position. Rows are the 24 combinations of four analytic choices, ordered by weighting, socioeconomic measure, consumption threshold and adjustment. Standardized differences from logistic models with an age spline and sex; 500 bootstrap replicates. The previous analysis (Çelik Keçili 2025) used n = 11,802 children aged 0–17 years, binary logistic models and categorical socioeconomic status; this analysis uses 14,347 children aged 7 months to 17 years."
+"Note: Positive values: consumption more frequent among children of lower socioeconomic position. Rows are the 24 combinations of four analytic choices, ordered by weighting, socioeconomic measure, consumption threshold and adjustment. Standardized differences from logistic models with an age spline and sex; 500 bootstrap replicates. The previous analysis (Keçili, 2025) used n = 11,802 children aged 0–17 years, binary logistic models and categorical socioeconomic status; this analysis uses 14,347 children aged 7 months to 17 years."
 "Note: Abbreviations: SES, socioeconomic status."
 

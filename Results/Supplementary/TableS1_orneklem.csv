@@ -16,7 +16,7 @@ Weekly consumption (sensitivity analysis 1),1 = every day or several times a wee
 Ordinal consumption (sensitivity analysis 2),Five levels: every day; several times a week; once a week; several times a month or once a month; less often or never,"","","","","",""
 Expected nutrient-dense score,"Number of the five nutrient-dense groups (meat, poultry or fish; dairy; fruit; vegetables; legumes) consumed daily (0–5)","","","","","",""
 Expected discretionary score,Number of the three discretionary foods consumed daily (0–3); grain staples enter neither score,"","","","","",""
-Targeting outcomes,"Meat, poultry or fish and legumes: less than several times a week (categories 3–9); fruit, vegetables and dairy: not daily (categories 2–9)","","","","","",""
+Targeting outcomes,"Meat, poultry or fish and legumes: once a week or less (categories 3–9); fruit, vegetables and dairy: less than daily (categories 2–9)","","","","","",""
 Income,"","","","","","",""
 Reported household income,"“Considering the past 12 months, what is the average monthly net income of your household (wages, salaries, rent, interest, entrepreneurial and other income)?” (H9; TL, open answer)","","","","","",""
 Equivalized household income,"Household income divided by the modified OECD scale: 1 for the first member aged 14 years or older, 0.5 for each further member aged 14 years or older and 0.3 for each member younger than 14 years (ages from the household roster)","","","","","",""
@@ -32,7 +32,7 @@ Two levels (H3),Lower-secondary or less (first three levels) versus upper-second
 Three levels (strata),Lower-secondary or less; upper-secondary; tertiary,"","","","","",""
 Three levels (sensitivity analysis 6),Primary or less; lower- or upper-secondary; tertiary,"","","","","",""
 Covariates,"","","","","","",""
-Age,"12 × completed years + months; age groups 6–23 months (answers from 7 months), 2–4, 5–9, 10–13 and 14–17 years","","","","","",""
+Age,"12 × completed years + months; age groups 7–23 months (published by TurkStat as 6–23 months; answers from 7 months), 2–4, 5–9, 10–13 and 14–17 years","","","","","",""
 Household composition,"Numbers of household members aged 0–5, 6–13, 14–17, 18–64 and 65 years or older, including the child; upper categories combined","","","","","",""
 Mother (or primary caregiver) employed,Working status of the person whose education is used (FL20) = employed (extended covariate set),"","","","","",""
 Grocery store or market within walking distance,"Grocery store, market or bazaar within walking distance of about 1–2 km (H7_12; extended covariate set)","","","","","",""
@@ -48,30 +48,30 @@ Intersectional strata,Income quintile (5) × maternal education (three levels) �
 "B. Sample flow, source of maternal education and reported household income","","","","","","",""
 Characteristic,Children,Households,"","","","",""
 Sample flow,"","","","","","",""
-Children aged 0–17 years in the household file,"14,705","7,716","","","","",""
-Children with answers to the food questions,"14,353","7,591","","","","",""
-With maternal (or primary caregiver) education,"14,347","7,587","","","","",""
+Children aged 0–17 years in the household file,"14,705",7716,"","","","",""
+Children with answers to the food questions,"14,353",7591,"","","","",""
+With maternal (or primary caregiver) education,"14,347",7587,"","","","",""
 Source of education,"","","","","","",""
 Biological mother in household,"14,061","","","","","",""
 Primary caregiver,286,"","","","","",""
 "Reported monthly household income (households, unweighted)","","","","","","",""
 Multiple of 500 TL (%),"",95.0,"","","","",""
-"Multiple of 1,000 TL (%)","",64.3,"","","","",""
-"Multiple of 5,000 TL (%)","",27.7,"","","","",""
+Multiple of 1000 TL (%),"",64.3,"","","","",""
+Multiple of 5000 TL (%),"",27.7,"","","","",""
 Minimum (TL),"",500,"","","","",""
-Median (TL),"","7,500","","","","",""
+Median (TL),"",7500,"","","","",""
 Maximum (TL),"","2,000,000","","","","",""
 "Households above 100,000 TL, n","",4,"","","","",""
-C. Missing values by age group (number of children with a missing value),"","","","","","",""
-Variable,Younger than 6 months (n = 298),"6–23 months (n = 1,022)","2–4 years (n = 2,326)","5–9 years (n = 4,471)","10–13 years (n = 3,300)","14–17 years (n = 3,288)","Total (n = 14,705)"
+"C. Missing values by age group, all surveyed children (n = 14,705): number of children with a missing value","","","","","","",""
+Variable,Younger than 7 months (n = 352),7–23 months (n = 968),2–4 years (n = 2326),5–9 years (n = 4471),10–13 years (n = 3300),14–17 years (n = 3288),"Total (n = 14,705)"
 Maternal (or primary caregiver) education,–,–,–,–,–,–,6
-Each of the nine consumption-frequency items,298,54,0,0,0,0,352
+Each of the nine consumption-frequency items,352,0,0,0,0,0,352
 Reported household income,0,0,0,0,0,0,0
 Mother (or primary caregiver) employed,–,–,–,–,–,–,6
 Grocery store or market within walking distance,0,0,0,0,0,0,0
 Housing and neighborhood problems,0,0,0,0,0,0,0
-D. Missing values by equivalized household income quintile (number of children with a missing value),"","","","","","",""
-Variable,"Q1 (lowest) (n = 2,645)","Q2 (n = 2,964)","Q3 (n = 3,010)","Q4 (n = 3,024)","Q5 (highest) (n = 3,062)","Total (n = 14,705)",""
+"D. Missing values by equivalized household income quintile, all surveyed children (n = 14,705): number of children with a missing value","","","","","","",""
+Variable,Q1 (lowest) (n = 2645),Q2 (n = 2964),Q3 (n = 3010),Q4 (n = 3024),Q5 (highest) (n = 3062),"Total (n = 14,705)",""
 Maternal (or primary caregiver) education,–,–,–,–,–,6,""
 Each of the nine consumption-frequency items,59,63,74,78,78,352,""
 Reported household income,0,0,0,0,0,0,""
@@ -88,11 +88,11 @@ None,"15.2 (14.2, 16.1)",5,"10.1 (9.4, 10.8)","","","",""
 "","No item answered every day, % (95% CI)","No item answered every day, % (95% CI)","No item answered every day, % (95% CI)",Mean number of items answered every day (95% CI),Mean number of items answered every day (95% CI),Mean number of items answered every day (95% CI),""
 Income quintile,All children,Lower-secondary or less,Upper-secondary or higher,All children,Lower-secondary or less,Upper-secondary or higher,n
 All income quintiles,"15.2 (14.2, 16.1)","18.6 (17.3, 19.9)","8.3 (7.3, 9.4)","2.97 (2.91, 3.02)","2.79 (2.71, 2.86)","3.33 (3.25, 3.40)","14,347"
-Q1 (lowest),"27.4 (24.4, 30.4)","28.4 (25.2, 31.5)","14.8 (7.2, 23.3)","2.26 (2.10, 2.42)","2.20 (2.03, 2.36)","3.04 (2.57, 3.55)","2,584"
-Q2,"20.5 (18.1, 23.1)","21.9 (19.1, 24.7)","12.6 (8.2, 17.3)","2.63 (2.50, 2.77)","2.58 (2.43, 2.73)","2.95 (2.67, 3.23)","2,880"
-Q3,"11.9 (10.2, 13.5)","13.0 (11.0, 15.1)","8.9 (6.6, 11.5)","3.06 (2.95, 3.18)","3.04 (2.91, 3.17)","3.11 (2.93, 3.30)","2,953"
-Q4,"9.4 (8.0, 10.8)","10.2 (8.4, 12.1)","8.2 (6.2, 10.5)","3.35 (3.24, 3.45)","3.29 (3.15, 3.43)","3.43 (3.27, 3.59)","2,888"
-Q5 (highest),"6.9 (5.8, 8.0)","7.3 (5.1, 9.8)","6.7 (5.4, 8.0)","3.52 (3.42, 3.61)","3.72 (3.51, 3.93)","3.45 (3.34, 3.55)","3,042"
+Q1 (lowest),"27.4 (24.4, 30.4)","28.4 (25.2, 31.5)","14.8 (7.2, 23.3)","2.26 (2.10, 2.42)","2.20 (2.03, 2.36)","3.04 (2.57, 3.55)",2584
+Q2,"20.5 (18.1, 23.1)","21.9 (19.1, 24.7)","12.6 (8.2, 17.3)","2.63 (2.50, 2.77)","2.58 (2.43, 2.73)","2.95 (2.67, 3.23)",2880
+Q3,"11.9 (10.2, 13.5)","13.0 (11.0, 15.1)","8.9 (6.6, 11.5)","3.06 (2.95, 3.18)","3.04 (2.91, 3.17)","3.11 (2.93, 3.30)",2953
+Q4,"9.4 (8.0, 10.8)","10.2 (8.4, 12.1)","8.2 (6.2, 10.5)","3.35 (3.24, 3.45)","3.29 (3.15, 3.43)","3.43 (3.27, 3.59)",2888
+Q5 (highest),"6.9 (5.8, 8.0)","7.3 (5.1, 9.8)","6.7 (5.4, 8.0)","3.52 (3.42, 3.61)","3.72 (3.51, 3.93)","3.45 (3.34, 3.55)",3042
 F. Item-level measurement properties by food group,"","","","","","",""
 "",Daily consumption (%) by number of the other eight items answered every day (95% CI),Daily consumption (%) by number of the other eight items answered every day (95% CI),Daily consumption (%) by number of the other eight items answered every day (95% CI),Daily consumption (%) by number of the other eight items answered every day (95% CI),"Same answer for all analyzed children in the household, % (95% CI)","Same answer for all analyzed children in the household, % (95% CI)",""
 Food group,None,1–2,3–4,5–8,Observed,Expected if independent,"P90 − P10 minus that of grain staples, pp (95% CI)"
@@ -113,8 +113,8 @@ All nine items,"","","","","","",""
 Same answers to all nine items,"","","","","44.6 (43.0, 46.1)","",""
 
 "Note: Panel A: questions are translated from the Turkish questionnaire of the Türkiye Child Survey 2022 (item codes in parentheses; H, household questionnaire; F, child questionnaire; FL, household roster). The Turkish word şeker in the sweets item means candy as well as sugar. The beverage item names cola and other soft drinks containing sugar; sweetened tea and fruit juice are not mentioned. The dairy item names foods made from animal milk such as cheese and yogurt; drinking milk and eggs are not asked about in any item. Children whose education was reported for the primary caregiver are described as having maternal (or primary caregiver) education."
-"Note: Panel B: the 352 children without answers to the food questions were younger than 6 months (298) or exactly 6 months old (54). Reported monthly household income: average monthly household income over the past 12 months as reported in the survey (TL), summarized over all 7,716 households in the child file without weights; heaping percentages are shares of these households."
-"Note: Panels C and D: all 14,705 children aged 0–17 years in the child file; income quintiles computed among these children. Missing food answers are structural: the questions were asked from the seventh month of age (missing answers in the 6–23-month group are children aged exactly 6 months). For variables with fewer than 20 missing values in total, only the total is shown (–). Counts by age group and income quintile jointly are provided as a supplementary data file (missing_values_by_age_and_income.csv)."
-"Note: Panels E and F (post hoc, added after the main results were seen): analyzed children (n = 14,347); percentages and means are weighted with the child sampling weight; n is unweighted; 95% bootstrap confidence intervals (2,000 household-cluster bootstrap replicates). Items answered every day: number of the nine consumption-frequency items answered every day (0–9). Panel E, maternal education in two levels; the smallest income quintile × education group has 186 children. Panel F: daily consumption of each food among children grouped by the number of the other eight items answered every day; same answer: share of the 4,388 households with two or more analyzed children (76.7% of analyzed children) in which all analyzed children have the same daily or not daily answer, weighted with the household sampling weight; expected if independent: share expected if the children's answers were independent at the weighted prevalence of the food; last column: P90 − P10 difference of the food (model G1) minus that of grain staples, for all nine groups (the analysis plan specified only meat, poultry or fish minus grain staples)."
+"Note: Panel B: the 352 children without answers to the food questions were younger than 6 months (298) or exactly 6 months old (54). Reported monthly household income: average monthly household income over the past 12 months as reported in the survey (TL), summarized over all 7716 households in the child file without weights; heaping percentages are shares of these households."
+"Note: Panels C and D: all 14,705 children aged 0–17 years in the child file, including the 358 children not analyzed; income quintiles computed among these children. Missing food answers are structural: the questions were asked from the seventh month of age, so all 352 children younger than 7 months lack them. Analyzed children by age group, with all surveyed children in parentheses: 7–23 months, 967 (968); 2–4 years, 2326 (2326); 5–9 years, 4471 (4471); 10–13 years, 3300 (3300); 14–17 years, 3283 (3288); the differences are the six children whose maternal (or primary caregiver) education was unknown (Section 2.1 of the main text). For variables with fewer than 20 missing values in total, only the total is shown (–). Counts cross-tabulated by age group and income quintile are available in missing_values_by_age_and_income.csv in the study’s Zenodo archive (https://doi.org/10.5281/zenodo.24437290)."
+"Note: Panels E and F (post hoc, added after the main results were seen): analyzed children (n = 14,347); percentages and means are weighted with the child sampling weight; n is unweighted; 95% bootstrap confidence intervals (2000 household-cluster bootstrap replicates). Items answered every day: number of the nine consumption-frequency items answered every day (0–9). Panel E, maternal education in two levels; the smallest income quintile × education group has 186 children. Panel F: daily consumption of each food among children grouped by the number of the other eight items answered every day; same answer: share of the 4388 households with two or more analyzed children (76.7% of analyzed children) in which all analyzed children have the same daily or not daily answer, weighted with the household sampling weight; expected if independent: share expected if the children's answers were independent at the weighted prevalence of the food; last column: P90 − P10 difference of the food (model G1) minus that of grain staples, for all nine groups (the analysis plan specified only meat, poultry or fish minus grain staples)."
 "Note: Abbreviations: pp, percentage points; CI, confidence interval; TL, Turkish lira."
 

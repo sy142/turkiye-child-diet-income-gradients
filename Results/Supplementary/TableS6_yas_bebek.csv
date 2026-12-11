@@ -1,4 +1,4 @@
-Food group,6–23 months,2–4 years,5–9 years,10–13 years,14–17 years,"Wald p, logit coefficients","Wald p, P90 − P10 scale"
+Food group,7–23 months,2–4 years,5–9 years,10–13 years,14–17 years,"Wald p, logit coefficients","Wald p, P90 − P10 scale"
 "A. Income-graded differences (P90 − P10, pp; 95% CI) by age group (model G1-Y)","","","","","","",""
 Animal-source foods,"","","","","","",""
 "Meat, poultry or fish","16.5 (10.7, 22.4)","9.7 (3.6, 15.7)","12.1 (7.6, 16.2)","16.3 (11.9, 20.9)","14.1 (9.8, 18.8)",0.503,0.167
@@ -13,7 +13,7 @@ Discretionary foods,"","","","","","",""
 "Sweets (candy, chocolate)","−7.1 (−13.6, −1.4)","12.0 (4.9, 19.5)","21.6 (15.3, 27.3)","21.1 (14.4, 28.0)","15.4 (9.3, 21.7)",<0.001,<0.001
 "Salty snacks (chips, crackers)","−1.4 (−7.3, 4.1)","4.2 (−1.6, 10.1)","10.4 (5.1, 15.5)","11.4 (5.7, 17.4)","9.3 (3.9, 14.7)",0.442,0.006
 Sugar-sweetened beverages,"−1.6 (−4.9, 1.5)","−0.6 (−5.9, 4.6)","0.0 (−4.7, 4.5)","8.3 (3.2, 13.7)","8.1 (2.8, 13.5)",0.314,<0.001
-B. Children aged 6–23 months: daily consumption by breastfeeding and income tertile (%),"","","","","","",""
+B. Children aged 7–23 months: daily consumption by breastfeeding and income tertile (%),"","","","","","",""
 Food group,"Continued, T1 (n = 119)","Continued, T2 (n = 192)","Continued, T3 (n = 214)","Not continued, T1 (n = 118)","Not continued, T2 (n = 178)","Not continued, T3 (n = 144)",""
 Animal-source foods,"","","","","","",""
 "Meat, poultry or fish",7.8,6.1,18.9,1.9,11.9,20.3,""
@@ -29,7 +29,7 @@ Discretionary foods,"","","","","","",""
 "Salty snacks (chips, crackers)",6.3,4.0,2.6,11.3,9.3,11.5,""
 Sugar-sweetened beverages,3.5,3.8,–,5.4,4.5,3.2,""
 
-"Note: Panel A: each age group's curve is averaged over the children of that group; 95% bootstrap confidence intervals. Wald p, logit coefficients: test of the income-spline × age-group coefficients (12 df), the test set in the analysis plan. Wald p, P90 − P10 scale: supporting test (post hoc, added after the main results were seen) of equal P90 − P10 differences across the five age groups (4 df) with the bootstrap replicate covariance. In the 6–23-month group only children aged 7–23 months were asked the food questions. Children aged 6–23 months consuming the food daily (unweighted n): meat, poultry or fish (115); dairy (559); fruit (535); vegetables (372); legumes (97); grain staples (439); sweets (92); salty snacks (68); sugar-sweetened beverages (33)."
+"Note: Panel A: each age group's curve is averaged over the children of that group; 95% bootstrap confidence intervals. Wald p, logit coefficients: test of the income-spline × age-group coefficients (12 df), the test set in the analysis plan. Wald p, P90 − P10 scale: supporting test (post hoc, added after the main results were seen) of equal P90 − P10 differences across the five age groups (4 df) with the bootstrap replicate covariance. The 7–23-month group is published by TurkStat as 6–23 months; the food questions were asked from the seventh month of age. Children aged 7–23 months consuming the food daily (unweighted n): meat, poultry or fish (115); dairy (559); fruit (535); vegetables (372); legumes (97); grain staples (439); sweets (92); salty snacks (68); sugar-sweetened beverages (33)."
 "Note: Panel B: n, unweighted number of children in the cell (column); percentages are weighted shares consuming the food daily. Continued, breastfeeding continues; not continued, never breastfed or breastfeeding stopped; children with unknown breastfeeding status (n = 2) are not included. T1–T3, tertiles of equivalized household income (whole sample). Small-cell rule (all tables): no percentage is shown when the denominator has fewer than 20 children or the numerator has one or two children (–), and percentages based on 20–50 children are flagged with [a]. Here one cell is withheld because one or two children consumed the food daily."
 "Note: Abbreviations: pp, percentage points; df, degrees of freedom; CI, confidence interval."
 
